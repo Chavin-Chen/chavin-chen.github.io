@@ -1,0 +1,437 @@
+[
+  {
+    "id": "b2-up-professional-ob-a-6",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "自然分娩后子宫复旧的正常表现是",
+    "options": {
+      "A": "产后第2天子宫底在脐上1cm",
+      "B": "产后子宫底有下降趋势，但子宫宽度变化不明显",
+      "C": "产后10周以后子宫才能恢复至未孕时的大小",
+      "D": "产后子宫底下降1～2cm/d",
+      "E": "产后14天子宫底在耻骨联合上2cm"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "59",
+      "number": "6",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "胎盘娩出后子宫逐渐收缩复旧，早期宫底高度总体逐日下降。",
+      "transfer": "要同时看子宫张力、膀胱是否充盈、恶露和体温，单次宫底高度受个体与测量影响。"
+    },
+    "topic": "ob-postpartum"
+  },
+  {
+    "id": "b2-up-professional-ob-a-7",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于子宫性不孕的因素是",
+    "options": {
+      "A": "子宫畸形",
+      "B": "子宫发育不良",
+      "C": "子宫内膜炎",
+      "D": "子宫内膜结核",
+      "E": "浆膜下子宫肌瘤"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "59",
+      "number": "7",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "浆膜下肌瘤主要朝子宫外侧生长，相比使宫腔变形的黏膜下肌瘤，对受孕影响通常较小。",
+      "transfer": "不孕评估要结合病变部位、宫腔形态与男女双方因素。"
+    },
+    "topic": "reproductive-evaluation"
+  },
+  {
+    "id": "b2-up-professional-ob-a-8",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于新生儿预防接种描述，正确的是",
+    "options": {
+      "A": "卡介苗应在新生儿出生时立即接种",
+      "B": "乙型肝炎疫苗应在新生儿出生3天之后进行接种",
+      "C": "两种疫苗应在不同手臂接种",
+      "D": "严重腹泻、呕吐的新生儿，只要体温 <38.5℃，仍可以接种疫苗",
+      "E": "重复接种可以增强疫苗的防御作用"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "8",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "乙肝首剂应按计划尽早接种，卡介苗需按接种程序与禁忌证执行，多疫苗同日接种用不同部位。",
+      "transfer": "核对疫苗、接种部位、接种途径及特殊新生儿安排。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "参考的是分开部位接种原则，两种疫苗不必都打在手臂。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-9",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于稽留流产的描述，正确的是",
+    "options": {
+      "A": "宫颈口已扩张，子宫接近正常大小",
+      "B": "如无感染征象，则不需处理",
+      "C": "不会出现较严重的出血",
+      "D": "妇科检查子宫大于妊娠周数，宫颈口已扩张",
+      "E": "胚胎或胎儿已死亡，滞留宫腔内尚未自然排出"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "9",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "稽留流产指胚胎或胎儿死亡后仍滞留宫腔，可能暂时无明显出血。",
+      "transfer": "依据超声及适当间隔复查确认诊断，再结合稳定程度和个人偏好选择处理。"
+    },
+    "topic": "ob-bleeding"
+  },
+  {
+    "id": "b2-up-professional-ob-a-10",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "妊娠期高血压疾病的孕妇通常要进行24小时尿蛋白定量的检查，凡24小时尿蛋白定量多少者为异常",
+    "options": {
+      "A": ">0.3g",
+      "B": "≥0.3g",
+      "C": "<0.3g",
+      "D": "≤0.3g",
+      "E": "≥0.1g"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "10",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "采用 24 小时尿蛋白定量时，达到 0.3 g 是显著蛋白尿的常用界值。",
+      "transfer": "现行路径也可使用随机尿蛋白/肌酐比等指标；出现其他器官损害时，缺少蛋白尿并不能排除子痫前期。"
+    },
+    "topic": "pregnancy-heart"
+  },
+  {
+    "id": "b2-up-professional-ob-a-11",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "出现以下情况，怀疑风湿性心脏病孕妇发生左心衰竭的是",
+    "options": {
+      "A": "休息时心率90次/min",
+      "B": "休息时呼吸16次/min",
+      "C": "夜里睡眠时常感到胸闷",
+      "D": "肺底部听诊有持续性湿啰音",
+      "E": "踝部出现凹陷性水肿"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "11",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "持续的肺底湿啰音提示肺淤血，风湿性瓣膜病孕妇出现时需评估左心功能。",
+      "transfer": "与单纯踝部水肿相比，气促、端坐呼吸和低氧更需警惕心衰，必要时结合超声和影像。"
+    },
+    "topic": "pregnancy-heart"
+  },
+  {
+    "id": "b2-up-professional-ob-a-12",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "潜伏期延长是指潜伏期超过",
+    "options": {
+      "A": "8小时",
+      "B": "12小时",
+      "C": "16小时",
+      "D": "20小时",
+      "E": "24小时"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "12",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "潜伏期时间差异很大，分娩管理依据宫口变化、宫缩及母胎状态。",
+      "transfer": "不要将活跃期停滞标准外推到潜伏期，应随访母胎情况并按当地流程判断。"
+    },
+    "topic": "ob-labor",
+    "uncertainty": "16 小时是旧题用法，现行产程评估不只靠固定潜伏期期限。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-14",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "产褥感染中最常见的是",
+    "options": {
+      "A": "急性外阴炎",
+      "B": "急性腹膜炎",
+      "C": "急性子宫内膜炎",
+      "D": "急性输卵管炎",
+      "E": "急性膀胱炎"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "14",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "细菌可经产道上行，产褥期子宫内膜炎常表现为发热、子宫压痛和异常恶露。",
+      "transfer": "出现发热仍要鉴别切口、泌尿系、乳腺和其他感染，结合分娩方式判断风险。"
+    },
+    "topic": "ob-postpartum"
+  },
+  {
+    "id": "b2-up-professional-ob-a-15",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对雌激素治疗有显著疗效的疾病是",
+    "options": {
+      "A": "子宫肌瘤",
+      "B": "老年性阴道炎",
+      "C": "子宫内膜癌",
+      "D": "外阴阴道假丝酵母菌病",
+      "E": "宫颈癌"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "15",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "绝经后雌激素下降可引起阴道上皮变薄和干涩不适，低剂量局部雌激素可改善部分患者症状。",
+      "transfer": "区分绝经泌尿生殖综合征与感染，异常出血或有激素相关病史时先做针对性评估。"
+    },
+    "topic": "menopause-care"
+  },
+  {
+    "id": "b2-up-professional-ob-a-16",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对母儿最不利的胎位是",
+    "options": {
+      "A": "臀位",
+      "B": "枕前位",
+      "C": "枕后位",
+      "D": "胎头高直位",
+      "E": "横位"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "16",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "足月持续横位时胎轴与母体纵轴交叉，胎儿肩部可成为先露，普通阴道分娩受阻。",
+      "transfer": "区分临产前胎位管理与破膜后的紧急风险，注意脐带脱垂、梗阻和母胎状态。"
+    },
+    "topic": "ob-labor"
+  },
+  {
+    "id": "b2-up-professional-ob-a-17",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "子宫破裂最常见的原因是",
+    "options": {
+      "A": "胎盘滞留",
+      "B": "使用适量缩宫素",
+      "C": "产妇精神紧张",
+      "D": "羊水过多",
+      "E": "头盆不称"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "17",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "难产、既往子宫手术及宫缩过强等均可能增加破裂风险，不能用单一原因概括。",
+      "transfer": "持续监测产程和胎心，将突然腹痛、胎先露回缩或母体循环异常作为警讯。"
+    },
+    "topic": "ob-labor",
+    "uncertainty": "头盆不称可经梗阻性分娩增加风险，子宫瘢痕也是临床重要因素。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-18",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "引起产后出血最常见的原因是",
+    "options": {
+      "A": "产道裂伤",
+      "B": "胎盘剥离不全",
+      "C": "子宫收缩乏力",
+      "D": "胎盘植入",
+      "E": "滞产"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "18",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "子宫收缩乏力使胎盘床血管得不到有效肌层压迫，是常见产后出血原因。",
+      "transfer": "同步检查产道损伤、胎盘组织残留与凝血障碍，不能只处理子宫张力。"
+    },
+    "topic": "ob-postpartum"
+  },
+  {
+    "id": "b2-up-professional-ob-a-19",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "产前诊断方法不包括",
+    "options": {
+      "A": "物理学诊断方法",
+      "B": "感染性疾病诊断",
+      "C": "染色体核型分析",
+      "D": "基因诊断法",
+      "E": "血清学测甲胎蛋白"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "19",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "母体血清甲胎蛋白是风险筛查指标，升高不能据此确诊胎儿异常。",
+      "transfer": "筛查异常需结合孕周、超声和有指征的产前诊断检验，向孕妇说明筛查与确诊的区别。"
+    },
+    "topic": "ob-prenatal"
+  },
+  {
+    "id": "b2-up-professional-ob-a-20",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "围产期保健不包括",
+    "options": {
+      "A": "哺乳期保健",
+      "B": "孕期保健",
+      "C": "产褥期保健",
+      "D": "婚前保健",
+      "E": "分娩期保健"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60",
+      "number": "20",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "婚前保健发生在妊娠前，不属于围绕妊娠分娩及产后早期开展的围产保健。",
+      "transfer": "统计学围产期常有特定起止时间，不应与完整的孕产期医疗服务范围混用。"
+    },
+    "topic": "ob-prenatal"
+  },
+  {
+    "id": "b2-up-professional-ob-a-21",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "前庭大腺脓肿的临床表现为",
+    "options": {
+      "A": "多双侧发病",
+      "B": "大阴唇上1/3疼痛肿胀",
+      "C": "局部皮肤压痛不明显",
+      "D": "可伴发热",
+      "E": "常见腹股沟淋巴结肿大"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "60–61",
+      "number": "21",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "前庭大腺脓肿多位于单侧阴道口后部，可有局限红肿剧痛及发热。",
+      "transfer": "与无感染的囊肿鉴别；年龄较大或不典型肿块还需评估其他病因。"
+    },
+    "topic": "gyn-care"
+  },
+  {
+    "id": "b2-up-professional-ob-a-22",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "无排卵性功能失调性子宫出血最常见的症状是",
+    "options": {
+      "A": "阴道流血伴下腹痛",
+      "B": "不规则阴道流血",
+      "C": "月经周期缩短",
+      "D": "月经期延长",
+      "E": "贫血"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "22",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "排卵障碍缺少规律孕激素作用，子宫内膜增殖脱落失去节律，常为不规则出血。",
+      "transfer": "排查妊娠、药物、结构性病变和凝血异常，出血严重时先评估循环及贫血。"
+    },
+    "topic": "reproductive-evaluation"
+  }
+]

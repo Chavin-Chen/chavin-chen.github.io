@@ -1,0 +1,454 @@
+[
+  {
+    "id": "b2-up-professional-ob-case-151",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A3/A4 型题",
+    "stem": "该患者最可能的诊断是",
+    "options": {
+      "A": "抑郁症",
+      "B": "人格障碍",
+      "C": "强迫症",
+      "D": "围绝经期综合征",
+      "E": "神经衰弱"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "71",
+      "number": "151",
+      "answerPage": "72"
+    },
+    "analysis": {
+      "reason": "52 岁出现月经紊乱、潮热、出汗和情绪波动，符合围绝经期常见表现。",
+      "transfer": "症状明显偏离典型时评估甲状腺疾病、贫血、药物及睡眠或情绪障碍等因素。"
+    },
+    "topic": "menopause-care",
+    "case": "患者女，52 岁。近期出现手心潮热、出汗、注意力不集中、情绪波动及月经紊乱。"
+  },
+  {
+    "id": "b2-up-professional-ob-case-152",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A3/A4 型题",
+    "stem": "患者出现上述症状的主要病因是",
+    "options": {
+      "A": "精神刺激",
+      "B": "长期失眠",
+      "C": "遗传因素",
+      "D": "饮食习惯",
+      "E": "卵巢功能衰退"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "71",
+      "number": "152",
+      "answerPage": "72"
+    },
+    "analysis": {
+      "reason": "卵巢卵泡储备与功能衰退可使激素水平波动，产生月经变化和血管舒缩症状。",
+      "transfer": "有无出血、是否已绝经及个人病史都会影响评估与治疗选择。"
+    },
+    "topic": "menopause-care",
+    "case": "患者女，52 岁。近期出现手心潮热、出汗、注意力不集中、情绪波动及月经紊乱。"
+  },
+  {
+    "id": "b2-up-professional-ob-case-153",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A3/A4 型题",
+    "stem": "该患者最可能患了",
+    "options": {
+      "A": "子宫内膜癌",
+      "B": "输卵管癌",
+      "C": "子宫内膜炎",
+      "D": "宫颈癌",
+      "E": "功能失调性子宫出血"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "71",
+      "number": "153",
+      "answerPage": "72"
+    },
+    "analysis": {
+      "reason": "需确定绝经状态、激素方案、依从性及症状时间，并评估息肉、增生和恶性病变。",
+      "transfer": "按风险做超声及有指征时的内膜取样，不能因接受激素治疗而降低对危险信号的重视。"
+    },
+    "topic": "menopause-care",
+    "uncertainty": "长期激素治疗后新发异常出血不能先定性为功能失调，需排除内膜疾病。",
+    "case": "患者女，50 岁。应用激素替代疗法 5 年，现阴道不规则流血 20 余天，量时多时少，淋漓不尽。"
+  },
+  {
+    "id": "b2-up-professional-ob-case-154",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A3/A4 型题",
+    "stem": "适合该患者的辅助检查是",
+    "options": {
+      "A": "宫颈刮片检查",
+      "B": "阴道镜检查",
+      "C": "腹腔镜检查",
+      "D": "宫腔镜检查",
+      "E": "B超检查"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "71",
+      "number": "154",
+      "answerPage": "72"
+    },
+    "analysis": {
+      "reason": "宫腔镜便于观察并定向取样，是否先做取决于出血情况、超声所见和内膜病变风险。",
+      "transfer": "区分内膜和宫颈病灶来源，持续出血或可疑局灶病变需进一步评估。"
+    },
+    "topic": "gyn-oncology",
+    "uncertainty": "宫腔镜适合部分病例，初步评估也常用经阴道超声。",
+    "case": "患者女，50 岁。应用激素替代疗法 5 年，现阴道不规则流血 20 余天，量时多时少，淋漓不尽。"
+  },
+  {
+    "id": "b2-up-professional-ob-case-155",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A3/A4 型题",
+    "stem": "适宜的治疗方法是",
+    "options": {
+      "A": "调整周期、促排卵",
+      "B": "调整周期、减少经量",
+      "C": "分段诊断性刮宫",
+      "D": "子宫切除术",
+      "E": "调整周期"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "71",
+      "number": "155",
+      "answerPage": "72"
+    },
+    "analysis": {
+      "reason": "若需排除内膜恶性病变，可按风险选择门诊内膜取样或宫腔镜引导取样。",
+      "transfer": "先评估病因和危险程度，再决定是否调整激素方案或采取其他治疗。"
+    },
+    "topic": "gyn-oncology",
+    "uncertainty": "诊断性刮宫属于取样手段，不能直接称为所有不规则出血的治疗。",
+    "case": "患者女，50 岁。应用激素替代疗法 5 年，现阴道不规则流血 20 余天，量时多时少，淋漓不尽。"
+  },
+  {
+    "id": "b2-up-professional-ob-case-156",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A3/A4 型题",
+    "stem": "应实施的局部治疗措施是",
+    "options": {
+      "A": "坐浴",
+      "B": "会阴冷敷",
+      "C": "会阴热敷",
+      "D": "阴道灌洗",
+      "E": "刺破水肿加用抗生素"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "71",
+      "number": "156",
+      "answerPage": "72"
+    },
+    "analysis": {
+      "reason": "产后局部护理根据疼痛、水肿部位和皮肤状况选择；子痫产妇还需按计划监护。",
+      "transfer": "出现剧痛、迅速增大的肿胀、发热或血压异常应及时评估，避免只做局部处理。"
+    },
+    "topic": "ob-postpartum",
+    "uncertainty": "会阴热敷是旧题安排，应先判断水肿原因并排除血肿或感染。",
+    "case": "患者女，25 岁，子痫，G₁P₁。产后第 2 天外阴水肿仍未消退。"
+  },
+  {
+    "id": "b2-up-professional-ob-case-157",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A3/A4 型题",
+    "stem": "操作时不需要准备的用具是",
+    "options": {
+      "A": "纱布垫",
+      "B": "治疗用液体",
+      "C": "治疗碗",
+      "D": "一次性垫单",
+      "E": "橡皮管"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "71",
+      "number": "157",
+      "answerPage": "72"
+    },
+    "analysis": {
+      "reason": "旧题考查湿敷物品准备，可按处方和规范准备液体、敷料、容器与防护垫。",
+      "transfer": "实施前核对医嘱和皮肤状态，之后记录反应，出现刺激或皮肤损伤应复评。"
+    },
+    "topic": "ob-postpartum",
+    "uncertainty": "用具随治疗方案与操作流程而定，橡皮管并非湿敷的常规用品。",
+    "case": "患者女，25 岁，子痫，G₁P₁。产后第 2 天外阴水肿仍未消退。"
+  },
+  {
+    "id": "b2-up-professional-ob-case-158",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A3/A4 型题",
+    "stem": "治疗时使用的溶液是",
+    "options": {
+      "A": "50%硫酸镁溶液",
+      "B": "75%乙醇溶液",
+      "C": "1%乳酸液",
+      "D": "1:5000高锰酸钾溶液",
+      "E": "4%碳酸氢钠溶液"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "71",
+      "number": "158",
+      "answerPage": "72"
+    },
+    "analysis": {
+      "reason": "局部处理取决于病因、损伤程度及医疗团队安排；避免自行配药或进行阴道灌洗。",
+      "transfer": "子痫的硫酸镁抗惊厥治疗与局部敷料不同，须按产科监护流程执行。"
+    },
+    "topic": "ob-postpartum",
+    "uncertainty": "高浓度硫酸镁湿敷是旧题做法，不能作为产后外阴水肿的通用治疗。",
+    "case": "患者女，25 岁，子痫，G₁P₁。产后第 2 天外阴水肿仍未消退。"
+  },
+  {
+    "id": "b1-professional-ped-a-1",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "小儿灌肠时，灌肠筒底距患儿臀部所在平面的高度是",
+    "options": {
+      "A": "20～30cm",
+      "B": "30～40cm",
+      "C": "40～50cm",
+      "D": "50～60cm",
+      "E": "60～70cm"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "1"
+    },
+    "analysis": {
+      "reason": "按题设传统护理范围取 30～40 cm。临床须考虑患儿年龄、灌肠种类及肠道情况。",
+      "transfer": "当患儿有急腹症、出血或疑似梗阻时，先查明病因，不能用固定操作量表自行处理。"
+    },
+    "topic": "child-feeding",
+    "uncertainty": "灌肠方式、装备和压力须按适应证与医嘱，不能直接使用固定高度。"
+  },
+  {
+    "id": "b1-professional-ped-a-2",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "婴儿女，9个月。体格智能发育正常，符合此婴儿特征的是",
+    "options": {
+      "A": "能独立站立",
+      "B": "能理解语言",
+      "C": "能语言表达",
+      "D": "能模仿动作",
+      "E": "能弯腰捡物"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "2"
+    },
+    "analysis": {
+      "reason": "此阶段常能对熟悉的声音、名字和互动线索作反应，表现出正在发展的语言理解。",
+      "transfer": "按年龄观察语言、认知、社交和动作多个领域，不能凭单一行为判定发育是否正常。"
+    },
+    "topic": "child-growth",
+    "uncertainty": "9 月龄婴儿可同时出现理解简单语言和模仿等行为，选项边界不清。"
+  },
+  {
+    "id": "b1-professional-ped-a-3",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿男，6个月。护理体检中发现发育异常的是",
+    "options": {
+      "A": "头围44cm",
+      "B": "乳牙未萌出",
+      "C": "前囟未闭合",
+      "D": "俯卧时不能抬胸",
+      "E": "两手不会传递玩具"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "3"
+    },
+    "analysis": {
+      "reason": "6 月龄俯卧仍不能用上肢支撑抬胸提示需评估粗大运动与肌张力。未出牙和前囟未闭常仍属同龄变异。",
+      "transfer": "用校正月龄、动作质量和对称性评估，不将一个未达到的里程碑独立定性。"
+    },
+    "topic": "child-growth",
+    "uncertainty": "6 月龄精细动作也有个体差异，持续不能传递物品需结合整体发育。"
+  },
+  {
+    "id": "b1-professional-ped-a-4",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿 5 个月，人工喂养。突然双眼上翻、肢体抽搐、神志不清，持续数秒后恢复。伴枕秃和颅骨软化，血钙 1.5 mmol/L。此时应立即给予的护理措施是",
+    "options": {
+      "A": "给予维生素 D",
+      "B": "口服钙剂",
+      "C": "监测脑电波",
+      "D": "尽早给予 10% 葡萄糖酸钙静脉注射",
+      "E": "给予气管插管"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "4"
+    },
+    "analysis": {
+      "reason": "婴儿抽搐并有明显低钙提示症状性低钙，需要急症评估，按医嘱在心电和静脉通路监护下纠正。",
+      "transfer": "同步保障气道和循环并检查其他可逆病因。维生素 D 补充不能取代正在发作时的急症处理。"
+    },
+    "topic": "child-endocrine"
+  },
+  {
+    "id": "b1-professional-ped-a-5",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "早产儿预防佝偻病，出生后应每天服用维生素 D 的剂量是",
+    "options": {
+      "A": "200～400IU",
+      "B": "400～800IU",
+      "C": "600～800IU",
+      "D": "800～1000IU",
+      "E": "1 000～1 200IU"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "5"
+    },
+    "analysis": {
+      "reason": "早产、低出生体重增加维生素 D 不足风险，需按临床方案并计入强化乳和配方中的含量。",
+      "transfer": "注意每日总摄入、地区指南和复评，不能把治疗剂量直接当作预防剂量。"
+    },
+    "topic": "child-feeding",
+    "uncertainty": "早产儿总摄入剂量随胎龄、体重、喂养和指南而变，800～1000 IU 并非所有早产儿统一剂量。"
+  },
+  {
+    "id": "b1-professional-ped-a-6",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "佝偻病早期的症状是",
+    "options": {
+      "A": "方颅",
+      "B": "郝氏沟",
+      "C": "乒乓头",
+      "D": "易激惹、烦躁",
+      "E": "脊柱后凸"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "6"
+    },
+    "analysis": {
+      "reason": "早期营养性佝偻病可能出现非特异神经肌肉症状，典型骨骼外观改变往往随后出现。",
+      "transfer": "从饮食风险、体征、生化结果和影像综合判断，不能凭出汗或烦躁就推断缺乏。"
+    },
+    "topic": "child-feeding",
+    "uncertainty": "易激惹、烦躁缺乏特异性，不能用来确诊佝偻病。"
+  },
+  {
+    "id": "b1-professional-ped-a-7",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对于小儿体液特点的表述，正确的是",
+    "options": {
+      "A": "年龄越小，体液占体重的百分比越高",
+      "B": "年龄越小，细胞内液量相对为多",
+      "C": "年龄越小，每日水的交换量相对为少",
+      "D": "血清钠含量高于成人",
+      "E": "需水量同于成人"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "7"
+    },
+    "analysis": {
+      "reason": "胎龄和年龄较小者体水比例通常较高，尤其细胞外液比例较高，因此液体变化对其影响明显。",
+      "transfer": "区别体液占体重比例、每日交换量和血电解质浓度。小婴儿水分需要按年龄及病情评估。"
+    },
+    "topic": "water-balance"
+  },
+  {
+    "id": "b1-professional-ped-a-8",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "引起夏季婴儿腹泻的主要是",
+    "options": {
+      "A": "耶尔森菌",
+      "B": "金黄色葡萄球菌",
+      "C": "轮状病毒",
+      "D": "诺如病毒",
+      "E": "致病性大肠埃希菌"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "8"
+    },
+    "analysis": {
+      "reason": "致病性大肠埃希菌可通过污染食物或水传播，是题中夏季细菌性腹泻的经典选项。病毒性腹泻也可在夏季发生。",
+      "transfer": "先评估脱水、血便、发热和流行病学，再决定是否做病原学检查。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "夏季优势病原随地区、年份和流行情况改变，不能按季节确定病原。"
+  }
+]

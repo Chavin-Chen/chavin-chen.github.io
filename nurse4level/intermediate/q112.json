@@ -1,0 +1,442 @@
+[
+  {
+    "id": "b2-up-professional-ped-a-12",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "单纯性肾病主要临床表现为",
+    "options": {
+      "A": "明显血尿",
+      "B": "发病年龄多在学龄期",
+      "C": "全身凹陷性水肿",
+      "D": "血清补体下降",
+      "E": "氮质血症"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "72–73",
+      "number": "12",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "儿童肾病综合征可因大量蛋白尿和钠水潴留出现全身凹陷性水肿。",
+      "transfer": "确诊还要查尿蛋白和白蛋白；明显血尿、低补体或持续高血压提示需进一步鉴别。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b2-up-professional-ped-a-13",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "尿路感染最常见的病原体为",
+    "options": {
+      "A": "真菌",
+      "B": "细菌",
+      "C": "病毒",
+      "D": "支原体",
+      "E": "衣原体"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "13",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "绝大多数儿童尿路感染是细菌所致，大肠埃希菌是常见病原。",
+      "transfer": "使用符合年龄和场景的取尿方法，并参考尿检及培养，注意污染和有无发热。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b2-up-professional-ped-a-14",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "呼吸衰竭患儿有自主呼吸时，采取的机械通气方式为",
+    "options": {
+      "A": "IPPV",
+      "B": "PEEP",
+      "C": "CPAP",
+      "D": "IMV",
+      "E": "CMV"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "14",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "CPAP 可帮助维持肺泡开放，适用于部分仍有有效呼吸的低氧患儿。",
+      "transfer": "同时评估通气、呼吸功、气道保护和循环，进行性呼吸衰竭时及时升级支持。"
+    },
+    "topic": "ventilation",
+    "uncertainty": "有自主呼吸只是条件之一，不能一律用 CPAP。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-15",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "呼吸衰竭最早出现的症状是",
+    "options": {
+      "A": "呼吸困难",
+      "B": "心率增快",
+      "C": "心律失常",
+      "D": "意识障碍",
+      "E": "面色发绀"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "15",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "低氧严重程度、贫血及光线都会影响肤色表现，参考 E 不宜当作早期识别标准。",
+      "transfer": "观察胸壁凹陷、呼吸频率、意识和脉搏血氧，怀疑通气障碍时进一步测血气。"
+    },
+    "topic": "blood-gases",
+    "uncertainty": "发绀不一定早出现，应重视呼吸困难、呼吸功及客观氧合。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-16",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "某急性感染性喉炎患儿安静时无症状，活动后出现吸气性喉鸣和呼吸困难，肺部听诊呼吸音清晰，该患儿可能患有喉梗阻的程度是",
+    "options": {
+      "A": "I级",
+      "B": "Ⅱ级",
+      "C": "Ⅲ级",
+      "D": "Ⅳ级",
+      "E": "V级"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "16",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "安静无明显症状，活动后才有喉鸣与呼吸困难，符合题目传统Ⅰ级。",
+      "transfer": "临床优先关注静息喉鸣、胸壁凹陷、低氧和意识变化，避免因检查激惹患儿。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b2-up-professional-ped-a-17",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "先天性甲状腺功能减退症的临床表现，错误的是",
+    "options": {
+      "A": "身材矮小",
+      "B": "智力下降",
+      "C": "常有便秘",
+      "D": "安静少哭",
+      "E": "身材正常"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "17",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "甲状腺激素不足可影响神经发育、生长和胃肠动力，多数新生儿早期并无典型表现。",
+      "transfer": "出生筛查及早确诊、治疗能改善预后，不能等到出现矮小才检查。"
+    },
+    "topic": "child-endocrine",
+    "uncertainty": "新生儿期身长可暂时正常，身材矮小多见于未经治疗后出现的生长受限。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-18",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿先天性甲状腺功能减退较早出现的症状是",
+    "options": {
+      "A": "腹胀",
+      "B": "贫血、面色苍黄",
+      "C": "生理性黄疸时间延长",
+      "D": "呼吸、心率慢",
+      "E": "纳差、吃奶缓慢"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "18",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "持续黄疸可较早见于先天性甲减，其他表现包括嗜睡、便秘和喂养困难。",
+      "transfer": "仍应按持续黄疸路径排除胆汁淤积，并查看新生儿筛查、TSH 和游离 T₄ 结果。"
+    },
+    "topic": "child-endocrine"
+  },
+  {
+    "id": "b2-up-professional-ped-a-19",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "临床表现为肌张力减低同时伴有无目的、 不自主的动作或动作过多，可呈震颤、舞蹈样动作，睡眠时消失的脑性瘫痪类型为",
+    "options": {
+      "A": "痉挛性瘫痪",
+      "B": "手足徐动型脑瘫",
+      "C": "共济失调型",
+      "D": "混合型",
+      "E": "运动障碍型"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "19",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "不自主运动和波动性肌张力符合运动障碍型，旧题按较具体的手足徐动型判分。",
+      "transfer": "根据主要运动表现分类，同时评估吞咽、交流和运动功能，而非凭单一动作定型。"
+    },
+    "topic": "neurology",
+    "uncertainty": "手足徐动是运动障碍型脑瘫的一种表现，B 与 E 的范围存在重叠。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-20",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对病原体尚未明确的化脓性脑膜炎患儿进行抗生素治疗，首选",
+    "options": {
+      "A": "头孢呋辛钠",
+      "B": "青霉素",
+      "C": "阿米卡星",
+      "D": "头孢曲松钠",
+      "E": "万古霉素"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "20",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "部分年龄组在病原未明的细菌性脑膜炎可经验使用头孢曲松，随后依据病原和药敏调整。",
+      "transfer": "新生儿、耐药风险或特殊宿主需不同覆盖，不能把单药方案用于所有年龄和地区。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-up-professional-ped-a-21",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "除心理治疗和健康教育外，作为注意缺陷多动障碍治疗的一线药物是",
+    "options": {
+      "A": "中枢兴奋剂",
+      "B": "镇静剂",
+      "C": "糖皮质激素",
+      "D": "β受体拮抗剂",
+      "E": "钙通道阻滞剂"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "21",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "达到药物治疗指征的学龄儿童，部分中枢兴奋剂是常用一线选择。",
+      "transfer": "年龄较小优先考虑家长训练等行为支持；开始药物后要监测生长、血压、睡眠与症状变化。"
+    },
+    "topic": "child-growth"
+  },
+  {
+    "id": "b2-up-professional-ped-a-22",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "婴儿化脓性脑膜炎，脑膜刺激征不明显是由于",
+    "options": {
+      "A": "机体反应差",
+      "B": "颅缝与囟门未闭，对颅内压起缓冲作用",
+      "C": "脑膜炎症反应弱",
+      "D": "颈肌不发达",
+      "E": "大脑处于抑制状态"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "22",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "婴儿颅缝与囟门尚未闭合，且临床表现常不典型，不能依赖颈项强直识别。",
+      "transfer": "注意发热或低体温、喂养差、易激惹、囟门膨隆和惊厥，疑似即急评。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-up-professional-ped-a-23",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "苯丙酮尿症低苯丙氨酸饮食控制至少应持续到",
+    "options": {
+      "A": "婴儿期以后",
+      "B": "幼儿期以后",
+      "C": "学龄期以后",
+      "D": "青春期以后",
+      "E": "终身控制"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "23",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "长期控制苯丙氨酸有助于保护认知及神经功能，也关系未来妊娠管理。",
+      "transfer": "按代谢专科监测并调整饮食、补充剂或药物，不能到青春期便自行停治。"
+    },
+    "topic": "genetics",
+    "uncertainty": "参考为青春期后，需治疗的苯丙氨酸羟化酶缺乏通常应终身管理。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-24",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "苯丙酮尿症患儿初现呕吐、喂养困难、生长缓慢等症状通常在",
+    "options": {
+      "A": "出生后1～2个月",
+      "B": "出生后3～6个月",
+      "C": "出生后7～9个月",
+      "D": "出生后10～12个月",
+      "E": "出生后1～2岁"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "24",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "未治疗患儿出生时常无典型症状，之后才逐渐出现喂养、生长或神经发育问题。",
+      "transfer": "依靠新生儿筛查及确证检查尽早启动干预，不等待出现可见症状。"
+    },
+    "topic": "genetics",
+    "uncertainty": "症状出现时间有个体差异，不能用 3～6 个月作为筛查或诊断起点。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-25",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下抗结核药物中属于全杀菌药的是",
+    "options": {
+      "A": "异烟肼",
+      "B": "链霉素",
+      "C": "吡嗪酰胺",
+      "D": "乙胺丁醇",
+      "E": "氨硫脲"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "25",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "异烟肼对代谢活跃的结核分枝杆菌具有明显杀菌作用。",
+      "transfer": "旧题按杀菌作用分类，实际联合用药还要覆盖不同病灶和菌群，并依据药敏和指南管理。"
+    },
+    "topic": "tuberculosis"
+  },
+  {
+    "id": "b2-up-professional-ped-a-26",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性血行播散性肺结核的化疗总疗程为",
+    "options": {
+      "A": "3个月以上",
+      "B": "6个月以上",
+      "C": "9个月以上",
+      "D": "12个月以上",
+      "E": "18个月以上"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "73",
+      "number": "26",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "重症儿童需专科评估，尤其要查是否累及中枢神经系统。",
+      "transfer": "区分药物敏感肺结核与复杂肺外结核的方案，不按一个固定时长处理所有病例。"
+    },
+    "topic": "tuberculosis",
+    "uncertainty": "播散性结核不一律治疗 18 个月，疗程要看受累部位、耐药和治疗反应。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-27",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "蛔虫病最常见的并发症是",
+    "options": {
+      "A": "胆道蛔虫病",
+      "B": "肠穿孔",
+      "C": "肠梗阻",
+      "D": "腹膜炎",
+      "E": "阑尾炎"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "74",
+      "number": "27",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "虫体进入胆道可出现急性腹痛，儿童也可因肠内虫体聚集发生梗阻。",
+      "transfer": "有发热、黄疸、剧烈腹痛或不排便排气时，先评估并发症，不按普通驱虫处理。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "胆道蛔虫病是经典并发症，但不同人群中并发症频率不同。"
+  }
+]

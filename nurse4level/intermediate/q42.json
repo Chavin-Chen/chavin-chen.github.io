@@ -1,0 +1,443 @@
+[
+  {
+    "id": "b2-up-related-edu-b-58",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "B 型题",
+    "stem": "对项目计划进行的评价活动是",
+    "options": {
+      "A": "形成评价",
+      "B": "过程评价",
+      "C": "效应评价",
+      "D": "结局评价",
+      "E": "总结评价"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "21",
+      "number": "58",
+      "answerPage": "21"
+    },
+    "analysis": {
+      "reason": "形成评价常在正式实施前评估计划是否合适、可行及可接受。",
+      "transfer": "结合小范围试点和受众反馈，正式推出前修改计划。"
+    },
+    "topic": "health-evaluation",
+    "sharedOptions": "b2-up-related-edu-b-57-58"
+  },
+  {
+    "id": "b2-up-related-edu-b-59",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "B 型题",
+    "stem": "对患者有关疾病问题的解答属于",
+    "options": {
+      "A": "随诊教育",
+      "B": "咨询教育",
+      "C": "病房教育",
+      "D": "入院教育",
+      "E": "健康教育处方"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "21",
+      "number": "59",
+      "answerPage": "21"
+    },
+    "analysis": {
+      "reason": "以患者或家属所提问题为起点的双向解答，属于咨询教育。",
+      "transfer": "先澄清问题和期望，再说明措施及必要的随访。"
+    },
+    "topic": "health-settings",
+    "sharedOptions": "b2-up-related-edu-b-59-60"
+  },
+  {
+    "id": "b2-up-related-edu-b-60",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "B 型题",
+    "stem": "对探视制度等医院规章制度的教育属于",
+    "options": {
+      "A": "随诊教育",
+      "B": "咨询教育",
+      "C": "病房教育",
+      "D": "入院教育",
+      "E": "健康教育处方"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "21",
+      "number": "60",
+      "answerPage": "21"
+    },
+    "analysis": {
+      "reason": "对环境、规章和人员安排的介绍帮助患者适应住院，通常属于入院教育。",
+      "transfer": "优先提供安全与求助相关信息，再按身体状态分次给其他信息。"
+    },
+    "topic": "health-settings",
+    "sharedOptions": "b2-up-related-edu-b-59-60"
+  },
+  {
+    "id": "b1-related-ipc-a-1",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "WHO提出的有效控制医院感染的关键措施不包括",
+    "options": {
+      "A": "消毒灭菌",
+      "B": "预防接种",
+      "C": "无菌技术",
+      "D": "隔离措施",
+      "E": "合理使用抗生素"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "12",
+      "answerPage": "12",
+      "number": "1"
+    },
+    "analysis": {
+      "reason": "所列消毒、无菌操作、传播隔离及合理使用抗菌药是常见院感控制措施。医护和住院人群的适宜疫苗接种也可降低可预防感染风险。",
+      "transfer": "区分器械与环境控制、临床操作、职业保护及疫苗预防，它们可以同时实施。"
+    },
+    "topic": "ipc-surveillance",
+    "uncertainty": "旧题限定的是传统消毒隔离措施清单，接种也是现代感染防控的重要手段。"
+  },
+  {
+    "id": "b1-related-ipc-a-2",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于医院感染的是",
+    "options": {
+      "A": "新生儿出生后48小时内出现的水痘",
+      "B": "非生物因子刺激产生的炎症表现",
+      "C": "创伤产生的炎症表现",
+      "D": "原有的慢性感染在医院内急性发作",
+      "E": "阑尾炎切除术后第3天手术切口有脓性分泌物"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "12",
+      "answerPage": "12",
+      "number": "2"
+    },
+    "analysis": {
+      "reason": "术后切口出现脓性分泌物提示手术部位感染。医院感染需考虑感染是否与医疗过程有关，以及入院时是否已存在。",
+      "transfer": "用手术类型、症状、切口层次和监测定义判断，不能只靠发热或住院天数归类。"
+    },
+    "topic": "ipc-surveillance"
+  },
+  {
+    "id": "b1-related-ipc-a-3",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "对内源性感染，正确的描述是",
+    "options": {
+      "A": "病原体通过医护人员的手导致的感染",
+      "B": "由使用抗菌药物导致的肠道菌群失调引起腹泻",
+      "C": "由蚊虫叮咬导致的感染",
+      "D": "由深静脉置管导致的血液感染",
+      "E": "输血导致乙肝病毒感染"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "12",
+      "answerPage": "12",
+      "number": "3"
+    },
+    "analysis": {
+      "reason": "菌群扰动使原有菌群失衡，或让已定植病原过度生长，是内源性感染的一种机制。",
+      "transfer": "区分病原如何到达人体，以及是否已有临床感染。导管也可能让患者自身皮肤菌进入血流。"
+    },
+    "topic": "ipc-surveillance",
+    "uncertainty": "抗菌药相关腹泻也可由非感染性原因引起，腹泻本身不足以确诊感染。"
+  },
+  {
+    "id": "b1-related-ipc-a-4",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "对有内源性感染危险的患者所采取的预防原则是",
+    "options": {
+      "A": "阻止细菌定植",
+      "B": "预防性使用广谱抗生素",
+      "C": "明确和适当治疗患者的潜在病灶",
+      "D": "采用全部去污染",
+      "E": "实施传染性隔离"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "12",
+      "answerPage": "12",
+      "number": "4"
+    },
+    "analysis": {
+      "reason": "查明并适当处理潜在感染灶，有助减少微生物从原有部位侵入其他部位的风险。",
+      "transfer": "同时减少不必要侵入装置和抗菌药暴露，按患者自身风险选择干预。"
+    },
+    "topic": "ipc-surveillance"
+  },
+  {
+    "id": "b1-related-ipc-a-5",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，67岁。因肠癌入院手术治疗，术后 3天仍有中等热度并出现肺部感染的症状和体征，此患者属于",
+    "options": {
+      "A": "慢性感染",
+      "B": "院外感染",
+      "C": "并发症",
+      "D": "难治疗性感染",
+      "E": "医院感染"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "12",
+      "answerPage": "12",
+      "number": "5"
+    },
+    "analysis": {
+      "reason": "若入院时无肺部感染且满足相应临床或监测指标，术后新发肺炎可计为医院感染。",
+      "transfer": "“术后并发症”和“医院感染”可能同时成立，因为两者回答的问题不同。"
+    },
+    "topic": "ipc-surveillance",
+    "uncertainty": "术后第 3 天出现症状不能单独证明住院后获得，需查入院状态和监测定义。"
+  },
+  {
+    "id": "b1-related-ipc-a-6",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "有关医院感染，正确的描述是",
+    "options": {
+      "A": "患者住院期间出现的感染症状",
+      "B": "患者出院后出现的感染症状",
+      "C": "感染和发病同时发生在医院内",
+      "D": "陪护者是医院感染的主要对象",
+      "E": "住院患者在医院内获得的感染"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "12",
+      "answerPage": "12",
+      "number": "6"
+    },
+    "analysis": {
+      "reason": "医院感染指在医疗过程中获得的感染。症状可以在住院时出现，也可能在出院后才显现。",
+      "transfer": "归类先核查入院时有无感染，再看暴露史和适用的疾病监测时间窗。"
+    },
+    "topic": "ipc-surveillance"
+  },
+  {
+    "id": "b1-related-ipc-a-7",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "护士因针刺伤导致的感染属于",
+    "options": {
+      "A": "难预防性感染",
+      "B": "职业感染",
+      "C": "医院感染",
+      "D": "自身感染",
+      "E": "环境感染"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "12",
+      "answerPage": "12",
+      "number": "7"
+    },
+    "analysis": {
+      "reason": "感染可发生于医护工作相关暴露后，按我国院感监测原则，医务人员在医院内获得的相应感染也可纳入医院感染。",
+      "transfer": "区分此次针刺是否只是暴露、是否确已感染，以及是否需纳入职业暴露管理和监测。"
+    },
+    "topic": "occupational-exposure",
+    "uncertainty": "“医院感染”和“职业感染”可同时成立，选项分属不同分类维度。"
+  },
+  {
+    "id": "b1-related-ipc-a-8",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "对无明确潜伏期的感染，判断医院感染的标准是",
+    "options": {
+      "A": "入院6小时后发生的感染",
+      "B": "入院12小时后发生的感染",
+      "C": "入院24小时后发生的感染",
+      "D": "入院36小时后发生的感染",
+      "E": "入院48小时后发生的感染"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "12–13",
+      "answerPage": "13",
+      "number": "8"
+    },
+    "analysis": {
+      "reason": "题目用无明确潜伏期情形下的旧式时间界限作答。是否医院感染需结合入院情况、暴露与感染的特定监测条件。",
+      "transfer": "快速比较时可用时间作线索；手术部位、导管及其他感染的具体时间窗应分别核查。"
+    },
+    "topic": "ipc-surveillance",
+    "uncertainty": "48 小时为传统判定口径之一，现应按感染类型与监测定义归类。"
+  },
+  {
+    "id": "b1-related-ipc-a-9",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，35岁。剖宫产术后拔除导尿管第 2天，出现尿频、尿急、尿痛等刺激症状，下腹触痛，肾区叩痛，伴发热，尿检白细胞≥10 个/HP，抗生素治疗有效。应诊断为",
+    "options": {
+      "A": "腹部感染，属医院感染",
+      "B": "生殖系统感染，属医院感染",
+      "C": "尿路感染，属医院感染",
+      "D": "生殖系统感染，非医院感染",
+      "E": "术后感染，非医院感染"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "13",
+      "answerPage": "13",
+      "number": "9"
+    },
+    "analysis": {
+      "reason": "拔管后出现尿频、尿急、尿痛及发热，尿白细胞增多，支持住院中新发尿路感染。",
+      "transfer": "临床诊断和导尿管相关感染监测要分开看，后者还需核对置管天数、拔管与发病时间及培养等标准。"
+    },
+    "topic": "ipc-surveillance"
+  },
+  {
+    "id": "b1-related-ipc-a-10",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "在人群中，长期携带致病性金黄色葡萄球菌者为",
+    "options": {
+      "A": "25%",
+      "B": "15%",
+      "C": "5%",
+      "D": "1%",
+      "E": "0.5%"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "13",
+      "answerPage": "13",
+      "number": "10"
+    },
+    "analysis": {
+      "reason": "金黄色葡萄球菌可长期或间歇定植于鼻前庭、皮肤等部位。定植率会随群体和检查方案改变。",
+      "transfer": "区分定植与临床感染；检测阳性是否需要措施取决于人群、病区和风险。"
+    },
+    "topic": "ipc-surveillance",
+    "uncertainty": "长期携带率受人群、取样部位及定义影响，15%不能作为通用值。"
+  },
+  {
+    "id": "b1-related-ipc-a-11",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "原位菌群失调是指",
+    "options": {
+      "A": "有外来菌入侵",
+      "B": "正常菌群定位转移",
+      "C": "正常菌群出现移位",
+      "D": "正常菌群出现种类结构变化",
+      "E": "正常菌群未偏离正常生理组合"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "13",
+      "answerPage": "13",
+      "number": "11"
+    },
+    "analysis": {
+      "reason": "原位菌群失调是指微生物在原来部位的组成或丰度平衡改变，未必伴随转移。",
+      "transfer": "区别原位生态变化与菌群移位。抗菌药使用可改变原有菌群，屏障损伤可使微生物进入新的部位。"
+    },
+    "topic": "ipc-surveillance"
+  },
+  {
+    "id": "b1-related-ipc-a-12",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "微生态平衡是指正常微生物与不同宿主在不同发育阶段动态的生理组合，达到三个方面的平衡，即定位、定量及",
+    "options": {
+      "A": "定性",
+      "B": "定群",
+      "C": "定比",
+      "D": "定植",
+      "E": "定点"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "13",
+      "answerPage": "13",
+      "number": "12"
+    },
+    "analysis": {
+      "reason": "传统微生态概括中的定性是菌种构成，定量是数量关系，定位是所在组织环境。",
+      "transfer": "同一种微生物因部位改变或数量剧增，可能从正常成员变为致病线索。"
+    },
+    "topic": "ipc-surveillance"
+  },
+  {
+    "id": "b1-related-ipc-a-13",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "医院感染中最常见的病原体是",
+    "options": {
+      "A": "病毒",
+      "B": "细菌",
+      "C": "衣原体",
+      "D": "真菌",
+      "E": "肺孢子虫"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "13",
+      "answerPage": "13",
+      "number": "13"
+    },
+    "analysis": {
+      "reason": "细菌是许多常见医院感染的重要病原类别。不同病区和感染部位的病原谱不同。",
+      "transfer": "经验判断需结合感染部位、侵入设备、局部流行病学和微生物结果。"
+    },
+    "topic": "ipc-surveillance"
+  }
+]

@@ -1,0 +1,451 @@
+[
+  {
+    "id": "b2-up-basics-ped-a-15",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "小儿结核病中最严重的类型是",
+    "options": {
+      "A": "结核性脑膜炎",
+      "B": "原发性肺结核",
+      "C": "结核性胸膜炎",
+      "D": "血行播散性肺结核",
+      "E": "肠结核"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "15",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "结核性脑膜炎是危重结核类型，可能出现颅压增高和神经后遗症。",
+      "transfer": "婴幼儿及密接者若出现持续发热、嗜睡、呕吐或神经异常，应及时检查。"
+    },
+    "topic": "tuberculosis"
+  },
+  {
+    "id": "b2-up-basics-ped-a-16",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "蛔虫在体内生存的时间一般为",
+    "options": {
+      "A": "3个月",
+      "B": "6个月",
+      "C": "10个月",
+      "D": "1年",
+      "E": "2年"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "16",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "题库用 1 年作为常见估计，虫体寿命和反复暴露均影响症状持续时间。",
+      "transfer": "粪便虫卵和病史有助评估肠道阶段，不能靠症状出现时间推算虫龄。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "蛔虫成虫寿命通常约 1～2 年，不能精确限定为 1 年。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-17",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "小儿生理性贫血常出现在出生后",
+    "options": {
+      "A": "1～2周",
+      "B": "3～4周",
+      "C": "1～2个月",
+      "D": "2～3个月",
+      "E": "2～4个月"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "17",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "足月婴儿血红蛋白常在生后约 2～3 个月达生理低谷，随后回升。",
+      "transfer": "早产儿低谷可更早且更低；明显症状或下降过度需评估其他病因。"
+    },
+    "topic": "anemia"
+  },
+  {
+    "id": "b2-up-basics-ped-a-18",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "正常5岁儿童的舒张压为",
+    "options": {
+      "A": "40 mmHg",
+      "B": "50 mmHg",
+      "C": "60 mmHg",
+      "D": "70 mmHg",
+      "E": "80 mmHg"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "18",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "儿童血压随年龄、体型及活动变化，舒张压不能用单一年龄公式精准划界。",
+      "transfer": "使用合适袖带，安静时复测，并按儿童参考表判读。"
+    },
+    "topic": "circulation",
+    "uncertainty": "60 mmHg 是教学近似值；个体判断需结合年龄、性别、身高和测量条件。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-19",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "风湿活动的重要标志是",
+    "options": {
+      "A": "红细胞沉降率增快",
+      "B": "C反应蛋白升高",
+      "C": "黏蛋白升高",
+      "D": "血沉增快，C反应蛋白升高",
+      "E": "血沉增快，C反应蛋白和黏蛋白升高"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "19",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "这些可伴炎症活动，但均非特异性；急性风湿热需结合临床表现及近期 A 组链球菌感染证据。",
+      "transfer": "区分炎症监测与确诊条件，并留意心脏受累。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "血沉与 CRP 可辅助，黏蛋白并非现代风湿热常用诊断标准。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-20",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "传染病流行过程的三个基本环节是",
+    "options": {
+      "A": "病原体、环境、宿主",
+      "B": "发现、传播、控制",
+      "C": "动物、环境、人",
+      "D": "传染源、传播途径、人群易感性",
+      "E": "病原体存在、环境污染、人的生活习惯"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "20",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "传播链包括传染源、传播途径和易感人群。",
+      "transfer": "防控措施分别对应及时识别与管理传染源、阻断传播以及保护易感者。"
+    },
+    "topic": "ipc-surveillance"
+  },
+  {
+    "id": "b1-basics-ped-b-1",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "强碱中毒的途径是",
+    "options": {
+      "A": "消化道吸收",
+      "B": "皮肤接触",
+      "C": "呼吸道吸入",
+      "D": "注入吸收",
+      "E": "经泌尿道吸收"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "1"
+    },
+    "analysis": {
+      "reason": "皮肤接触强碱可造成腐蚀损伤，故按题设选择 B。不同部位的暴露会产生不同风险。",
+      "transfer": "先识别暴露途径、部位及程度，避免将皮肤接触处置套到误服等情况。"
+    },
+    "topic": "emergency-med",
+    "sharedOptions": "b1-basics-ped-b-1-2",
+    "uncertainty": "强碱也可经消化道或眼部暴露，题干缺少具体情境。"
+  },
+  {
+    "id": "b1-basics-ped-b-2",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "有机磷中毒的途径是",
+    "options": {
+      "A": "消化道吸收",
+      "B": "皮肤接触",
+      "C": "呼吸道吸入",
+      "D": "注入吸收",
+      "E": "经泌尿道吸收"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "2"
+    },
+    "analysis": {
+      "reason": "按题设中的传统举例，误服可由消化道吸收。职业和环境暴露还可经皮肤、呼吸道发生。",
+      "transfer": "问吸收途径要看暴露史；各途径都可能造成胆碱能症状，临床还看暴露持续情况。"
+    },
+    "topic": "emergency-med",
+    "sharedOptions": "b1-basics-ped-b-1-2",
+    "uncertainty": "有机磷也可经皮肤和呼吸道吸收，A 只对应误服。"
+  },
+  {
+    "id": "b1-basics-ped-b-3",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "引起流行性腮腺炎的病原体是",
+    "options": {
+      "A": "副黏病毒",
+      "B": "疱疹病毒",
+      "C": "链球菌",
+      "D": "志贺菌属",
+      "E": "嗜血杆菌"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "3"
+    },
+    "analysis": {
+      "reason": "流行性腮腺炎由腮腺炎病毒引起，归入副黏病毒科。",
+      "transfer": "按病原区分流行性腮腺炎与细菌性腮腺炎，预防包括接种及减少呼吸道传播。"
+    },
+    "topic": "child-infection",
+    "sharedOptions": "b1-basics-ped-b-3-5"
+  },
+  {
+    "id": "b1-basics-ped-b-4",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "引起中毒型细菌性痢疾的病原体是",
+    "options": {
+      "A": "副黏病毒",
+      "B": "疱疹病毒",
+      "C": "链球菌",
+      "D": "志贺菌属",
+      "E": "嗜血杆菌"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "4"
+    },
+    "analysis": {
+      "reason": "细菌性痢疾典型由志贺菌引起。中毒型可出现明显全身反应或神经系统表现。",
+      "transfer": "高热、意识改变或循环异常的严重度判断先于病名确认，并结合粪便病原学。"
+    },
+    "topic": "child-infection",
+    "sharedOptions": "b1-basics-ped-b-3-5"
+  },
+  {
+    "id": "b1-basics-ped-b-5",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "引起猩红热的病原体是",
+    "options": {
+      "A": "副黏病毒",
+      "B": "疱疹病毒",
+      "C": "链球菌",
+      "D": "志贺菌属",
+      "E": "嗜血杆菌"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "5"
+    },
+    "analysis": {
+      "reason": "猩红热由产毒素的 A 组链球菌引起，常伴咽炎、触感粗糙的皮疹等。",
+      "transfer": "同一病原可造成不同综合征。猩红热确认结合症状与链球菌检测。"
+    },
+    "topic": "child-infection",
+    "sharedOptions": "b1-basics-ped-b-3-5"
+  },
+  {
+    "id": "b2-up-basics-ped-b-21",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "卡介苗疫苗开始接种的时间是",
+    "options": {
+      "A": "出生时",
+      "B": "出生后 2 个月",
+      "C": "出生后 3 个月",
+      "D": "出生后 18 个月",
+      "E": "3 岁"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "21",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "国家免疫规划通常安排出生时接种卡介苗，以保护婴幼儿免受重症结核。",
+      "transfer": "低出生体重、免疫系统异常或密切接触史时按专门程序评估。"
+    },
+    "topic": "child-infection",
+    "sharedOptions": "b2-up-basics-ped-b-21-25"
+  },
+  {
+    "id": "b2-up-basics-ped-b-22",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "百白破疫苗开始接种的时间是",
+    "options": {
+      "A": "出生时",
+      "B": "出生后 2 个月",
+      "C": "出生后 3 个月",
+      "D": "出生后 18 个月",
+      "E": "3 岁"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "22",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "3 月龄是旧免疫程序的首剂时间。",
+      "transfer": "核对现行程序与既往接种记录，区分不同年龄和补种规则。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "2025 年起首剂提前至 2 月龄，2026 年版程序沿用。",
+    "sharedOptions": "b2-up-basics-ped-b-21-25"
+  },
+  {
+    "id": "b2-up-basics-ped-b-23",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "麻腮风疫苗开始接种的时间是",
+    "options": {
+      "A": "出生时",
+      "B": "出生后 2 个月",
+      "C": "出生后 3 个月",
+      "D": "出生后 18 个月",
+      "E": "3 岁"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "23",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "参考答案沿用历史程序口径。现行国家免疫规划将麻腮风分别安排在 8 月龄与 18 月龄。",
+      "transfer": "按疫苗全称和剂次查现行表，不能把加强或第二剂当作首剂。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "当前首剂为 8 月龄、18 月龄为第 2 剂，题中无现行首剂选项。",
+    "sharedOptions": "b2-up-basics-ped-b-21-25"
+  },
+  {
+    "id": "b2-up-basics-ped-b-24",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "脊髓灰质炎疫苗开始接种的时间是",
+    "options": {
+      "A": "出生时",
+      "B": "出生后 2 个月",
+      "C": "出生后 3 个月",
+      "D": "出生后 18 个月",
+      "E": "3 岁"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "24",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "当前首剂脊灰灭活疫苗在 2 月龄接种。",
+      "transfer": "区分肌注灭活疫苗和口服减毒疫苗，按当前免疫程序和既往剂次执行。"
+    },
+    "topic": "child-infection",
+    "sharedOptions": "b2-up-basics-ped-b-21-25"
+  },
+  {
+    "id": "b2-up-basics-ped-b-25",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "乙型肝炎疫苗开始接种的时间是",
+    "options": {
+      "A": "出生时",
+      "B": "出生后 2 个月",
+      "C": "出生后 3 个月",
+      "D": "出生后 18 个月",
+      "E": "3 岁"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "25",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "首剂通常在出生后尽早、按程序在 24 小时内接种。",
+      "transfer": "母亲乙肝表面抗原阳性时还需按母婴阻断流程评估免疫球蛋白。"
+    },
+    "topic": "child-infection",
+    "sharedOptions": "b2-up-basics-ped-b-21-25"
+  }
+]

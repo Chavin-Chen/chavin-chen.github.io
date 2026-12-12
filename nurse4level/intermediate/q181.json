@@ -1,0 +1,443 @@
+[
+  {
+    "id": "b2-practice-ped-a-38",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "小儿男，身长108cm,体重21kg。身长中点位于脐与耻骨联合之间，腕部骨化中心已出现7个，出现1个恒牙。其可能年龄是",
+    "options": {
+      "A": "6岁",
+      "B": "7岁",
+      "C": "8岁",
+      "D": "9岁",
+      "E": "5岁"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "42",
+      "number": "38",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "第一恒磨牙常在学龄初期萌出。身材、骨龄及牙龄的变化具有个体差异。",
+      "transfer": "生长评估以已知年龄和连续测量为基准，牙龄仅作辅助线索。"
+    },
+    "topic": "child-growth",
+    "uncertainty": "约 6 岁是按恒牙及骨化中心估计，体格和出牙时间不能精确推断年龄。"
+  },
+  {
+    "id": "b2-practice-ped-a-39",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿男，4个月。到儿保门诊体检，体检结果发现发育异常的情况是",
+    "options": {
+      "A": "前囟未闭，呈1.5cm×1.5cm",
+      "B": "拥抱反射消失",
+      "C": "乳牙未萌出",
+      "D": "头不能抬起",
+      "E": "不能伸手取物"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "42",
+      "number": "39",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "4 月龄俯卧时一般应有明显抬头和早期头控，完全不能抬头值得评估。未长牙在此月龄并不异常。",
+      "transfer": "早产儿使用矫正年龄。结合肌张力、对称性、视听反应及后续里程碑做筛查。"
+    },
+    "topic": "child-growth"
+  },
+  {
+    "id": "b2-practice-ped-a-40",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "小儿男,2岁。身高87cm,此时小儿身高中点的位置是",
+    "options": {
+      "A": "身高中点在脐上",
+      "B": "身高中点在脐下",
+      "C": "身高中点正对肚脐",
+      "D": "身高中点在耻骨联合上缘",
+      "E": "身高中点在耻骨联合下缘"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "42",
+      "number": "40",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "随年龄增长，下肢相对躯干增长，身高中点逐渐向下移动。",
+      "transfer": "疑比例异常时，应按标准测量坐高和身长并与同龄参考比较。"
+    },
+    "topic": "child-growth",
+    "uncertainty": "身高中点约在脐部是传统近似，体格比例不能仅凭一个位置判定发育。"
+  },
+  {
+    "id": "b2-practice-ped-a-41",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "婴儿女，现阶段对食物味道的轻微改变非常敏感，可推断该婴儿的年龄是",
+    "options": {
+      "A": "2～3个月",
+      "B": "4～5个月",
+      "C": "5～6个月",
+      "D": "6～7个月",
+      "E": "7～8个月"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "42",
+      "number": "41",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "婴儿早期已有味觉，喂养经历会影响其对不同味道的接受。",
+      "transfer": "判断月龄或发育应依真实年龄和成组里程碑，辅食时逐步引入多种适宜食物。"
+    },
+    "topic": "child-growth",
+    "uncertainty": "对味道敏感无法独立推断为 4～5 个月，味觉发育及表现有个体差异。"
+  },
+  {
+    "id": "b2-practice-ped-a-42",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "儿童女,4岁。身高108cm,体重18.5kg，牙齿20颗。该儿童发育状况为",
+    "options": {
+      "A": "矮小症",
+      "B": "性早熟",
+      "C": "发育迟缓",
+      "D": "身材高大",
+      "E": "在正常范围内"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "42–43",
+      "number": "42",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "4 岁有 20 颗乳牙常在合理范围。身高体重需按性别、年龄在曲线上评估，题设无明确异常证据。",
+      "transfer": "单次测量后看连续趋势，若出现跨百分位下降或增长放缓，安排进一步评估。"
+    },
+    "topic": "child-growth"
+  },
+  {
+    "id": "b2-practice-ped-a-43",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿光疗时出现下列情况时，无须停止蓝光照射的是",
+    "options": {
+      "A": "患儿抽搐",
+      "B": "轻度腹泻",
+      "C": "呼吸暂停",
+      "D": "降低光疗箱内温度，患儿仍高热不退",
+      "E": "患儿持续吵闹"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "43",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "光疗可引起轻度稀便，一般不必因此停疗，应监测水合和体温。抽搐、呼吸暂停或持续高热需及时急评。",
+      "transfer": "根据胆红素趋势决定光疗时长，平时核对喂养、出入量和光疗装置安全。"
+    },
+    "topic": "newborn"
+  },
+  {
+    "id": "b2-practice-ped-a-44",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿，出生后无法母乳喂养，可提供",
+    "options": {
+      "A": "稀释乳",
+      "B": "豆奶",
+      "C": "无乳糖奶粉",
+      "D": "脱脂乳",
+      "E": "酸奶"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "44",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "新生儿需要与月龄匹配的营养和适当溶质浓度，普通牛奶、豆奶或酸奶不能作为等价替代。",
+      "transfer": "有捐赠母乳指征和条件时按医护评估使用。用配方时严格按说明比例冲调。"
+    },
+    "topic": "child-feeding",
+    "uncertainty": "稀释乳是旧题口径，无法母乳喂养时应选适龄婴儿配方，不能随意稀释。"
+  },
+  {
+    "id": "b2-practice-ped-a-45",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "婴儿女，8个月。按我国规定必须接种的疫苗是",
+    "options": {
+      "A": "甲型肝炎灭活疫苗",
+      "B": "流感疫苗",
+      "C": "A+C流脑疫苗",
+      "D": "乙脑灭活疫苗",
+      "E": "麻腮风疫苗"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "45",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "国家免疫规划在 8 月龄安排麻腮风首剂及相应乙脑疫苗，部分地区或程序可用减毒活疫苗替代灭活程序。",
+      "transfer": "核对有效的接种记录与当地免疫程序，遇漏种时按正式补种规则处理。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "8 月龄也应接种麻腮风。灭活乙脑疫苗是否使用须看当地采用的乙脑免疫程序。"
+  },
+  {
+    "id": "b2-practice-ped-a-46",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "婴儿男，8个月。该时期运动发育正常的是",
+    "options": {
+      "A": "俯卧时交替蹬腿",
+      "B": "可抓握细小玩具",
+      "C": "可用双上肢向前爬",
+      "D": "可用手和膝关节熟练支撑爬",
+      "E": "可扶站"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "46",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "婴儿可能先用双臂和腹部向前移动，再逐渐发展手膝爬行。爬行方式与出现时间不固定。",
+      "transfer": "观察动作的进展与左右对称，避免凭某一周未出现一种爬法判定迟缓。"
+    },
+    "topic": "child-growth",
+    "uncertainty": "8 月龄可出现腹爬等移动方式，抓握或扶站也可能在相邻月龄出现。"
+  },
+  {
+    "id": "b2-practice-ped-a-47",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "婴儿女，体重9kg，身高75cm，头围45cm， 牙齿8个。此时期运动发育可以",
+    "options": {
+      "A": "可弯腰捡东西",
+      "B": "会爬台阶",
+      "C": "能双脚跳",
+      "D": "会跑步",
+      "E": "会一页一页地翻书"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "47",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "所列体格与约 1 岁相符，部分婴幼儿此阶段能站立并尝试弯腰。跑、跳及逐页翻书通常更晚。",
+      "transfer": "在安全处观察既有动作和进度，结合站立、扶走、独走等多个里程碑。"
+    },
+    "topic": "child-growth",
+    "uncertainty": "根据体格和出牙只能大致估计年龄，独站、弯腰拾物的出现时间也会有个体差异。"
+  },
+  {
+    "id": "b2-practice-ped-a-48",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "婴儿女，9个月。身高70cm，体重6kg， 7个月开始添加稀饭，仍以母乳为主，会爬，能独站，能懂“再见”等词句。该名婴儿可能是",
+    "options": {
+      "A": "生长激素缺乏",
+      "B": "正常儿童",
+      "C": "营养不良",
+      "D": "矮小症",
+      "E": "呆小症"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "48",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "9 月龄体重偏低且辅食种类及数量可能不足，应进一步评估能量、蛋白及微量营养素摄入。",
+      "transfer": "计算身长别体重和年龄别体重，并结合既往增长趋势、喂养量和慢性腹泻等症状确认。"
+    },
+    "topic": "child-growth"
+  },
+  {
+    "id": "b2-practice-ped-a-49",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "婴儿女,3个月。人工喂养，体重6kg,现阶段每日需要的能量是",
+    "options": {
+      "A": "500kcal",
+      "B": "600kcal",
+      "C": "630kcal",
+      "D": "700kcal",
+      "E": "1 000kcal"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "49",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "按该估算 6 kg × 105 kcal/kg 为 630 kcal。婴儿能量需求受月龄、体重、病情和生长速度影响。",
+      "transfer": "核实实际摄入与生长曲线，避免为了达固定热量擅自浓缩配方。"
+    },
+    "topic": "child-feeding",
+    "uncertainty": "630 kcal 来自题库用的约 105 kcal/kg 估算，实际需要量按生长和喂养指标调整。"
+  },
+  {
+    "id": "b2-practice-ped-a-50",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "幼儿女，3岁。体重14kg，每天摄人的总能量1300kcal,其中蛋白质供能占15%，脂类供能占30%，碳水化合物供能占55%。 对于该膳食的评价是",
+    "options": {
+      "A": "总能量摄入不足，三大产能营养素供给比例合理",
+      "B": "总能量摄人过多，三大产能营养素供给比例不合理",
+      "C": "总能量摄人合理，三大产能营养素供给比例不合理",
+      "D": "总能量摄入合理，三大产能营养素供给比例合理",
+      "E": "总能量摄人不足，三大产能营养素供给比例不合理"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "50",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "给出的供能比例和总能量可落在该年龄的常见合理范围，实际还要看生长和活动。",
+      "transfer": "在比例之外检查食物种类、铁及钙供给、蔬果，以及体重增长趋势。"
+    },
+    "topic": "child-feeding"
+  },
+  {
+    "id": "b2-practice-ped-a-51",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "早产儿,女,出生体重2.3kg。放入温箱，出生后第3天，应调整温箱温度至",
+    "options": {
+      "A": "35℃",
+      "B": "34℃",
+      "C": "33℃",
+      "D": "32℃",
+      "E": "31℃"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "51",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "保温目标是维持适宜体温，暖箱需按胎龄、皮肤温度、湿度及当日状况调整。",
+      "transfer": "使用皮肤伺服控温时核对探头位置，观察低温、过热、失水和呼吸变化。"
+    },
+    "topic": "newborn",
+    "uncertainty": "33 ℃ 是题库经验值，暖箱温度不能只依据出生体重和出生天数设定。"
+  },
+  {
+    "id": "b2-practice-ped-a-52",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "维生素D缺乏性佝偻病和维生素D缺乏性手足抽搐症的发病机制区别是",
+    "options": {
+      "A": "钙代谢异常",
+      "B": "磷代谢异常",
+      "C": "维生素 D缺乏",
+      "D": "神经兴奋增高",
+      "E": "甲状旁腺激素分泌不同"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "52",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "维生素 D 缺乏可减少肠钙吸收，若甲状旁腺代偿不足，游离钙下降更明显，可出现手足搐搦。",
+      "transfer": "比较血钙、血磷、甲状旁腺激素和骨骼表现。发生抽搐时优先处理急性低钙等病因。"
+    },
+    "topic": "child-endocrine"
+  },
+  {
+    "id": "b2-practice-ped-a-53",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿女，3岁。平时易患上呼吸道感染。近日诉眼睛干燥，黄昏视物不清。体检发现皮肤干燥，指甲多纹。明确诊断可做的检测是",
+    "options": {
+      "A": "血清锌",
+      "B": "血浆维生素 C",
+      "C": "甲状腺素",
+      "D": "视觉诱发电位",
+      "E": "血浆维生素A测定"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "43",
+      "number": "53",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "眼干、夜盲与皮肤干燥可见于维生素 A 缺乏，血浆视黄醇可辅助评估。",
+      "transfer": "同时询问饮食、吸收障碍与炎症，因为急性感染也可影响测值。按指征补充，避免超量。"
+    },
+    "topic": "child-feeding"
+  }
+]

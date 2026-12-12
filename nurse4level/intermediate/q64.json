@@ -1,0 +1,450 @@
+[
+  {
+    "id": "b2-up-related-management-b-70",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "属于护理环节质量评价的常用指标是",
+    "options": {
+      "A": "行为结果评价",
+      "B": "基础质量评价",
+      "C": "执行医嘱准确率",
+      "D": "基础护理合格率",
+      "E": "加强检查监督"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "30",
+      "number": "70",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "参考答案选择基础护理操作符合标准的比例，体现护理过程质量。",
+      "transfer": "通过结构、过程和结果三类指标共同判断护理质量。"
+    },
+    "topic": "nursing-quality",
+    "uncertainty": "基础护理合格率和医嘱执行准确率都可在不同体系中作为环节质量指标。",
+    "sharedOptions": "b2-up-related-management-b-68-70"
+  },
+  {
+    "id": "b1-professional-med-a-1",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "慢性支气管炎最突出的症状是",
+    "options": {
+      "A": "长期反复咳嗽",
+      "B": "有传染性",
+      "C": "时有胸痛",
+      "D": "反复发热",
+      "E": "小量咯血"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "1",
+      "number": "1",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "“慢性”和“反复”是辨认典型症状的题眼。长期咳嗽、咳痰与慢性支气管炎的临床特征相符。",
+      "transfer": "若题干换成典型哮喘发作，重点会落到症状的发作性和可变性，以及呼气性表现。"
+    },
+    "topic": "airways",
+    "source_url": "https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+  },
+  {
+    "id": "b1-professional-med-a-2",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺气肿患者胸廓呈",
+    "options": {
+      "A": "鸡胸",
+      "B": "扁平胸",
+      "C": "漏斗胸",
+      "D": "桶状胸",
+      "E": "一侧胸廓膨隆"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "1",
+      "number": "2",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "肺过度充气可使胸廓前后径增大，对应桶状胸。",
+      "pitfall": "“一侧膨隆”强调不对称，本题问的是整体胸廓形态。",
+      "transfer": "基础知识卷可以用同一关系反向提问，从体征回推常见关联疾病。"
+    },
+    "topic": "airways",
+    "source_url": "https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+  },
+  {
+    "id": "b1-professional-med-a-3",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "支气管哮喘典型的临床症状是",
+    "options": {
+      "A": "胸闷",
+      "B": "胸痛",
+      "C": "咯血",
+      "D": "干咳",
+      "E": "反复发作性伴有哮鸣音的呼气性呼吸困难"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "1",
+      "number": "3",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "题目问典型组合，关键是反复发作、哮鸣与呼气受限。单有胸闷或干咳的特异性较低。",
+      "pitfall": "严重发作时气流明显减少，听不到明显哮鸣仍可能病情危重。",
+      "transfer": "“典型表现”题辨识症状组合，“严重程度”题则优先看说话能力、血氧、呼吸努力和进气情况等线索。"
+    },
+    "topic": "airways",
+    "source_url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=36"
+  },
+  {
+    "id": "b1-professional-med-a-4",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "重度哮喘的处理不包括",
+    "options": {
+      "A": "补液",
+      "B": "吸氧",
+      "C": "静滴氨茶碱",
+      "D": "注射毛花苷C",
+      "E": "给予糖皮质激素"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "1",
+      "number": "4",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "现行哮喘急性发作管理通常也不采用静脉氨茶碱，因此这道题无法选出唯一的排除项。",
+      "pitfall": "背诵一个排除项，容易漏掉另一项也不符合现行用药原则。",
+      "transfer": "判断某项诊疗措施能否使用时，先确认适用人群和发作场景。"
+    },
+    "topic": "airways",
+    "source_url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=190",
+    "uncertainty": "按现行哮喘急性发作管理，存在不止一个排除项"
+  },
+  {
+    "id": "b1-professional-med-a-5",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "慢性肺源性心脏病患者肺、心功能失代偿期出现神志恍惚、谵妄，则可能出现了",
+    "options": {
+      "A": "休克",
+      "B": "出血",
+      "C": "昏迷",
+      "D": "肺性脑病",
+      "E": "心力衰竭"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "1",
+      "number": "5",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "本题把慢性呼吸病、功能失代偿与新出现的精神神经症状放在一起，提示考虑肺性脑病。",
+      "pitfall": "“昏迷”描述意识状态，本题患者表现为恍惚和谵妄。临床仍需鉴别其他意识障碍原因。",
+      "transfer": "改成病例题时，将气体交换异常的线索与意识状态、药物及代谢异常等信息一起看。"
+    },
+    "topic": "airways",
+    "source_url": "https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+  },
+  {
+    "id": "b1-professional-med-a-6",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "干性支气管扩张是指",
+    "options": {
+      "A": "以干咳为主",
+      "B": "病变局限于上叶",
+      "C": "仅有早晨咳嗽及咳痰",
+      "D": "仅有反复咯血，一般无咳嗽、咳痰",
+      "E": "纤维支气管镜检见支气管黏膜干燥、萎缩"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "2",
+      "number": "6",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "“干性”描述长期症状组合，典型为反复咯血而平时很少咳嗽、咳痰。",
+      "transfer": "将典型脓痰型和咯血主导型分开。反复咯血仍须鉴别结核、肿瘤等，可结合胸部 CT 明确支气管形态。"
+    },
+    "topic": "hemoptysis"
+  },
+  {
+    "id": "b1-professional-med-a-7",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺炎链球菌肺炎最具特征的表现是",
+    "options": {
+      "A": "寒战、高热",
+      "B": "胸痛",
+      "C": "咳嗽",
+      "D": "呼吸困难",
+      "E": "咳铁锈色痰"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "2",
+      "number": "7",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "铁锈色痰是经典大叶性肺炎的痰液线索。发热、咳嗽、胸痛也可见于其他肺炎。",
+      "transfer": "看到特征性表现可提高考虑顺位。确认肺炎还需结合临床和影像，病原判断另看检验及暴露线索。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b1-professional-med-a-8",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "治疗肺炎链球菌肺炎首选的抗生素是",
+    "options": {
+      "A": "青霉素",
+      "B": "红霉素",
+      "C": "庆大霉素",
+      "D": "阿米卡星（丁胺卡那霉素）",
+      "E": "头孢菌素类"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "2",
+      "number": "8",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "青霉素可用于符合用药条件且对其敏感的肺炎链球菌感染。疑似社区获得性肺炎的初始用药要结合病情及耐药情况。",
+      "transfer": "区分“未明确病原时的经验治疗”与“明确病原、药敏后的目标治疗”。"
+    },
+    "topic": "airways",
+    "uncertainty": "题干缺少药敏、病情和治疗场所，无法统一指定首选。"
+  },
+  {
+    "id": "b1-professional-med-a-9",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺结核的好发部位是",
+    "options": {
+      "A": "左肺上叶",
+      "B": "左肺下叶",
+      "C": "右肺中叶",
+      "D": "右肺下叶",
+      "E": "肺尖"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "2",
+      "number": "9",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "继发性肺结核常累及上叶尖后段，也可累及下叶背段。从选项中选有典型部位特征的 E。",
+      "transfer": "部位提示是一条影像线索。出现持久咳嗽、低热或咯血时，仍需结合影像和病原学检测。"
+    },
+    "topic": "tuberculosis",
+    "uncertainty": "题干未区分原发与继发，肺尖是典型继发性病变部位之一。"
+  },
+  {
+    "id": "b1-professional-med-a-10",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列抗结核药物中，属于全杀菌药的是",
+    "options": {
+      "A": "链霉素",
+      "B": "异烟肼",
+      "C": "对氨基水杨酸",
+      "D": "乙胺丁醇",
+      "E": "阿司匹林"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "2",
+      "number": "10",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "按传统抗结核药分类，所列药物中异烟肼属于全杀菌药。乙胺丁醇的主要作用与此分类不同。",
+      "transfer": "药物分类属于药理题。活动性结核治疗须按指南联合用药，并考虑耐药、相互作用及不良反应。"
+    },
+    "topic": "tuberculosis"
+  },
+  {
+    "id": "b1-professional-med-a-11",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺脓肿患者的热型常呈",
+    "options": {
+      "A": "稽留热",
+      "B": "弛张热",
+      "C": "间歇热",
+      "D": "波状热",
+      "E": "不规则热"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "2",
+      "number": "11",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "弛张热指体温波动明显但低点仍高于正常，符合旧教材对化脓性感染的常见描述。",
+      "transfer": "病例更有区分度的是误吸风险、脓臭痰和影像空洞，出现气液平面时可提高对肺脓肿的怀疑。"
+    },
+    "topic": "airways",
+    "uncertainty": "热型缺乏特异性，也可能随用药和病情而变化。"
+  },
+  {
+    "id": "b1-professional-med-a-12",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，23 岁。4 天前频繁干咳，伴胸骨后不适、乏力，昨日起咳黏液脓性痰，偶有血丝。肺部散在干湿啰音，胸片见肺纹理增粗。最可能的诊断是",
+    "options": {
+      "A": "普通感冒",
+      "B": "急性病毒性支气管炎",
+      "C": "急性气管-支气管炎",
+      "D": "肺结核",
+      "E": "支气管肺癌"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "2",
+      "number": "12",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "急性起病和气道刺激症状首先支持急性气管-支气管炎。题干缺少确定病毒等病原的依据，所以选病因未限定的诊断。",
+      "transfer": "出现局灶肺征、持续高热或低氧时应进一步评估肺炎。痰呈脓性本身不足以确定细菌病因。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b1-professional-med-a-13",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，58 岁。有慢性支气管炎、肺气肿病史。阵咳后突然出现呼吸困难和右胸刺痛，症状逐渐加重。最可能发生了",
+    "options": {
+      "A": "气胸",
+      "B": "呼吸衰竭",
+      "C": "支气管哮喘",
+      "D": "慢性支气管炎急性发作",
+      "E": "急性心肌梗死"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "2–3",
+      "number": "13",
+      "answerPage": "3"
+    },
+    "analysis": {
+      "reason": "肺气肿是继发性自发性气胸的背景。剧咳后突发单侧胸痛和呼吸困难提示胸膜腔进气。",
+      "transfer": "基础肺病患者突然恶化时要识别急性并发症。结合呼吸音、氧合、循环状态和胸部影像判断风险。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b1-professional-med-a-14",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "病态窦房结综合征最理想的治疗方法是",
+    "options": {
+      "A": "静脉注射阿托品",
+      "B": "静脉滴注异丙肾上腺素",
+      "C": "同步电复律",
+      "D": "安装永久起搏器",
+      "E": "静脉滴注麻黄碱"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "3",
+      "number": "14",
+      "answerPage": "3"
+    },
+    "analysis": {
+      "reason": "如果症状与窦房结功能障碍所致缓慢心律相关，并排除可逆因素，永久起搏可作为长期治疗。静脉用药属于部分急性情境的临时处理。",
+      "transfer": "把急性不稳定心动过缓的处理与长期起搏指征分开，两者时间目标不同。"
+    },
+    "topic": "circulation",
+    "uncertainty": "起搏适应证取决于症状与心动过缓的关系及可逆原因。"
+  },
+  {
+    "id": "b1-professional-med-a-15",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "左心衰竭最早出现的症状是",
+    "options": {
+      "A": "便秘",
+      "B": "体重下降",
+      "C": "呼吸困难",
+      "D": "肌肉酸痛",
+      "E": "腹胀"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "3",
+      "number": "15",
+      "answerPage": "3"
+    },
+    "analysis": {
+      "reason": "左侧充盈压升高会导致肺淤血，常先在劳力增加时表现为气促。",
+      "transfer": "把劳力性气促、端坐呼吸、夜间阵发性呼吸困难连成肺淤血线索。颈静脉充盈和外周水肿则指向体循环淤血。"
+    },
+    "topic": "circulation"
+  }
+]

@@ -1,0 +1,439 @@
+[
+  {
+    "id": "b2-up-professional-ped-a-92",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "指导蛲虫病患儿家长检查成虫和收集虫卵，通常在患儿",
+    "options": {
+      "A": "夜间入睡前 1～3 小时",
+      "B": "夜间入睡后 1～3 小时",
+      "C": "清晨清醒前1～3小时",
+      "D": "清晨清醒后1～3小时",
+      "E": "中午午睡时"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "78",
+      "number": "92",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "蛲虫可在夜间引起肛周瘙痒，查成虫与采集虫卵的最佳时点不同。",
+      "transfer": "解释采样、手卫生和家庭防止再感染的措施，避免混用两种检查。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "夜间有助查看成虫，但收集虫卵通常在清晨洗漱、如厕前进行。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-93",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "蛔虫病的首选驱虫药物是",
+    "options": {
+      "A": "枸橼酸哌嗪",
+      "B": "磷酸哌嗪",
+      "C": "甲苯达唑",
+      "D": "阿苯达唑",
+      "E": "噻嘧啶"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "78",
+      "number": "93",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "甲苯达唑是治疗蛔虫感染的常用药物之一，阿苯达唑也可按当地指引使用。",
+      "transfer": "选择取决于年龄、当地药品规范和并发症，疑胆道或肠梗阻时先评估。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-up-professional-ped-a-94",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿男，7岁。发热2天，发现双侧腮腺肿大1天，呕吐2次，主诉上腹部疼痛，血清和尿淀粉酶增高。该患儿最可能的诊断为",
+    "options": {
+      "A": "流行性腮腺炎",
+      "B": "化脓性腮腺炎",
+      "C": "流行性感冒",
+      "D": "流行性腮腺炎合并胰腺炎",
+      "E": "流行性腮腺炎合并睾丸炎"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "78",
+      "number": "94",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "合并显著上腹痛和呕吐时应怀疑胰腺受累，结合脂肪酶、临床及必要影像。",
+      "transfer": "用胰腺炎诊断条件并行评估其他腹痛病因，而非仅按腮腺肿胀判断。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "腮腺炎本身也能升高淀粉酶，不能单凭该项确诊并发胰腺炎。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-95",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "中毒型细菌性痢疾最早出现的临床症状是",
+    "options": {
+      "A": "腹泻",
+      "B": "腹痛",
+      "C": "呕吐",
+      "D": "高热",
+      "E": "呼吸衰竭"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "78",
+      "number": "95",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "中毒型细菌性痢疾可先有高热和明显全身中毒表现，腹泻可较晚出现。",
+      "transfer": "患儿出现精神差、循环异常或惊厥时立即评估休克和中枢受累，不等到典型脓血便。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-up-professional-ped-a-96",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "流行性腮腺炎患者解除隔离的临床标准是",
+    "options": {
+      "A": "体温正常",
+      "B": "腮腺肿大完全消退后",
+      "C": "腮腺肿大完全消退后，再观察3天",
+      "D": "腮腺肿大完全消退后，再观察7天",
+      "E": "腮腺肿大完全消退后，再检疫3周"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "78",
+      "number": "96",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "例如 CDC 医疗场景通常按腮腺肿胀出现后 5 天落实相应防护。",
+      "transfer": "学校、家庭和医院各有考量；遵医嘱和属地规定，区别病例隔离与接触者管理。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "旧题以完全消肿为准，现行解除隔离按当地规则和发病日等综合判断。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-97",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "幼儿园若发现水痘患儿应检疫",
+    "options": {
+      "A": "3天",
+      "B": "7天",
+      "C": "14天",
+      "D": "21天",
+      "E": "28天"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "78–79",
+      "number": "97",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "病例隔离与接触者观察是不同措施，后者依据暴露及后续风险评估。",
+      "transfer": "发热或皮疹者应及时转诊；高风险接触者需尽快评估暴露后防护。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "21 天是常用接触观察期上限，实际处置还要看免疫史、末次暴露及当地规定。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-98",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "水痘的潜伏期平均为",
+    "options": {
+      "A": "6天",
+      "B": "8天",
+      "C": "10天",
+      "D": "12天",
+      "E": "14天"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "98",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "水痘潜伏期典型约两周，可有较宽波动，选项中 14 天最接近。",
+      "transfer": "计算接触者观察时按规范的最大区间与末次暴露，而不是按平均值结束。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-up-professional-ped-a-99",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "风湿热首选的抗生素是",
+    "options": {
+      "A": "青霉素",
+      "B": "红霉素",
+      "C": "氨苄西林",
+      "D": "三代头孢菌素",
+      "E": "链霉素"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "99",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "风湿热确诊后需清除可能仍存在的 A 组链球菌，适用者青霉素是常用选择。",
+      "transfer": "将清除咽部病原、控制炎症和长期二级预防区分，青霉素过敏时按指南另选。"
+    },
+    "topic": "child-cardiac"
+  },
+  {
+    "id": "b2-up-professional-ped-a-100",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "风湿热一般较少侵犯的脏器是",
+    "options": {
+      "A": "心肌",
+      "B": "心内瓣膜",
+      "C": "关节",
+      "D": "皮肤",
+      "E": "肝脏"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "100",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "典型靶器官包括心脏、关节、皮肤及中枢神经系统，肝脏不是主要受累部位。",
+      "transfer": "重度心衰可继发肝淤血，区别直接炎症表现与循环并发症。"
+    },
+    "topic": "child-cardiac"
+  },
+  {
+    "id": "b2-up-professional-ped-a-101",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "皮肤黏膜淋巴结综合征临床表现最严重的病变是",
+    "options": {
+      "A": "发热",
+      "B": "皮肤黏膜皮疹",
+      "C": "淋巴结肿大",
+      "D": "冠状动脉病变",
+      "E": "肾脏病变"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "101",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "冠状动脉扩张或瘤是川崎病最需警惕的并发症，可增加血栓和缺血风险。",
+      "transfer": "早期正常超声不能排除后续受累，应按风险完成随访心脏超声。"
+    },
+    "topic": "child-cardiac"
+  },
+  {
+    "id": "b2-up-professional-ped-a-102",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "过敏性紫癜临床表现类型中预后较差的是",
+    "options": {
+      "A": "皮肤型",
+      "B": "消化道型",
+      "C": "关节型",
+      "D": "肾脏型",
+      "E": "混合型"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "102",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "IgA 血管炎的长期预后受肾损害影响较大，尤其持续蛋白尿或肾功能下降。",
+      "transfer": "皮疹好转后仍需复查尿液和血压，尿蛋白升高或血压异常时及时专科评估。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b2-up-professional-ped-a-103",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "世界卫生组织指出1～4个月婴儿贫血标准是Hb小于",
+    "options": {
+      "A": "145g/L",
+      "B": "120g/L",
+      "C": "110g/L",
+      "D": "100g/L",
+      "E": "90g/L"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "103",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "早期婴儿存在生理性血红蛋白下降，孕周、日龄与症状都会影响判断。",
+      "transfer": "使用适龄且经验证的参考值，同时区分生理性贫血、失血、溶血和造血异常。"
+    },
+    "topic": "anemia",
+    "uncertainty": "WHO 2024 年常用儿童贫血阈值未覆盖 1～4 月龄，不能把 90 g/L 归作其统一标准。"
+  },
+  {
+    "id": "b2-up-professional-ped-a-104",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "特发性血小板减少性紫癜患儿出血的主要原因是",
+    "options": {
+      "A": "感染",
+      "B": "血小板减少",
+      "C": "血小板功能异常",
+      "D": "毛细血管脆性增加",
+      "E": "毛细血管通透性增加"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "104",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "免疫性血小板减少症因血小板减少影响初级止血，可出现瘀点、紫癜和黏膜出血。",
+      "transfer": "严重风险同时取决于出血位置与程度，不只看计数；异常血象还需排查其他病因。"
+    },
+    "topic": "leukemia"
+  },
+  {
+    "id": "b2-up-professional-ped-a-105",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "营养性巨幼细胞贫血的临床表现特征是",
+    "options": {
+      "A": "面色苍白",
+      "B": "烦躁不安",
+      "C": "食欲缺乏",
+      "D": "心率增快",
+      "E": "肢体震颤"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "105",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "营养性巨幼细胞贫血尤其维生素 B₁₂ 缺乏时，可伴肢体震颤等神经表现。",
+      "transfer": "对比普通贫血共有的苍白和心率快，神经症状应推动及早检查并处理病因。"
+    },
+    "topic": "anemia"
+  },
+  {
+    "id": "b2-up-professional-ped-a-106",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "小儿发病率较高的白血病是",
+    "options": {
+      "A": "急性淋巴细胞白血病",
+      "B": "急性非淋巴细胞性白血病",
+      "C": "慢性淋巴细胞白血病",
+      "D": "红白血病",
+      "E": "单核细胞性白血病"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "106",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "急性淋巴细胞白血病是儿童最常见的白血病类型。",
+      "transfer": "持续发热、苍白、瘀点或骨痛提示查血象，确诊与风险分层由骨髓和专门检验完成。"
+    },
+    "topic": "leukemia"
+  },
+  {
+    "id": "b2-up-professional-ped-a-107",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于儿童急性白血病的描述，不正确的是",
+    "options": {
+      "A": "急性淋巴细胞白血病在小儿中的发病率较急性非淋巴细胞白血病高",
+      "B": "白血病是造血系统的恶性增生性疾病",
+      "C": "儿童急性白血病的治疗首选造血干细胞移植",
+      "D": "同卵双生中一个儿童患急性白血病， 另一个儿童患白血病的可能为20%",
+      "E": "目前常用MICM综合分型,有利于指导治疗和提示预后"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "79",
+      "number": "107",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "儿童急性白血病按类型和风险分层治疗，造血干细胞移植通常只适用于部分高风险或复发病例。",
+      "transfer": "评估初始反应、微小残留病和分子特征；双胎风险也随年龄和白血病类型变化。"
+    },
+    "topic": "leukemia"
+  }
+]

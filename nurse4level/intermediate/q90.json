@@ -1,0 +1,440 @@
+[
+  {
+    "id": "b2-up-professional-surg-a-103",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于老年人急性阑尾炎临床特点的是",
+    "options": {
+      "A": "白细胞升高不明显",
+      "B": "病情通常较复杂",
+      "C": "易导致阑尾缺血坏死或穿孔",
+      "D": "临床表现轻而病理改变重",
+      "E": "体征不典型，主诉强烈"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "53",
+      "number": "103",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "老年阑尾炎常有症状与体征较轻却炎症较重的特点，题干所称主诉强烈不典型。",
+      "transfer": "低热、白细胞不高也不能排除穿孔，及时复评并考虑影像。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b2-up-professional-surg-a-104",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "可以排除阑尾炎的体征是",
+    "options": {
+      "A": "腹式呼吸基本消失",
+      "B": "腹部压痛最显著的部位",
+      "C": "腹肌强直呈板状",
+      "D": "右下腹柔软、无压痛",
+      "E": "腹胀、肠鸣音消失"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "53",
+      "number": "104",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "早期、异位阑尾及部分老年和妊娠患者可无典型压痛。",
+      "transfer": "综合病程、炎症指标及风险分层结果，必要时复查腹部和影像。"
+    },
+    "topic": "acute-abdomen",
+    "uncertainty": "右下腹柔软无压痛可降低疑似程度，但不能排除阑尾炎。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-105",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列关于外科急腹症的描述，正确的是",
+    "options": {
+      "A": "腹胀严重时仍主张行诊断性腹腔穿刺",
+      "B": "腹部触诊先检查病变部位，再检查无痛区",
+      "C": "应常规做直肠指检",
+      "D": "一般先出现恶心、呕吐,再出现腹痛",
+      "E": "均需急诊手术治疗"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "53",
+      "number": "105",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "应先评估稳定性、腹膜刺激征及可能病因，指检主要服务于有针对性的诊断问题。",
+      "transfer": "根据妊娠状态、起病特点、实验室及影像选择检查，避免只凭单个查体结论。"
+    },
+    "topic": "acute-abdomen",
+    "uncertainty": "现代急腹症评估按指征做直肠指检，不要求人人常规进行。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-106",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下肢动脉栓塞最有帮助的辅助诊断措施是",
+    "options": {
+      "A": "静脉造影",
+      "B": "动脉造影",
+      "C": "多普勒超声检查",
+      "D": "皮肤测温试验",
+      "E": "X线平片"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "53",
+      "number": "106",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "先评估肢体是否可挽救，再在不延误的前提下结合多普勒、CTA 或导管造影。",
+      "transfer": "突发痛、苍白、脉搏消失及感觉运动异常提示需紧急血管专科评估。"
+    },
+    "topic": "vascular-surgery",
+    "uncertainty": "动脉造影可明确部位并配合治疗，但检查选择不能延误急性缺血救治。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-107",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "血栓闭塞性脉管炎发生的坏疽为",
+    "options": {
+      "A": "干性坏疽",
+      "B": "湿性坏疽",
+      "C": "混合性坏疽",
+      "D": "感染性坏疽",
+      "E": "糜烂性坏疽"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "53",
+      "number": "107",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "慢性末端缺血可使组织干枯、颜色变黑并形成干性坏疽。",
+      "transfer": "继发感染可改变外观和紧迫性，出现红肿、渗液或全身症状须紧急评估。"
+    },
+    "topic": "vascular-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-108",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对于乳腺癌手术治疗，术后病情平稳患者应采取的卧位是",
+    "options": {
+      "A": "平卧位",
+      "B": "侧卧位",
+      "C": "半卧位",
+      "D": "中凹卧位",
+      "E": "俯卧位"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "53",
+      "number": "108",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "循环稳定后半卧位有助舒适、通气和术侧引流管理。",
+      "transfer": "术后还需评估切口、引流、上肢活动及淋巴水肿风险，根据术式逐步活动。"
+    },
+    "topic": "breast-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-109",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对于嵌顿性斜疝患者，如果不采取紧急手术，在保守治疗病情观察过程中，最可能发生",
+    "options": {
+      "A": "腹腔脓肿",
+      "B": "肠梗阻或肠穿孔",
+      "C": "脓毒血症",
+      "D": "水、电解质紊乱",
+      "E": "休克甚至死亡"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "53",
+      "number": "109",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "嵌顿肠管可导致机械性梗阻，血供持续受损可发生坏死和穿孔。",
+      "transfer": "持续加重疼痛、局部触痛或全身不稳提示绞窄，应尽快外科评估。"
+    },
+    "topic": "hernia-care"
+  },
+  {
+    "id": "b2-up-professional-surg-a-110",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，40岁。3小时前饱食后突发中上腹剧烈疼痛，“刀割样”，查体发现全腹胀， 全腹有压痛，反跳痛，以剑突下偏右及右下腹最明显，全腹肌紧张。初步考虑该患者发生了",
+    "options": {
+      "A": "急性阑尾炎",
+      "B": "急性胃十二指肠溃疡穿孔",
+      "C": "急性肺囊肿",
+      "D": "急性肠炎",
+      "E": "急性胰腺炎"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "53",
+      "number": "110",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "饱食后突发刀割样上腹痛并迅速出现广泛腹膜刺激征，首先考虑消化性溃疡穿孔。",
+      "transfer": "消化液沿右侧结肠旁沟可使右下腹也很痛，不能只凭压痛位置判为阑尾炎。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b2-up-professional-surg-a-111",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "因十二指肠溃疡穿孔行穿孔修补、腹腔引流术患者，手术后的治疗原则不包括",
+    "options": {
+      "A": "禁食，持续胃肠减压",
+      "B": "继续应用抑制胃酸药物",
+      "C": "抗生素控制感染",
+      "D": "通畅的腹腔引流",
+      "E": "平卧位直至恢复胃肠蠕动"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "54",
+      "number": "111",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "术后体位按生命体征、麻醉及病情调整，胃肠蠕动恢复不是改体位的唯一条件。",
+      "transfer": "抗感染、抑酸、饮食恢复和引流各有评估指征，稳定后按手术方案早期活动。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-up-professional-surg-a-112",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对于胃、十二指肠溃疡瘢痕性幽门梗阻患者最有效的治疗措施是",
+    "options": {
+      "A": "手术治疗",
+      "B": "反复温盐水洗胃",
+      "C": "抗感染",
+      "D": "营养支持",
+      "E": "中医中药"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "54",
+      "number": "112",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "形成固定狭窄时，仅洗胃和营养支持不能持久解除梗阻；需先查病因并评估内镜或手术。",
+      "transfer": "处理前纠正脱水和电解质紊乱，并排除恶性狭窄。"
+    },
+    "topic": "digestive",
+    "uncertainty": "瘢痕性胃出口梗阻可以手术，部分病例也可接受内镜扩张。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-113",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "因右半结肠癌行切除手术治疗后，正确的护理措施是",
+    "options": {
+      "A": "平卧2～3天",
+      "B": "及早恢复胃肠道饮食",
+      "C": "常规行输血治疗补充血容量",
+      "D": "观察有无吻合口瘘、出血等并发症",
+      "E": "极易发生急性胃扩张"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "54",
+      "number": "113",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "结肠切除后应观察发热、持续腹痛、心率变化、引流异常及出血，及时识别吻合口瘘。",
+      "transfer": "早期进食同样可能适用，按加速康复与耐受程度个体化安排。"
+    },
+    "topic": "surgery-oncology",
+    "uncertainty": "观察吻合口瘘正确，评估后早期恢复饮食也可能合理。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-114",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "出现小脑幕切迹疝时，有定位意义的瞳孔变化是",
+    "options": {
+      "A": "患侧瞳孔逐渐缩小",
+      "B": "患侧瞳孔逐渐散大",
+      "C": "双侧瞳孔缩小",
+      "D": "双侧瞳孔散大",
+      "E": "双侧瞳孔大小不变"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "54",
+      "number": "114",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "钩回疝可压迫同侧动眼神经，常见患侧瞳孔进行性扩大及对光反射变弱。",
+      "transfer": "对照神志、肢体运动和影像，瞳孔异常或神经恶化都需急诊处理。"
+    },
+    "topic": "neuro-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-115",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "头皮损伤皮下血肿的特点，正确的是",
+    "options": {
+      "A": "血肿大",
+      "B": "血肿局限",
+      "C": "疼痛不明显",
+      "D": "血肿张力不高",
+      "E": "血肿中心硬，周边软"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "54",
+      "number": "115",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "头皮皮下血肿受周围致密组织限制，常较局限、张力和疼痛较明显。",
+      "transfer": "帽状腱膜下血肿可跨骨缝并扩展广，骨膜下血肿受骨缝限制。"
+    },
+    "topic": "neuro-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-116",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "颅底骨折引起的脑脊液漏多能自愈，自愈时间为",
+    "options": {
+      "A": "1～2周",
+      "B": "2～3周",
+      "C": "3～4周",
+      "D": "1～3周",
+      "E": "2～4周"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "54",
+      "number": "116",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "颅底骨折脑脊液漏可自限，持续漏液、感染表现或合并严重伤需专科处理。",
+      "transfer": "关注鼻耳流清液、发热和意识变化，区别早期观察与持续漏液的后续干预。"
+    },
+    "topic": "neuro-surgery",
+    "uncertainty": "不少漏液在 1～2 周关闭，但不能用固定时间替代评估。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-117",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者出现角膜反射消失时，其意识障碍的程度为",
+    "options": {
+      "A": "嗜睡",
+      "B": "昏睡",
+      "C": "浅昏迷",
+      "D": "深昏迷",
+      "E": "意识模糊"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "54",
+      "number": "117",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "深昏迷时角膜反射等脑干反射可消失。",
+      "transfer": "镇静、局部眼部损伤或神经病变也会影响反射，意识水平需结合多项检查。"
+    },
+    "topic": "neuro-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-118",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "可能会引起纵隔扑动的疾病是",
+    "options": {
+      "A": "闭合性气胸",
+      "B": "张力性气胸",
+      "C": "开放性气胸",
+      "D": "血气胸",
+      "E": "急性脓胸"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "54",
+      "number": "118",
+      "answerPage": "59"
+    },
+    "analysis": {
+      "reason": "开放性气胸时伤侧胸膜腔与外界相通，随呼吸发生压力变化，可出现纵隔摆动。",
+      "transfer": "现场主要关注不稳定的呼吸循环与伤口通气表现，按胸部创伤流程急救。"
+    },
+    "topic": "thoracic-surgery"
+  }
+]

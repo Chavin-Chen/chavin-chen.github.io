@@ -1,0 +1,439 @@
+[
+  {
+    "id": "b2-up-professional-community-a-19",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于健康促进的任务错误的是",
+    "options": {
+      "A": "提供直接护理",
+      "B": "制定健康公共政策",
+      "C": "创造支持性环境",
+      "D": "调整卫生服务方向",
+      "E": "发展个人技能"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "19",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "直接护理可以支持健康促进，但五个行动领域按政策、环境、社区、个人技能和服务方向划分，单列的直接护理不在其中。",
+      "transfer": "为患者换药属于直接护理；让服务站把足部筛查和自护教学纳入常规随访，体现卫生服务方向的调整。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b2-up-professional-community-a-20",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区健康教育的基本单位和教育对象分别是",
+    "options": {
+      "A": "家庭、社区患者",
+      "B": "家庭、健康人群",
+      "C": "家庭、社区人群",
+      "D": "社区、社区人群",
+      "E": "社区、社区患者"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "20",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "社区健康教育通常以社区为组织单位，服务对象包括社区内的健康人、高风险人和患者。",
+      "transfer": "在一个社区开展糖尿病教育时，可分别设计面向全体居民的预防活动、面向高风险者的筛查引导和面向患者的自护训练。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-21",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区护士在健康普查中的主要作用是",
+    "options": {
+      "A": "推动个体的健康普查",
+      "B": "推动家庭的健康普查",
+      "C": "实施健康检查",
+      "D": "个人和集体的健康教育",
+      "E": "普查后的治疗与护理"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "21",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "普查前开展个体和集体健康教育，有助于居民理解筛查对象、时间和准备要求，并提高参与度。检查和结果随访也可能由团队承担。",
+      "transfer": "组织筛查时，先向目标居民讲清检查目的和安排，再通过清单管理检查完成情况、异常结果通知和转诊。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b2-up-professional-community-a-22",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "动态人口学调查一般不包括",
+    "options": {
+      "A": "病死率",
+      "B": "出生率",
+      "C": "死亡率",
+      "D": "结婚率",
+      "E": "人口增长率"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "22",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "出生率、死亡率、结婚率和人口增长率用于描述人群变化。病死率的分母是某病病例数，反映该病病例的死亡比例。",
+      "transfer": "同一疾病以病例总数作分母算病死率，以相应人口作分母算死亡率。解题先找分母。"
+    },
+    "topic": "ipc-surveillance"
+  },
+  {
+    "id": "b2-up-professional-community-a-23",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "罹患率是指",
+    "options": {
+      "A": "某一局限范围、某一短时间内发生的新病例的频率",
+      "B": "某一短时间内所有发生的新病例的频率",
+      "C": "某一短时间内所有发生的新病例的人数",
+      "D": "某一范围某一时间点上所有病例的例数",
+      "E": "某一范围某一时间点上所有病例的频率"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "23",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "罹患率常用于暴发调查，描述特定范围内易感或暴露人群在短时间内出现新病例的比例。",
+      "transfer": "聚餐后 80 名就餐者中有 20 名新发腹泻，整体罹患率为 25%，还可按是否吃过某菜比较两组罹患率。"
+    },
+    "topic": "ipc-surveillance"
+  },
+  {
+    "id": "b2-up-professional-community-a-24",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区健康教育最简便的方法是",
+    "options": {
+      "A": "交谈",
+      "B": "讲座",
+      "C": "传单",
+      "D": "录像",
+      "E": "墙报"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "24",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "交谈可直接用于门诊、随访或家访，无需组织讲座或准备媒介，且便于当场澄清问题。",
+      "transfer": "随访时可先用几分钟交谈了解患者的服药障碍，如果需要教学，再用演示或书面提示巩固。"
+    },
+    "topic": "health-communication"
+  },
+  {
+    "id": "b2-up-professional-community-a-25",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于家庭内部结构的说法，正确的是",
+    "options": {
+      "A": "指家庭中的人口结构",
+      "B": "指家庭的类型",
+      "C": "不能反映家庭成员之间的相互作用",
+      "D": "指家庭中的权力、角色、沟通和价值4 个方面",
+      "E": "不能反映家庭成员之间的相互关系"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "25",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "家庭内部结构描述成员怎样分担角色、作决定、沟通和形成共同价值。家庭成员的构成及代际关系则是另一项评估内容。",
+      "transfer": "评估长期照护时，可分别记录谁住在一起、谁能作决定、谁实际照护，以及意见如何传达。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-26",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于核心家庭及其特点的是",
+    "options": {
+      "A": "由父母及已婚子女组成",
+      "B": "核心家庭结构简单、关系较稳定、资源少",
+      "C": "由父母、已婚子女及第三代组成",
+      "D": "由较近的亲戚组成，如叔叔、姑姑等",
+      "E": "一对夫妇无孩（“丁克”家庭）"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "26",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "考试通常用父母与未婚子女同住说明核心家庭。代际层次较少、分工较简明，遇事可调动的同住照护人手可能更少。",
+      "transfer": "入户后应实查同住情况和亲友、邻里、服务机构的支持，不能从家庭类型直接推断可用资源。"
+    },
+    "topic": "community-care",
+    "uncertainty": "“资源少”只是相对于某些大家庭的可能特点，无子女伴侣也可能被纳入核心家庭的广义定义。"
+  },
+  {
+    "id": "b2-up-professional-community-a-27",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于家庭的概念，说法正确的是",
+    "options": {
+      "A": "至少由2个人组成",
+      "B": "构成社区的基本单位",
+      "C": "独立于周围环境的整体",
+      "D": "个人在社会中唯一的组织形式",
+      "E": "与个人健康相关性不大"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "27",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "家庭是社区生活的重要基本单位。通过共同生活和照护，家庭会影响成员的行为、卫生资源和健康结果，也会受周围环境影响。",
+      "transfer": "发现儿童哮喘控制欠佳时，除评估儿童本人，也可了解家庭吸烟、宠物暴露及照护安排。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-28",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于家庭对健康的影响错误的叙述是",
+    "options": {
+      "A": "意外事故",
+      "B": "遗传性疾病",
+      "C": "传染性疾病",
+      "D": "就医行为",
+      "E": "疾病恢复"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "28",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "家庭可影响遗传风险识别、传染接触、就医决策和康复支持。居家设施与监督方式同样会影响事故发生。",
+      "transfer": "做儿童和老年家访时，将家庭支持与居家跌倒、烫伤等环境风险都纳入评估。"
+    },
+    "topic": "community-care",
+    "uncertainty": "家庭环境与照护方式也会影响意外伤害风险，本题没有明确可排除的选项。"
+  },
+  {
+    "id": "b2-up-professional-community-a-29",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于家庭护理的范畴一般不包括",
+    "options": {
+      "A": "临终关怀",
+      "B": "急性病护理",
+      "C": "用药指导",
+      "D": "慢性病管理",
+      "E": "传染病的消毒隔离"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "29",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "常见家庭护理任务包括用药指导、慢病管理、安宁疗护及消毒隔离指导。急危重症需要尽快转介。",
+      "transfer": "先评估病情和家庭照护条件，再判断能否在家随访、是否需要居家专业服务或应及时就医。"
+    },
+    "topic": "community-care",
+    "uncertainty": "“急性病护理”范围很宽，部分病情稳定的急性病同样可以按计划居家照护。"
+  },
+  {
+    "id": "b2-up-professional-community-a-30",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "维护家庭稳定的三大支柱是",
+    "options": {
+      "A": "经济、血缘、住房",
+      "B": "婚姻、住房、感情",
+      "C": "血缘、经济、环境",
+      "D": "感情、婚姻、经济",
+      "E": "婚姻、血缘、经济"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "85",
+      "number": "30",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "婚姻和血缘可描述家庭成员关系，经济条件影响生活和照护资源。非血缘照护、情感支持以及法律或社会资源也可维持家庭功能。",
+      "transfer": "家访时依据实际照护者与支持网络制订计划，也可纳入非同住成员和其他被患者认可的支持者。"
+    },
+    "topic": "community-care",
+    "uncertainty": "婚姻、血缘、经济是本题使用的传统归纳，家庭稳定没有适用于所有家庭的固定三项。"
+  },
+  {
+    "id": "b2-up-professional-community-a-31",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "根据杜瓦尔理论，家庭在青少年期的主要任务是",
+    "options": {
+      "A": "适应学习、管理和生活",
+      "B": "相互适应、协调性生活",
+      "C": "增加沟通、加强性教育",
+      "D": "关注子女的身心健康",
+      "E": "应对学业生活压力"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "85",
+      "number": "31",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "家中子女进入青春期后，家庭需要调整对自主性的支持，保持亲子沟通，也要提供适龄性健康教育。",
+      "transfer": "区分早期家庭适应父母角色、学龄期支持学习以及青春期建立自主性和边界这几个发展任务。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-32",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "当家庭面对压力时，最有效的支持资源是",
+    "options": {
+      "A": "家庭成员提供的感情支持",
+      "B": "家庭成员提供的经济支持",
+      "C": "家庭成员提供的信息支持",
+      "D": "社会资源支持",
+      "E": "医疗资源支持"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "85",
+      "number": "32",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "家庭成员提供理解、倾听和陪伴可减轻压力。经济困难、医疗需求与信息缺乏还各有对应的资源。",
+      "transfer": "照护者焦虑时可优先提供倾听，若照护者因持续缺乏替手而耗竭，还要协调喘息服务或家庭分工。"
+    },
+    "topic": "community-care",
+    "uncertainty": "支持的效果取决于压力来源，情感支持没有普遍高于其他支持的固定顺序。"
+  },
+  {
+    "id": "b2-up-professional-community-a-33",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "家庭访视的次数为",
+    "options": {
+      "A": "1天1次",
+      "B": "2天1次",
+      "C": "2周1次",
+      "D": "1周1次",
+      "E": "根据具体情况决定"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "85",
+      "number": "33",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "访视频率取决于病情、照护目标、风险、家庭支持和当前公共卫生项目要求。",
+      "transfer": "稳定慢病可按随访规范安排，出院后病情波动或出现伤口问题时，应重新分层并适当加密随访。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-34",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区护士进行家庭访视前，首先需要",
+    "options": {
+      "A": "选择访视对象",
+      "B": "确定访视目的",
+      "C": "确定访视目标",
+      "D": "准备访视用品",
+      "E": "确定访视路线安排"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "85",
+      "number": "34",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "访视准备先识别需要服务的患者或家庭，再据主诉和登记资料明确访视的目的、目标与所需物品。",
+      "transfer": "已经确定访视对象时，可把制订具体目标作为下一步，并提前联系、核对家庭条件及路线。"
+    },
+    "topic": "community-care"
+  }
+]

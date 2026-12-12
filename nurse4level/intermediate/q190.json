@@ -1,0 +1,439 @@
+[
+  {
+    "id": "b1-practice-community-a-25",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，30岁。于家中发现步态不稳，言语不清，无任何气味，怀疑中毒。可能为",
+    "options": {
+      "A": "一氧化碳中毒",
+      "B": "酒精中毒",
+      "C": "急性巴比妥类药物中毒",
+      "D": "食物中毒",
+      "E": "有机磷中毒"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业实践能力.pdf",
+      "pages": "44",
+      "answerPage": "44",
+      "number": "25"
+    },
+    "analysis": {
+      "reason": "镇静药物中毒可表现为共济失调、言语含糊和嗜睡，但急性神经病因也可相似。",
+      "transfer": "先查呼吸循环、血糖和卒中征象，结合现场暴露史与检查明确原因。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "这些表现不能单独判定巴比妥中毒，无异味也不能排除一氧化碳中毒。"
+  },
+  {
+    "id": "b1-practice-community-a-26",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "严重多发伤早期急救程序一般不包括",
+    "options": {
+      "A": "通气",
+      "B": "输液抗休克",
+      "C": "控制活动性出血",
+      "D": "多功能监护",
+      "E": "现场流行病学调查"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业实践能力.pdf",
+      "pages": "44",
+      "answerPage": "44",
+      "number": "26"
+    },
+    "analysis": {
+      "reason": "严重多发伤早期聚焦发现和处理危及生命的呼吸、出血及灌注问题，流行病学调查不在救命序列内。",
+      "transfer": "复苏同时反复检查病情和出血控制，条件允许时再完成详细评估。"
+    },
+    "topic": "surgery-trauma"
+  },
+  {
+    "id": "b1-practice-community-a-27",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "开放性气胸现场急救应首先",
+    "options": {
+      "A": "立即清创",
+      "B": "迅速封闭伤口",
+      "C": "给予抗菌药",
+      "D": "注射破伤风抗毒素",
+      "E": "吸氧"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业实践能力.pdf",
+      "pages": "44",
+      "answerPage": "44",
+      "number": "27"
+    },
+    "analysis": {
+      "reason": "参考答案反映旧题的覆盖原则。院外应呼叫急救，持续观察呼吸，可依现场方案采用无封闭敷料或专用排气敷料。",
+      "transfer": "覆敷料后如呼吸恶化，应按急救流程松开或移除，并尽快交接专业救治。"
+    },
+    "topic": "thoracic-surgery",
+    "uncertainty": "院外急救不宜无条件密闭伤口，以免造成张力性气胸。"
+  },
+  {
+    "id": "b1-practice-community-a-28",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "服毒后洗胃时间最佳为",
+    "options": {
+      "A": "12小时内",
+      "B": "10小时内",
+      "C": "8小时内",
+      "D": "6小时内",
+      "E": "8～10小时"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业实践能力.pdf",
+      "pages": "45",
+      "answerPage": "45",
+      "number": "28"
+    },
+    "analysis": {
+      "reason": "现代中毒处理先稳生命体征、确认毒物与摄入量，胃肠去污须权衡可能收益和误吸等危险。",
+      "transfer": "疑中毒尽快联系专业急救或毒物中心，避免自行洗胃或催吐。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "洗胃不是中毒常规措施，“6 小时内”也不是通用时间窗。"
+  },
+  {
+    "id": "b1-practice-community-a-29",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于社区“伤残一级预防”工作的是",
+    "options": {
+      "A": "预防接种",
+      "B": "早期发现糖尿病",
+      "C": "辅具的技术指导",
+      "D": "残疾人生活环境改造",
+      "E": "社会适应康复训练"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业实践能力.pdf",
+      "pages": "45",
+      "answerPage": "45",
+      "number": "29"
+    },
+    "analysis": {
+      "reason": "预防接种是在疾病和继发功能损害发生前降低风险，属一级预防。",
+      "transfer": "早筛侧重二级预防，已经发生的残疾以康复和减少功能限制为主。"
+    },
+    "topic": "community-rehab"
+  },
+  {
+    "id": "b1-practice-community-a-30",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "为残疾者进行社区环境和家庭改造的首要目的是",
+    "options": {
+      "A": "创造舒适、美观的居住环境",
+      "B": "改变对残疾者活动造成障碍的设施",
+      "C": "营造融洽、温暖的家庭环境",
+      "D": "创造利于残疾者康复锻炼的环境",
+      "E": "创造利于残疾者社会交往的环境"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业实践能力.pdf",
+      "pages": "45",
+      "answerPage": "45",
+      "number": "30"
+    },
+    "analysis": {
+      "reason": "环境改造的首要任务是移除影响安全走动、转移及日常活动的障碍。",
+      "transfer": "从可达性、独立性和本人目标确定改造，按需调整坡道、扶手、照明和通行宽度。"
+    },
+    "topic": "community-rehab"
+  },
+  {
+    "id": "b2-practice-community-a-1",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，40岁，某公司经理，20年吸烟史， 几乎每天宴请客户。近来身体不适，诊断为冠心病心绞痛。分析影响其健康的因素主要为",
+    "options": {
+      "A": "生物因素",
+      "B": "自然环境",
+      "C": "社会环境",
+      "D": "卫生服务制度",
+      "E": "行为和生活方式"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "1",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "长期吸烟和频繁应酬提示饮食、饮酒及烟草暴露等可改变风险。题干提供的直接线索归入行为和生活方式。",
+      "transfer": "健康管理同时记录行为、血压血脂及家族史，从可改变的暴露选择可执行目标。"
+    },
+    "topic": "coronary"
+  },
+  {
+    "id": "b2-practice-community-a-2",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "采用筛检时必须遵循的原则是",
+    "options": {
+      "A": "筛检的疾病治疗方法待定",
+      "B": "筛检的疾病不是严重的公共卫生问题",
+      "C": "被筛检的疾病有合适的筛检试验",
+      "D": "筛检出的可疑患者无能力接受进一步的诊断和治疗",
+      "E": "筛检符合时间-效益分析"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "2",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "有效筛检需要适合目标人群的试验，并能把筛检阳性者转入确诊和必要干预。",
+      "transfer": "复核试验性能、目标患病率、后续服务、成本与伤害。单有筛检工具不足以成项目。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-practice-community-a-3",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于护士进行家庭健康评估时注意点的描述,正确的是",
+    "options": {
+      "A": "认识到家庭的多样性，但有统一的标准",
+      "B": "相信自己的主观经验感受",
+      "C": "家庭成员的状况不是一成不变的",
+      "D": "亲自收集资料，不能轻信其他医务工作者所收集的资料",
+      "E": "一旦制订计划，即刻停止资料收集,直至计划完成"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "3",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "家庭结构、角色和支持能力随疾病、生命周期及资源而变，收集信息与评估应贯穿整个护理过程。",
+      "transfer": "照护人员离岗、成员出院或出现新活动受限时及时复评家庭功能与风险。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-practice-community-a-4",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列关于近视眼护理要点，描述正确的是",
+    "options": {
+      "A": "读书写字姿势要正确，眼与书本距离 30cm",
+      "B": "连续看书写字2小时左右要休息或望远片刻",
+      "C": "在光线暗处及直射阳光下看书",
+      "D": "躺在床上及走路或乘车时看书",
+      "E": "连续看书写字30分钟左右要做眼保健操"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "4",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "读写保持适当距离与良好姿势，题目所给约 30 cm 对应“一尺”。长时间近距离用眼需安排休息及户外活动。",
+      "transfer": "视力下降或筛查异常需眼科评估。读写距离、光线和用眼时长分别干预。"
+    },
+    "topic": "child-growth"
+  },
+  {
+    "id": "b2-practice-community-a-5",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "糖尿病患者血糖低于多少即可发生低血糖昏迷",
+    "options": {
+      "A": "3.9mmol/L",
+      "B": "5.8mmol/L",
+      "C": "7.8mmol/L",
+      "D": "2.8mmol/L",
+      "E": "7.0mmol/L"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "5",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "血糖越低越易出现神经低糖症状，但重度低血糖按意识或功能损害且需要他人协助判定。",
+      "transfer": "意识差或吞咽困难时避免经口喂糖，立即启动急救。能安全吞咽的清醒患者可按应急计划补糖。"
+    },
+    "topic": "diabetes",
+    "uncertainty": "低血糖昏迷没有统一的血糖界值，2.8 mmol/L 为旧题口径。"
+  },
+  {
+    "id": "b2-practice-community-a-6",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "苯二氮䓬类抗焦虑药物应用中最大的缺点是",
+    "options": {
+      "A": "嗜睡",
+      "B": "易产生耐受性及药物依赖",
+      "C": "运动协调性下降",
+      "D": "记忆力下降",
+      "E": "可能导致畸胎"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "6",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "苯二氮䓬类可出现耐受、躯体依赖和停药反应，风险随用药时间和剂量变化。",
+      "transfer": "同时评估嗜睡、跌倒及与酒精或其他镇静剂的相互作用，长期用药调整遵医嘱逐步实施。"
+    },
+    "topic": "community-mental"
+  },
+  {
+    "id": "b2-practice-community-a-7",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "死亡过程的三个阶段是",
+    "options": {
+      "A": "心跳停止、呼吸停止、对光反射消失",
+      "B": "昏迷、呼吸停止、心跳停止",
+      "C": "濒死、临床死亡、生物学死亡",
+      "D": "肌力消退、肌张力减退、反射消失",
+      "E": "尸斑、尸冷、尸僵"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "7",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "本题采用护理教材的过程划分：濒死、临床死亡、生物学死亡。死亡判定仍依据医学和法定标准。",
+      "transfer": "区分临终支持与可复苏的心搏骤停。仅见呼吸停止时按急救流程评估。"
+    },
+    "topic": "emergency-med"
+  },
+  {
+    "id": "b2-practice-community-a-8",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区对艾滋病的护理管理，不必要的是",
+    "options": {
+      "A": "宣传传播途径和预防方法",
+      "B": "提倡使用避孕套",
+      "C": "严格检查血制品",
+      "D": "使用一次性注射用品",
+      "E": "对艾滋病患者进行隔离管理"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "8",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "HIV 可通过特定体液和暴露途径传播，普通社交接触无需隔离。医疗照护按标准预防执行。",
+      "transfer": "用安全注射、血液安全、性健康服务与母婴阻断分别针对相关传播途径。"
+    },
+    "topic": "infection"
+  },
+  {
+    "id": "b2-practice-community-a-9",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列对社区康复概念的理解错误的是",
+    "options": {
+      "A": "采取社会化方式",
+      "B": "是康复的重要途径之一",
+      "C": "强调社区、家庭和个人的共同参与",
+      "D": "以全面康复为目标",
+      "E": "需由机构康复人员完成"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "9",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "社区康复强调个人、家庭、社区与专业团队共同参与，目标包含生活能力、社会参与和资源可及性。",
+      "transfer": "把机构制定的康复目标落实到家庭训练，建立转介与随访机制。"
+    },
+    "topic": "community-rehab"
+  },
+  {
+    "id": "b2-practice-community-a-10",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "尸体腐败出现的时间是",
+    "options": {
+      "A": "死后2～4小时",
+      "B": "死后4～6小时",
+      "C": "死后12～16小时",
+      "D": "死后24小时",
+      "E": "死后48小时"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52",
+      "number": "10",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "尸体腐败是死后组织自溶与微生物作用的结果，具体何时可见不能用一道题的数值推断。",
+      "transfer": "区分尸斑、尸僵等早期变化与腐败，单一体征不能准确确定死亡时间。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "24 小时是教材估计，实际受环境、死因和遗体状态影响。"
+  }
+]

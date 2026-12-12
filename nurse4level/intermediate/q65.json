@@ -1,0 +1,437 @@
+[
+  {
+    "id": "b1-professional-med-a-16",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性心肌梗死患者发生心室颤动时，首选的复律方法是",
+    "options": {
+      "A": "同步直流电复律",
+      "B": "非同步直流电复律",
+      "C": "体外反搏",
+      "D": "临时起搏",
+      "E": "胸外按压"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "3",
+      "number": "16",
+      "answerPage": "3"
+    },
+    "analysis": {
+      "reason": "室颤没有可供同步追踪的有效 QRS，复律需用非同步电击除颤。胸外按压是等待和衔接除颤时的重要复苏环节。",
+      "transfer": "做节律题先区分有无脉搏。室颤与无脉性室速同属可除颤节律，有脉且不稳定的部分心动过速才考虑同步复律。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b1-professional-med-a-17",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "按照 1999 年 WHO 标准，高血压的诊断界值是",
+    "options": {
+      "A": "血压 ≥140/90 mmHg",
+      "B": "血压 ≥160/95 mmHg",
+      "C": "收缩压 >140 mmHg",
+      "D": "舒张压 >90 mmHg",
+      "E": "收缩压 ≥160 mmHg"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "3",
+      "number": "17",
+      "answerPage": "3"
+    },
+    "analysis": {
+      "reason": "所指诊室血压界值为收缩压 ≥140 mmHg 和／或舒张压 ≥90 mmHg。A 的简写不要求两项同时升高。",
+      "transfer": "换题时先识别题干指定的年份、测量环境以及诊断界值，诊室与家庭或动态血压界值应分别看。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b1-professional-med-a-18",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "夜间阵发性呼吸困难常见于",
+    "options": {
+      "A": "右心功能不全",
+      "B": "左心功能不全导致肺淤血",
+      "C": "肺炎",
+      "D": "多器官功能衰竭所致肺衰竭",
+      "E": "房间隔缺损"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "3",
+      "number": "18",
+      "answerPage": "3"
+    },
+    "analysis": {
+      "reason": "左心充盈压增高引起肺淤血，平卧后回心血量变化可使呼吸困难在入睡后发作，坐起后常缓解。",
+      "transfer": "发作体位与缓解方式可帮助区分心衰型夜间症状和持续的感染性呼吸症状，也要结合哮鸣、影像和心功能证据。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b1-professional-med-a-19",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "二尖瓣关闭不全最典型的体征是",
+    "options": {
+      "A": "心尖搏动增强，向左下移位",
+      "B": "心浊音界向左下扩大",
+      "C": "胸骨左缘第 3～4 肋间听到舒张期杂音",
+      "D": "心尖区闻及响亮而粗糙的收缩期吹风样杂音",
+      "E": "肺动脉瓣区第二心音增强"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "3",
+      "number": "19",
+      "answerPage": "3"
+    },
+    "analysis": {
+      "reason": "二尖瓣在收缩期反流，心尖区可闻吹风样全收缩期杂音，有时向腋下传导。",
+      "transfer": "用部位和时相作第一步定位。二尖瓣狭窄常呈心尖区舒张期杂音，超声明确类型和严重程度。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b1-professional-med-a-20",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于典型心绞痛，叙述正确的是",
+    "options": {
+      "A": "多在安静时发作",
+      "B": "疼痛部位主要为心前区",
+      "C": "发作时血压和心率下降",
+      "D": "一般体力活动轻度受限为心功能 Ⅲ 级",
+      "E": "舌下含服硝酸甘油 3～5 分钟可缓解"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "3",
+      "number": "20",
+      "answerPage": "3"
+    },
+    "analysis": {
+      "reason": "典型稳定性心绞痛多在劳力或情绪激动时出现胸骨后不适，休息或舌下硝酸甘油后常在数分钟内缓解。",
+      "transfer": "硝酸甘油后缓解缺乏诊断特异性。新发、静息或持续胸痛的病例要从急性冠脉综合征的角度评估。"
+    },
+    "topic": "coronary"
+  },
+  {
+    "id": "b1-professional-med-a-21",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "心绞痛的疼痛部位通常在",
+    "options": {
+      "A": "心尖部",
+      "B": "胸骨后或心前区",
+      "C": "咽部或下颌",
+      "D": "剑突下",
+      "E": "背部"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "4",
+      "number": "21",
+      "answerPage": "4"
+    },
+    "analysis": {
+      "reason": "最典型是胸骨后的压迫、紧缩或闷痛，也可偏心前区。下颌、背部等可表现为放射区域。",
+      "transfer": "同一病例用部位、诱因、持续时间、缓解方式四条线索判断，不宜凭单个部位排除缺血。"
+    },
+    "topic": "coronary"
+  },
+  {
+    "id": "b1-professional-med-a-22",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "主动脉瓣关闭不全最典型的体征是",
+    "options": {
+      "A": "水冲脉",
+      "B": "Austin-Flint 杂音",
+      "C": "心浊音界向左下扩大",
+      "D": "抬举性心尖搏动",
+      "E": "胸骨左缘第 3～4 肋间舒张期吹气样杂音"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "4",
+      "number": "22",
+      "answerPage": "4"
+    },
+    "analysis": {
+      "reason": "主动脉瓣在舒张期不能有效关闭，主动脉血返流至左心室，形成早期舒张吹气样递减杂音。",
+      "transfer": "水冲脉反映周围脉压特征。心尖 Austin-Flint 杂音可见于较重反流，瓣膜病仍靠超声作结构和程度评估。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b1-professional-med-a-23",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性心肌梗死最常见的心电图改变是",
+    "options": {
+      "A": "ST 段弓背向上抬高",
+      "B": "异常高大、两肢不对称的 T 波",
+      "C": "高大的 R 波",
+      "D": "ST 段压低",
+      "E": "T 波倒置"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "4",
+      "number": "23",
+      "answerPage": "4"
+    },
+    "analysis": {
+      "reason": "A 是典型 STEMI 图形之一。NSTEMI 也可能有 ST 压低、T 波改变或初次心电图未见特异异常。",
+      "transfer": "看相邻导联、动态变化及高敏肌钙蛋白，同时结合缺血症状。单张心电图不能覆盖全部急性心肌梗死。"
+    },
+    "topic": "coronary",
+    "uncertainty": "题干未区分 ST 段抬高型与非抬高型心肌梗死。"
+  },
+  {
+    "id": "b1-professional-med-a-24",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "典型心绞痛发作时，缓解症状首选的药物是",
+    "options": {
+      "A": "双嘧达莫",
+      "B": "普尼拉明",
+      "C": "硝酸甘油",
+      "D": "阿托品",
+      "E": "戊四硝酯"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "4",
+      "number": "24",
+      "answerPage": "4"
+    },
+    "analysis": {
+      "reason": "在无禁忌的典型稳定性心绞痛发作中，短效硝酸甘油是常见的缓解药物。",
+      "transfer": "分清发作期缓解和长期降低心血管风险。持续或非典型新发胸痛不能只凭药物反应判断。"
+    },
+    "topic": "coronary"
+  },
+  {
+    "id": "b1-professional-med-a-25",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性心肌梗死时，所列血清心肌酶中哪项升高最早",
+    "options": {
+      "A": "谷草转氨酶",
+      "B": "乳酸脱氢酶",
+      "C": "α-羟丁酸脱氢酶",
+      "D": "细胞色素氧化酶",
+      "E": "肌酸磷酸激酶"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "4",
+      "number": "25",
+      "answerPage": "4"
+    },
+    "analysis": {
+      "reason": "此题限定传统心肌酶选项。肌酸激酶通常早于所列的转氨酶和乳酸脱氢酶升高，心肌同工酶 CK-MB 比总 CK 更有心肌指向性。",
+      "transfer": "切换到现代诊断题时，高敏心肌肌钙蛋白是损伤的首选标志物，并结合变化趋势与缺血证据判断梗死。"
+    },
+    "topic": "coronary"
+  },
+  {
+    "id": "b1-professional-med-a-26",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，60 岁。8 年前上楼时突发晕厥，后来上楼气喘，有时胸闷、憋气。近日上楼时再发晕厥，诊断为肥厚型心肌病。晕厥的可能原因是",
+    "options": {
+      "A": "心肌代谢性缺氧",
+      "B": "动脉血流出道梗阻",
+      "C": "心室腔变小导致肺淤血",
+      "D": "全心扩大导致的室壁变薄",
+      "E": "缺乏休息"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "4",
+      "number": "26",
+      "answerPage": "4"
+    },
+    "analysis": {
+      "reason": "B 指向动态左室流出道梗阻。运动时心室收缩增强，可使梗阻加重，导致心排量不足及晕厥。",
+      "transfer": "肥厚型心肌病兼有心律失常、舒张功能异常等机制。静息或激发超声有助于确认流出道梗阻。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b1-professional-med-a-27",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "高血压脑病紧急处理中最关键的措施是",
+    "options": {
+      "A": "高流量吸氧",
+      "B": "绝对卧床休息，遵医嘱给予哌替啶",
+      "C": "舌下含服硝酸甘油制剂",
+      "D": "降低颅内压，制止抽搐",
+      "E": "限制钠盐摄入"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "4",
+      "number": "27",
+      "answerPage": "4"
+    },
+    "analysis": {
+      "reason": "D 对应神经并发症的处理，但高血压脑病的治疗还须在严密监护下控制性降低血压，按临床情况处理抽搐等。",
+      "transfer": "严重高血压伴神经症状须评估急性靶器官损伤并鉴别脑卒中，降压目标随病因和场景改变。"
+    },
+    "topic": "circulation",
+    "uncertainty": "选项缺少监护下控制性降压这一核心处置。"
+  },
+  {
+    "id": "b1-professional-med-a-28",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，27 岁。风湿性二尖瓣狭窄 5 年，日常活动后出现胸闷、气短，休息后缓解。超声提示二尖瓣重度狭窄。其心功能分级是",
+    "options": {
+      "A": "Ⅰ 级",
+      "B": "Ⅱ 级",
+      "C": "Ⅲ 级",
+      "D": "Ⅳ 级",
+      "E": "正常"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "5",
+      "number": "28",
+      "answerPage": "5"
+    },
+    "analysis": {
+      "reason": "NYHA Ⅱ 级的要点是普通体力活动诱发症状，休息时舒适。",
+      "transfer": "NYHA 依据症状与活动量的关系。超声重度是瓣膜病结构分级，两类等级可以不同。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b1-professional-med-a-29",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "胃穿孔在 X 线检查中的典型表现是",
+    "options": {
+      "A": "双侧膈肌抬高",
+      "B": "膈下游离气体",
+      "C": "胃泡扩张",
+      "D": "肠管扩张",
+      "E": "胃内有液平面"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "5",
+      "number": "29",
+      "answerPage": "5"
+    },
+    "analysis": {
+      "reason": "胃腔气体通过穿孔进入腹腔，直立摄片可见膈下游离气体。",
+      "transfer": "游离气体提示空腔脏器穿孔，不能单凭其定位胃或肠。临床判断还看急腹症体征和进一步影像。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b1-professional-med-a-30",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列哪项不符合消化性溃疡的典型临床特点",
+    "options": {
+      "A": "病程长",
+      "B": "发作期和缓解期交替",
+      "C": "精神因素和过度劳累可诱发",
+      "D": "全身症状较明显",
+      "E": "节律性疼痛"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "5",
+      "number": "30",
+      "answerPage": "5"
+    },
+    "analysis": {
+      "reason": "典型教学描述集中在慢性、反复与疼痛节律。没有并发症时，全身表现可以很轻。",
+      "transfer": "把症状诱因和真正病因区分开。幽门螺杆菌和非甾体抗炎药是常见病因，出血或穿孔则可能带来突出的全身表现。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b1-professional-med-a-31",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "能够显示胆道梗阻部位并可暂时解除梗阻的检查是",
+    "options": {
+      "A": "腹部 X 线检查",
+      "B": "腹部超声检查",
+      "C": "经皮肝穿刺胆管造影",
+      "D": "口服胆囊造影",
+      "E": "静脉胆道造影"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "5",
+      "number": "31",
+      "answerPage": "5"
+    },
+    "analysis": {
+      "reason": "经皮胆管通路可先定位梗阻，并在需要且适合时经该通路置管引流。单做造影不等于完成减压。",
+      "transfer": "影像回答梗阻部位和可能病因，ERCP 或经皮途径则可承担引流。具体路径取决于病因、解剖及可行性。"
+    },
+    "topic": "hepatobiliary",
+    "uncertainty": "经皮胆管造影定位，减压需另行置管引流。"
+  }
+]

@@ -1,0 +1,442 @@
+[
+  {
+    "id": "b2-up-professional-ob-a-23",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对功能失调性子宫出血患者的护理，错误的是",
+    "options": {
+      "A": "急性出血期绝对卧床休息",
+      "B": "进食高蛋白、高维生素及含铁量高的食物",
+      "C": "禁止盆浴",
+      "D": "禁止性生活",
+      "E": "出现恶心、呕吐等反应立即停用雌激素"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "23",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "评估恶心呕吐严重度、用药风险及出血反应，持续或严重症状及时报告。",
+      "transfer": "按循环状态安排急性出血处理，并随访贫血、用药依从性和需急诊的信号。"
+    },
+    "topic": "reproductive-evaluation",
+    "uncertainty": "轻微恶心不一定要自行停药，但绝对卧床等也应依出血程度决定。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-24",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，68岁。诊断为外阴鳞状细胞癌0 期，正确的处理是",
+    "options": {
+      "A": "放疗",
+      "B": "药物、激光或冷冻等局部治疗",
+      "C": "外阴切除并患侧淋巴清扫术",
+      "D": "单侧外阴切除术",
+      "E": "外阴广泛切除术"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "24",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "病理类型、病灶范围及浸润风险影响是否做局部切除或采用其他治疗。",
+      "transfer": "高龄或有可疑浸润征象时，先完成有代表性的活检，再讨论保留功能的方案。"
+    },
+    "topic": "gyn-oncology",
+    "uncertainty": "外阴原位病变不一律行单侧外阴切除，需先分型并排除浸润。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-25",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新婚夫妇想在婚后2年孕育子女，首选的避孕方法是",
+    "options": {
+      "A": "安全期避孕法",
+      "B": "口服避孕药",
+      "C": "放置宫内节育器",
+      "D": "使用皮下埋植剂",
+      "E": "避孕套"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "25",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "避孕套容易开始和停用，并降低部分性传播感染风险。",
+      "transfer": "结合使用意愿、避孕可靠性、禁忌证和保护需求讨论短效与长效可逆方法。"
+    },
+    "topic": "reproductive-evaluation",
+    "uncertainty": "两年内有生育计划也可选其他可逆方法，避孕套并非唯一首选。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-26",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，34岁。G3P2，放置环型宫内节育器 1年，现停经49天，恶心、呕吐严重，3天未进食。尿hCG（+），考虑为带器妊娠。为明确该患者带器妊娠的原因，最可靠的检查是",
+    "options": {
+      "A": "B超",
+      "B": "尿妊娠试验",
+      "C": "腹部X线检查",
+      "D": "探针探查宫腔",
+      "E": "CT检查"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "26",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "超声可确认妊娠位置，并帮助判断宫内节育器是否仍在宫腔及其位置。",
+      "transfer": "带器妊娠先排除异位妊娠，尿 hCG 只支持妊娠，不能判定妊娠着床部位或器具移位。"
+    },
+    "topic": "reproductive-evaluation"
+  },
+  {
+    "id": "b2-up-professional-ob-a-27",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于阴道和宫颈上药的叙述，不正确的是",
+    "options": {
+      "A": "适用于阴道炎",
+      "B": "适用于宫颈炎",
+      "C": "月经期连续上药",
+      "D": "上药期间禁止性生活",
+      "E": "未婚女性用长棉签涂药"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "27",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "阴道药物是否适用及给药方式由病因、制剂和操作规范决定。",
+      "transfer": "向患者说明给药步骤、漏用处理及出现持续刺激或出血时何时复诊。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "是否在月经期继续用药取决于药品说明和医嘱，不能一律停用。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-28",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，27岁。诊断为葡萄胎，首选的治疗方法是",
+    "options": {
+      "A": "清宫术",
+      "B": "子宫切除术",
+      "C": "子宫切除术+双附件切除术",
+      "D": "放疗",
+      "E": "化疗"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "28",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "有保留生育意愿且适合手术时，负压吸引清除葡萄胎组织是常见首选。",
+      "transfer": "组织送病理，并按完全性或部分性葡萄胎安排连续 hCG 随访。"
+    },
+    "topic": "gyn-oncology"
+  },
+  {
+    "id": "b2-up-professional-ob-a-29",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "葡萄胎患者术后避孕首选",
+    "options": {
+      "A": "口服避孕药",
+      "B": "针剂避孕药",
+      "C": "皮下埋植",
+      "D": "阴茎套",
+      "E": "宫内节育器"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "29",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "避免新妊娠干扰 hCG 趋势判断，选择与个人意愿和医学状况匹配的可靠方法。",
+      "transfer": "强调随访和避孕是两件相互配合的事，不能因采用某一种方式而省去 hCG 监测。"
+    },
+    "topic": "gyn-oncology",
+    "uncertainty": "避孕套可选，葡萄胎术后随访期也可使用符合条件的激素避孕。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-30",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列会引起严重消化性溃疡的化疗药物是",
+    "options": {
+      "A": "紫杉醇",
+      "B": "甲氨蝶呤",
+      "C": "氟尿嘧啶",
+      "D": "顺铂",
+      "E": "长春新碱"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "30",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "甲氨蝶呤的药物毒性可表现为黏膜炎或溃疡，其他化疗药也可损伤黏膜。",
+      "transfer": "观察口腔、进食、腹泻和出血，联合血常规等判断是否需要升级处理。"
+    },
+    "topic": "surgery-oncology",
+    "uncertainty": "甲氨蝶呤可致消化道黏膜损伤，严重消化性溃疡并非特异不良反应。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-31",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列会引起出血性膀胱炎的化疗药物是",
+    "options": {
+      "A": "紫杉醇",
+      "B": "放线菌",
+      "C": "多柔比星(阿霉素）",
+      "D": "顺铂",
+      "E": "环磷酰胺"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "31",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "环磷酰胺代谢可产生对膀胱黏膜有刺激的物质，导致出血性膀胱炎。",
+      "transfer": "核对治疗方案的水化和预防措施，出现肉眼血尿、尿痛或尿量下降及时报告。"
+    },
+    "topic": "gyn-oncology"
+  },
+  {
+    "id": "b2-up-professional-ob-a-32",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，46岁。诊断为卵巢癌，伴右侧胸腔积液形成。最可能的组织类型是",
+    "options": {
+      "A": "卵巢纤维瘤",
+      "B": "浆液性囊腺瘤",
+      "C": "颗粒细胞瘤",
+      "D": "库肯勃瘤",
+      "E": "卵巢内膜样癌"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "32",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "卵巢纤维瘤合并腹水与胸水可见于 Meigs 综合征，但卵巢恶性肿瘤同样可伴胸水。",
+      "transfer": "用病理区分卵巢肿瘤类型，并根据胸水及其细胞学结果评估分期。"
+    },
+    "topic": "gyn-oncology",
+    "uncertainty": "卵巢纤维瘤多为良性，与题干确诊卵巢癌冲突，胸水也不能确定组织型。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-33",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "子宫内膜异位症最典型的症状是",
+    "options": {
+      "A": "月经增多或经期延长",
+      "B": "肛门坠胀",
+      "C": "性交痛",
+      "D": "不孕",
+      "E": "继发性进行性痛经"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "33",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "新出现且逐渐加重的继发性痛经是子宫内膜异位症的典型线索。",
+      "transfer": "与原发性痛经区别时，可同时关注深部性交痛、排便痛和不孕，但症状不能单独确诊。"
+    },
+    "topic": "gyn-care"
+  },
+  {
+    "id": "b2-up-professional-ob-a-34",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "可疑生殖器结核行诊断性刮宫时应",
+    "options": {
+      "A": "月经周期第6天时诊断性刮宫",
+      "B": "病理检查阴性可排除该诊断",
+      "C": "重点刮取两侧子宫角内膜",
+      "D": "手术前不需肌注链霉素",
+      "E": "手术后患者无不适可立即离院"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "61",
+      "number": "34",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "疑有子宫内膜受累时按专科安排取样，结合病理和相应的微生物检测。",
+      "transfer": "不孕伴盆腔病变时要结合既往结核、影像和其他病因，不能只凭取材部位判断。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "双侧宫角取材是旧题做法，不能用局部病理阴性排除生殖器结核。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-35",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "为不孕妇女行输卵管通畅术，一般手术选择时间在",
+    "options": {
+      "A": "月经第3天",
+      "B": "月经干净后1～2天",
+      "C": "月经干净后3～7天",
+      "D": "月经干净后1～2周",
+      "E": "月经期任何时间"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "62",
+      "number": "35",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "输卵管通畅检查多安排在月经结束后、排卵前，以避免潜在妊娠并利于检查。",
+      "transfer": "确切日期按月经规律和检查类型决定，检查前还要排查妊娠和活动性感染。"
+    },
+    "topic": "reproductive-evaluation"
+  },
+  {
+    "id": "b2-up-professional-ob-a-36",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，29岁。于3年前经阴道自然分娩一健康男婴，现进行妇科查体，其宫颈正常，则形状应该是",
+    "options": {
+      "A": "圆形",
+      "B": "纵椭圆形",
+      "C": "梯形",
+      "D": "横裂状",
+      "E": "横椭圆形"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "62",
+      "number": "36",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "经阴道分娩后宫颈外口常呈横裂状，未产者多呈圆形。",
+      "transfer": "这是常见外观变化，评估异常出血或可疑病灶仍需按妇科检查路径。"
+    },
+    "topic": "gyn-care"
+  },
+  {
+    "id": "b2-up-professional-ob-a-37",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于骨盆的各个平面，叙述正确的是",
+    "options": {
+      "A": "大骨盆的大小是决定胎儿能否阴道分娩的重要因素之一",
+      "B": "中骨盆平面是骨盆最小平面",
+      "C": "出口平面是真假骨盆交界平面",
+      "D": "小骨盆与产道无直接关系",
+      "E": "测量大骨盆的径线可以真实反映产道情形"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "62",
+      "number": "37",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "中骨盆平面在坐骨棘水平，其横径通常是骨盆较窄的部位。",
+      "transfer": "骨盆入口、出口和中骨盆的标志不同，实际分娩进展还受胎头屈伸和旋转影响。"
+    },
+    "topic": "ob-labor"
+  },
+  {
+    "id": "b2-up-professional-ob-a-38",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列关于激素分泌水平的描述，正确的是",
+    "options": {
+      "A": "雄激素不仅是合成雌激素的前体，也是维持女性正常生殖功能的重要激素",
+      "B": "女性有月经来潮，即说明存在排卵",
+      "C": "卵巢不分泌雄激素，女性的雄激素来源于肾上腺的分泌",
+      "D": "绝经后女性，因卵巢功能衰退，体内无雌激素",
+      "E": "雌激素可以降低子宫对缩宫素的敏感性"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "62",
+      "number": "38",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "女性的雄激素来自卵巢和肾上腺等，是合成雌激素的前体，并参与正常生殖生理。",
+      "transfer": "无排卵也可能出现月经样出血，绝经后外周组织仍可生成一定雌激素。"
+    },
+    "topic": "gyn-care"
+  }
+]

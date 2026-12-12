@@ -1,0 +1,455 @@
+[
+  {
+    "id": "b2-practice-med-a-97",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，28岁。上腹痛1周，黑便3天，每天排便3～4次，量较多。近日出现头晕，乏力，心慌。有间断性上腹痛3年，每次发病持续2～4周缓解。饮酒4年，每天饮白酒 110 mL，曾患乙型肝炎。首先考虑的诊断是",
+    "options": {
+      "A": "肝硬化食管静脉曲张出血",
+      "B": "食管贲门撕裂综合征出血",
+      "C": "消化性溃疡出血",
+      "D": "下消化道出血",
+      "E": "急性胃黏膜病变出血"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "2",
+      "number": "97",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "反复阶段性上腹痛伴黑便及失血症状，消化性溃疡出血值得优先考虑。肝病史使静脉曲张出血也需评估。",
+      "transfer": "先测循环和出血风险，再由内镜确定来源。呕吐在出血前、慢性肝病体征等有助于进一步区分病因。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-practice-med-a-98",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "在消化性溃疡治疗中，抑制胃酸分泌作用最强的药物是",
+    "options": {
+      "A": "铝碳酸镁",
+      "B": "西咪替丁",
+      "C": "碳酸氢钠",
+      "D": "枸橼酸铋钾",
+      "E": "奥美拉唑"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "2",
+      "number": "98",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "奥美拉唑是质子泵抑制剂，抑制壁细胞的 H⁺/K⁺-ATP 酶。在列出的用药中抑酸作用最强。",
+      "transfer": "把中和已分泌的胃酸、阻断组胺信号和阻断胃酸分泌最后一步的药物分开记。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-practice-med-a-99",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "柳氮磺吡啶治疗溃疡性结肠炎的机制是",
+    "options": {
+      "A": "抑制炎症反应",
+      "B": "促进肠上皮细胞再生",
+      "C": "降低肠腔酸度，促进溃疡愈合",
+      "D": "抑制细菌生长",
+      "E": "免疫抑制作用"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "2",
+      "number": "99",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "柳氮磺吡啶在结肠释放 5-氨基水杨酸，发挥局部抗炎作用。因此主要作用不是把肠道菌当作感染治疗。",
+      "transfer": "复习 5-氨基水杨酸药物时，同时关注病变分布、用药途径和耐受性，不同病变范围可需要不同制剂。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-practice-med-a-100",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "结肠造口患者出院后最适宜进食的蔬菜是",
+    "options": {
+      "A": "芹菜",
+      "B": "韭菜",
+      "C": "洋葱",
+      "D": "辣椒",
+      "E": "菜花"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "2",
+      "number": "100",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "造口术后饮食随恢复逐步扩展。蔬菜可先煮软并少量尝试，结合排气、排便和梗阻风险选择品种。",
+      "transfer": "用饮食记录对应不同食物与造口排出量。大量排出、停止排出伴腹痛或持续呕吐时及时评估。"
+    },
+    "topic": "community-rehab",
+    "uncertainty": "菜花也可能引起胀气，造口患者没有统一的“最适宜蔬菜”。"
+  },
+  {
+    "id": "b2-practice-med-a-101",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，52 岁。有肝硬化病史 10 年，以肝性脑病诊断入院治疗。实验室检查：血钾 2.8 mmol/L，血钠 135 mmol/L，血氯 110 mmol/L，血氨 230 μmol/L，pH 7.36。首选的治疗药物是",
+    "options": {
+      "A": "谷氨酸钠",
+      "B": "谷氨酸钾",
+      "C": "六合氨基酸",
+      "D": "氟马西尼",
+      "E": "精氨酸"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "2",
+      "number": "101",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "低钾可促发或加重肝性脑病。应评估电解质、肾功能和心电，同时寻找感染、消化道出血、药物和便秘等诱因。",
+      "transfer": "将补钾和降氨分开计划，不以血氨数值单独决定用药。意识不清时还需先评估气道和给药途径。"
+    },
+    "topic": "hepatic-encephalopathy",
+    "uncertainty": "谷氨酸钾是旧参考。肝性脑病通常先处理诱因并用乳果糖，低钾须另行安全纠正。"
+  },
+  {
+    "id": "b2-practice-med-a-102",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，54 岁。呃逆、嗳气、腹痛、发热、黄疸，间歇性反复发作。最可能的诊断是",
+    "options": {
+      "A": "急性胰腺炎",
+      "B": "消化性溃疡",
+      "C": "胆总管结石",
+      "D": "急性传染性肝炎",
+      "E": "阿米巴肝脓肿"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "2–3",
+      "number": "102",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "反复腹痛、发热及黄疸提示胆道梗阻并可能合并急性胆管炎，胆总管结石是常见原因。",
+      "transfer": "发现低血压或意识变化时，应提高对胆管炎重症的警惕，及时评估抗感染及胆道引流。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-practice-med-a-103",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，56岁。肝硬化3年，因肝性脑病入院。为了防止患者病情加重，应给予",
+    "options": {
+      "A": "低脂饮食",
+      "B": "低嘌呤饮食",
+      "C": "低胆固醇饮食",
+      "D": "低蛋白饮食",
+      "E": "低盐饮食"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "103",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "营养不良和肌少症会降低氨清除能力。通常应保证能量和适量蛋白，部分患者可调整蛋白来源并同步治疗诱因。",
+      "transfer": "复查进食量、体重及肌肉功能，遇到反复脑病可讨论植物或乳制品蛋白，避免长期缺乏。"
+    },
+    "topic": "hepatic-encephalopathy",
+    "uncertainty": "现行肝性脑病营养管理不主张常规限制总蛋白。"
+  },
+  {
+    "id": "b2-practice-med-a-104",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肝硬化患者大量腹水时，体位宜采取",
+    "options": {
+      "A": "半卧位",
+      "B": "头低足高位",
+      "C": "平卧位",
+      "D": "右侧卧位",
+      "E": "左侧卧位"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "104",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "腹水量大时抬高上半身可减少对膈肌的限制，改善部分患者的呼吸与舒适度。",
+      "transfer": "体位缓解症状后还需评估腹水进展、血氧和感染信号，必要时配合进一步治疗。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-practice-med-a-105",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，35岁。1天前进食油腻的食物后出现上腹剧烈疼痛。查体：Murphy征(+), 其痛点位于",
+    "options": {
+      "A": "膈下",
+      "B": "右肋下",
+      "C": "右下腹",
+      "D": "左肋下",
+      "E": "脐下"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "105",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "Murphy 征是在右肋缘下胆囊点触诊，患者深吸气时因压痛中止吸气。阳性提示胆囊炎可能。",
+      "transfer": "将胆囊局部吸气痛与胆管梗阻的黄疸、发热分开，再结合超声和实验室评估。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-practice-med-a-106",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "慢性肾炎有氮质血症的患者，饮食中蛋白质摄入量正确的是",
+    "options": {
+      "A": "应尽可能多地摄入优质蛋白，以增加抵抗力",
+      "B": "可以摄入,但应控制在0.1～0.2g/(kg·d)",
+      "C": "可以摄入,但应控制在0.3～0.4g/(kg·d)",
+      "D": "可以摄入,但应控制在0.5～0.8g/(kg·d)",
+      "E": "不能摄入蛋白质"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "106",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "蛋白摄入应按 CKD 分期、代谢稳定性、透析状态及营养风险个体化，在保证能量的前提下避免过量。",
+      "transfer": "营养复评同时看体重、肌肉、实际进食和透析安排，不能沿用同一限蛋白目标处理所有肾病。"
+    },
+    "topic": "renal",
+    "uncertainty": "参考范围含较低端，稳定 CKD 常以约 0.8 g/kg/d 为目标，更低方案需专业监测。"
+  },
+  {
+    "id": "b2-practice-med-a-107",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肾癌血尿特点是",
+    "options": {
+      "A": "镜下血尿",
+      "B": "终末血尿",
+      "C": "全程肉眼血尿，终末加重",
+      "D": "全血尿伴有血块",
+      "E": "无痛性间歇性肉眼全程血尿"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "107",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "肾癌可出现无痛、间歇、全程肉眼血尿。部分肾癌无血尿，其他泌尿系疾病也能表现类似。",
+      "transfer": "无痛血尿即便自行消失也应评估泌尿系来源，结合尿液检查和影像。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b2-practice-med-a-108",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "留置导尿时间较长的患者应夹闭导尿管， 定时开放，目的是",
+    "options": {
+      "A": "避免膀胱挛缩",
+      "B": "避免结石形成",
+      "C": "避免逆行尿路感染",
+      "D": "避免括约肌功能障碍",
+      "E": "增进患者舒适"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "108",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "有导尿指征时保持闭式通畅引流，指征解除后及时拔除。拔管后监测排尿及残余尿需要。",
+      "transfer": "先区分慢性排尿功能康复与普通拔管流程，持续保留导尿管需每日核对指征。"
+    },
+    "topic": "ipc-surveillance",
+    "uncertainty": "定时夹管为传统膀胱训练，留置导尿拔除前通常无需常规夹管。"
+  },
+  {
+    "id": "b2-practice-med-a-109",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，62岁。昨日夜间尿频，后逐步排尿时间延长，排尿时淋漓不尽。今日下午排不出尿，小腹胀痛来院就诊。护士首先应如何处理",
+    "options": {
+      "A": "膀胱穿刺抽尿",
+      "B": "膀胱造瘘",
+      "C": "导尿并留置导尿管",
+      "D": "压腹部排尿",
+      "E": "急诊做前列腺摘除术"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "109",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "突然不能排尿伴耻骨上胀痛提示急性尿潴留。无尿道损伤等禁忌时，置管能尽快解除尿路出口潴留。",
+      "transfer": "减压后记录尿液及排出量，必要时监测梗阻解除后多尿、电解质和原发病。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b2-practice-med-a-110",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "特发性血小板减少性紫癜患者最突出的护理问题是",
+    "options": {
+      "A": "出血",
+      "B": "焦虑",
+      "C": "营养失调",
+      "D": "有感染的危险",
+      "E": "活动无耐力"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "110",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "免疫性血小板减少时血小板支持的初级止血受损，可有瘀点、黏膜出血，严重时可出现内脏出血。",
+      "transfer": "根据出血活动性、部位、血小板趋势与用药安排监测，突发严重头痛或黑便需立即报告。"
+    },
+    "topic": "anemia"
+  },
+  {
+    "id": "b2-practice-med-a-111",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女,32岁。为重型再生障碍性贫血患者,突然出现头痛、头晕、视物模糊。应考虑该患者发生了",
+    "options": {
+      "A": "感染",
+      "B": "颅内出血",
+      "C": "脑梗死",
+      "D": "脑栓塞",
+      "E": "高血压脑病"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "111",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "重型再障可有重度血小板减少。突然出现头痛、视物模糊等必须优先排查颅内出血。",
+      "transfer": "快速核对意识和神经体征，通知团队做急诊影像并评估血小板支持，不因没有外出血而降低警惕。"
+    },
+    "topic": "anemia"
+  },
+  {
+    "id": "b2-practice-med-a-112",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，28岁。诊断为急性早幼粒细胞白血病。该患者在应用维A酸治疗时可能引发的最严重的不良反应是",
+    "options": {
+      "A": "静脉炎",
+      "B": "末梢神经炎",
+      "C": "过敏反应",
+      "D": "维A酸综合征",
+      "E": "心脏毒性"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "3",
+      "number": "112",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "全反式维 A 酸诱导分化时可能发生分化综合征，出现发热、气促、肺浸润、体液潴留或低血压，严重可危及生命。",
+      "transfer": "治疗期间关注体重、呼吸及循环变化。一旦怀疑应立即报告并配合及时处理，同时鉴别感染和心衰。"
+    },
+    "topic": "leukemia"
+  }
+]

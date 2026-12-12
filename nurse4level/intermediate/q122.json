@@ -1,0 +1,441 @@
+[
+  {
+    "id": "b1-professional-community-a-17",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "睡眠障碍在神经症患者中极为常见，此类患者最多见的主诉是",
+    "options": {
+      "A": "头晕",
+      "B": "入睡困难",
+      "C": "易惊醒",
+      "D": "多梦",
+      "E": "夜惊"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "40",
+      "answerPage": "40",
+      "number": "17"
+    },
+    "analysis": {
+      "reason": "入睡困难是常见失眠表现。夜醒、早醒或睡眠质量差也需了解。",
+      "transfer": "记录睡眠时间、白天功能、药物与物质及情绪变化，避免只凭一个症状定类。"
+    },
+    "topic": "community-mental",
+    "uncertainty": "“神经症”为旧统称，失眠亚型和频率随具体障碍与人群而异。"
+  },
+  {
+    "id": "b1-professional-community-a-18",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "典型抑郁症1天之内情绪波动的规律是",
+    "options": {
+      "A": "晨重夜轻",
+      "B": "晨轻夜重",
+      "C": "中午最重",
+      "D": "半夜最重",
+      "E": "中午起逐渐加重"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "40",
+      "answerPage": "40",
+      "number": "18"
+    },
+    "analysis": {
+      "reason": "题目考传统典型日内波动。抑郁评估应结合核心症状、持续时间、功能及安全风险。",
+      "transfer": "辨别症状的日内变化和跨日变化，观察睡眠、压力和药物对情绪的影响。"
+    },
+    "topic": "community-mental",
+    "uncertainty": "晨重夜轻可见于部分抑郁患者，不能用作所有抑郁症的诊断条件。"
+  },
+  {
+    "id": "b1-professional-community-a-19",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "甲型病毒性肝炎的主要传播途径为",
+    "options": {
+      "A": "消化道传播",
+      "B": "体液传播",
+      "C": "空气传播",
+      "D": "血液传播",
+      "E": "接触传播"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "40",
+      "answerPage": "40",
+      "number": "19"
+    },
+    "analysis": {
+      "reason": "甲肝主要经粪口途径传播，可通过受污染的水、食物及密切接触等发生。",
+      "transfer": "将病原排出、环境或手污染及经口摄入串起来，确认手卫生、食水安全和接种的作用。"
+    },
+    "topic": "ipc-isolation"
+  },
+  {
+    "id": "b1-professional-community-a-20",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "乙肝病毒携带者是指少有肝病相关症状和体征，肝功能基本正常，而表面抗原持续阳性的时间至少达",
+    "options": {
+      "A": "2个月",
+      "B": "3个月",
+      "C": "6个月",
+      "D": "12个月",
+      "E": "18个月"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "41",
+      "answerPage": "41",
+      "number": "20"
+    },
+    "analysis": {
+      "reason": "连续至少 6 个月阳性提示慢性感染。病毒复制和肝脏炎症需结合 HBV DNA、ALT 及肝纤维化评估。",
+      "transfer": "避免用“无症状”推断没有肝损伤，随访与处理应按慢性乙肝分层进行。"
+    },
+    "topic": "infection",
+    "uncertainty": "HBsAg 持续 6 个月支持慢性 HBV 感染，不能单凭肝功能和时间确认处于非活动状态。"
+  },
+  {
+    "id": "b1-professional-community-a-21",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "人感染高致病性禽流感属于",
+    "options": {
+      "A": "甲类传染病",
+      "B": "乙类传染病",
+      "C": "丙类传染病",
+      "D": "地方性传染病",
+      "E": "无须报告的传染病"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "41",
+      "answerPage": "41",
+      "number": "21"
+    },
+    "analysis": {
+      "reason": "现行我国传染病防治法将原人感染高致病性禽流感并入类别“人感染新亚型流感”，仍按乙类管理。",
+      "transfer": "法定类别、报告要求和病区防护各有适用规则。疑似病例依现行规范采取相应措施。"
+    },
+    "topic": "ipc-isolation"
+  },
+  {
+    "id": "b1-professional-community-a-22",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区突发事件救护中，预检分诊中的标识颜色为红色，说明此患者",
+    "options": {
+      "A": "非常紧急，第一优先处置",
+      "B": "可能有潜在生命危险",
+      "C": "无须转诊医院治疗",
+      "D": "没有存活希望",
+      "E": "需4～6小时送往附近医院"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "41",
+      "answerPage": "41",
+      "number": "22"
+    },
+    "analysis": {
+      "reason": "灾害分诊中红色通常代表危及生命、需要即刻优先处置。",
+      "transfer": "分诊用于有限资源下确定次序。患者状态可变化，原标签要随再次评估调整。"
+    },
+    "topic": "surgery-trauma"
+  },
+  {
+    "id": "b1-professional-community-a-23",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "被火焰烧伤者，应立即",
+    "options": {
+      "A": "就地翻滚",
+      "B": "逃离现场",
+      "C": "呼救",
+      "D": "边跑边呼救",
+      "E": "扑打灭火"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "41",
+      "answerPage": "41",
+      "number": "23"
+    },
+    "analysis": {
+      "reason": "若衣物正在燃烧，停止奔跑、就地躺下并滚动可帮助灭火，应尽快取得安全救援。",
+      "transfer": "应先确保现场安全并停止持续烧伤，随后看伤者呼吸、循环及是否有吸入性损伤。"
+    },
+    "topic": "surgery-trauma",
+    "uncertainty": "就地翻滚用于衣物着火，已脱离火源且衣物未燃时应按实际场景处理。"
+  },
+  {
+    "id": "b1-professional-community-a-24",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，27岁。手部动脉出血，首选的止血方法是",
+    "options": {
+      "A": "压迫颈总动脉",
+      "B": "压迫肱动脉",
+      "C": "压迫锁骨下动脉",
+      "D": "压迫尺、桡动脉",
+      "E": "压迫颞动脉"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "41",
+      "answerPage": "41",
+      "number": "24"
+    },
+    "analysis": {
+      "reason": "D 是传统指压动脉法的配伍。现实中应根据伤口位置和出血严重度直接按压，并在必要时启动急救及使用适宜措施。",
+      "transfer": "不要在远离伤口的错误部位按压。明显喷射样或无法控制的出血需立即求助。"
+    },
+    "topic": "surgery-trauma",
+    "uncertainty": "现代外出血急救首选对伤口直接加压，题目未列该选项。"
+  },
+  {
+    "id": "b1-professional-community-a-25",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于社区康复管理目标的是",
+    "options": {
+      "A": "完全恢复身体功能",
+      "B": "提高生活自理能力",
+      "C": "提高参与社会活动的能力",
+      "D": "获得教育机会",
+      "E": "享有平等的就业机会"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "41",
+      "answerPage": "41",
+      "number": "25"
+    },
+    "analysis": {
+      "reason": "社区康复追求尽可能改善功能、自理能力和参与，而非要求所有人完全恢复身体功能。",
+      "transfer": "把目标设成可测量的活动，例如独立转移或在辅助下回到学习、工作及社区生活。"
+    },
+    "topic": "community-rehab"
+  },
+  {
+    "id": "b1-professional-community-a-26",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "对临终患者实施治疗和护理的基本原则是",
+    "options": {
+      "A": "以病因治疗和整体护理为主",
+      "B": "以延长生命和减轻痛苦为主",
+      "C": "以保存生命和心理护理为主",
+      "D": "以适度治疗和全方位护理为主",
+      "E": "以挽救生命和生活照顾为主"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "41",
+      "answerPage": "41",
+      "number": "26"
+    },
+    "analysis": {
+      "reason": "临终照护以尊重患者愿望、缓解症状和提高生活质量为主，按需要提供整体支持及适度治疗。",
+      "transfer": "姑息照护可与疾病治疗并行，根据获益、负担、意愿与家属支持反复评估。"
+    },
+    "topic": "community-rehab"
+  },
+  {
+    "id": "b1-professional-community-a-27",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，63岁。肺癌晚期。患者承认已患绝症的现实，面对死亡的来临，表现为稳定、平静、少言寡语。此患者处于心理反应的",
+    "options": {
+      "A": "否认阶段",
+      "B": "愤怒阶段",
+      "C": "协议阶段",
+      "D": "抑郁阶段",
+      "E": "接受阶段"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "41",
+      "answerPage": "41",
+      "number": "27"
+    },
+    "analysis": {
+      "reason": "题设中的承认现实并较平静，符合传统模型的接受阶段。应尊重个体表达方式和选择。",
+      "transfer": "与患者确认当下理解、偏好和顾虑，避免用阶段标签替代交流。"
+    },
+    "topic": "community-rehab",
+    "uncertainty": "临终心理反应不会按固定阶段依次发生，安静也可能有其他原因。"
+  },
+  {
+    "id": "b1-professional-community-a-28",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列关于体位摆放和体位转换技术的叙述错误的是",
+    "options": {
+      "A": "体位摆放应早期开展",
+      "B": "可预防因卧床而引起的坠积性肺炎、压疮、肌肉萎缩",
+      "C": "应每隔4小时为患者变换体位1次",
+      "D": "抗痉挛体位可预防关节挛缩畸形",
+      "E": "必要时可给予辅助器辅助"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "42",
+      "answerPage": "42",
+      "number": "28"
+    },
+    "analysis": {
+      "reason": "变换体位应按皮肤、压力风险、支撑面和耐受性个体化安排，不能统一固定每四小时。",
+      "transfer": "配合压伤风险评估和观察骨突部位，同时关注功能、舒适与痉挛。"
+    },
+    "topic": "community-rehab"
+  },
+  {
+    "id": "b1-professional-community-a-29",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "属于第一阶梯镇痛药物的是",
+    "options": {
+      "A": "布桂嗪",
+      "B": "可待因",
+      "C": "阿司匹林",
+      "D": "吗啡",
+      "E": "哌替啶"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "42",
+      "answerPage": "42",
+      "number": "29"
+    },
+    "analysis": {
+      "reason": "阿司匹林属于非阿片镇痛药，按经典镇痛阶梯分类属第一阶梯。",
+      "transfer": "用药要结合疼痛性质、出血风险和肝肾功能。阶梯是概念框架，不是给每位患者固定选阿司匹林。"
+    },
+    "topic": "community-rehab"
+  },
+  {
+    "id": "b1-professional-community-a-30",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "临终属于死亡过程的",
+    "options": {
+      "A": "濒死期",
+      "B": "临床死亡期",
+      "C": "生物学死亡期",
+      "D": "最后期",
+      "E": "社会死亡期"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "42",
+      "answerPage": "42",
+      "number": "30"
+    },
+    "analysis": {
+      "reason": "传统教学将临终或濒死描述为生命功能衰退但仍存在生命体征的阶段。",
+      "transfer": "护理围绕舒适、症状、意愿及家属支持。死亡判定须符合当地医学和法律规定。"
+    },
+    "topic": "community-rehab"
+  },
+  {
+    "id": "b2-up-professional-community-a-1",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "构成社区的第一个要素是",
+    "options": {
+      "A": "一定数量的社区人口",
+      "B": "一定范围的地域空间",
+      "C": "一定类型的社区活动",
+      "D": "一定规模的社区生活服务设施",
+      "E": "一定特征的社区文化"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "1",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "社区以一定数量的人口为基本要素。地域、共同活动、设施和文化描述这些居民共享的环境、联系和资源。",
+      "transfer": "评估一个新建小区时，可先识别常住和流动人口，再梳理居民活动范围、服务设施和健康需求。"
+    },
+    "topic": "community-care",
+    "uncertainty": "“第一个”是本题的教材表述，社区各构成要素没有统一的先后排序。"
+  },
+  {
+    "id": "b2-up-professional-community-a-2",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下不属于社区护理服务特点的是",
+    "options": {
+      "A": "综合性",
+      "B": "专业性",
+      "C": "突出性",
+      "D": "可及性",
+      "E": "连续性"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "2",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "综合性体现预防、护理、转介和康复的衔接，专业性、可及性和连续性同样属于社区护理的服务特点。突出性不是这些服务特点之一。",
+      "transfer": "社区高血压管理可用同一次随访体现多项特点：上门测量提高可及性，定期回访体现连续性，同时评估用药和生活方式体现综合性。"
+    },
+    "topic": "community-care"
+  }
+]

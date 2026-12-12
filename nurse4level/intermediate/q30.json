@@ -1,0 +1,442 @@
+[
+  {
+    "id": "b1-basics-ped-a-39",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "生理性贫血时，红细胞和血红蛋白分别可降至",
+    "options": {
+      "A": "2.7×10¹²/L，90 g/L",
+      "B": "2.8×10¹²/L，100 g/L",
+      "C": "3.0×10¹²/L，100 g/L",
+      "D": "3.6×10¹²/L，115 g/L",
+      "E": "4.0×10¹²/L，120 g/L"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "39"
+    },
+    "analysis": {
+      "reason": "足月婴儿出生后早期可出现短暂的生理性血红蛋白下降，常在 2～3 月龄附近达到低谷。",
+      "transfer": "参考年龄、胎龄、症状与动态血常规，合并异常体征或下降幅度较大时应查其他原因。"
+    },
+    "topic": "newborn",
+    "uncertainty": "足月与早产儿的血红蛋白低谷及时间不同，该数值仅为教学近似。"
+  },
+  {
+    "id": "b1-basics-ped-a-40",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于血友病的叙述，正确的是",
+    "options": {
+      "A": "血友病A女性传递，男性发病",
+      "B": "血友病B男性传递，女性发病",
+      "C": "血友病丙为常染色体显性遗传",
+      "D": "血友病A为IX因子缺乏",
+      "E": "血友病 B 为Ⅷ因子缺乏"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "40"
+    },
+    "analysis": {
+      "reason": "血友病 A 对应凝血因子 Ⅷ 缺乏，血友病 B 对应因子 Ⅸ 缺乏，二者通常为 X 连锁遗传。",
+      "transfer": "家族史不能排除新发变异，也不能用性别排除。结合出血史和凝血因子活性评估。"
+    },
+    "topic": "genetics",
+    "uncertainty": "女性携带者也可能有出血症状或确诊血友病，“女性仅传递”不准确。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-1",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于儿童特点的描述正确的是",
+    "options": {
+      "A": "儿童对能量的需要量相对成人少",
+      "B": "儿童的解剖特点和成人基本一致",
+      "C": "机体对病原体的反应因年龄不同而有差异",
+      "D": "即使及时处理疾病，儿童疾病的后遗症也较成人多",
+      "E": "儿童的生理生化指标值和成人不同，但儿童时期都相同"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "14",
+      "number": "1",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "免疫反应、气道结构和器官储备随年龄变化，同一病原体可有不同临床表现。",
+      "transfer": "小儿化验、能量需求和警示体征均需参照年龄或胎龄。"
+    },
+    "topic": "child-growth"
+  },
+  {
+    "id": "b2-up-basics-ped-a-2",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "儿童生长发育的第1个高峰时期是",
+    "options": {
+      "A": "出生后第1个月",
+      "B": "出生后前3个月",
+      "C": "出生后前6个月",
+      "D": "出生后第1年",
+      "E": "出生后前3年"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "14",
+      "number": "2",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "出生后第一年身长和体重增长很快，是出生后的第一个生长高峰期。",
+      "transfer": "青春期还有一次生长突增，需结合连续生长轨迹评估。"
+    },
+    "topic": "child-growth"
+  },
+  {
+    "id": "b2-up-basics-ped-a-3",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "围产期是指",
+    "options": {
+      "A": "脐带结扎至出生后7天",
+      "B": "脐带结扎至出生后14天",
+      "C": "脐带结扎至出生后28天",
+      "D": "妊娠满28周至出生后1周",
+      "E": "妊娠满 28 周至出生后 2 周"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "14",
+      "number": "3",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "题中采用从妊娠满 28 周至出生后 7 天的国内常用口径。",
+      "transfer": "读取围产统计时核对孕周、出生体重和新生儿死亡时间的定义。"
+    },
+    "topic": "ob-prenatal",
+    "uncertainty": "围产期起点随统计口径而异，国内常用满 28 周，ICD-11 用满 22 周。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-4",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "婴幼儿时期基础代谢的能量需要占总能量的",
+    "options": {
+      "A": "30%~40%",
+      "B": "40%~50%",
+      "C": "50%~60%",
+      "D": "55%~65%",
+      "E": "60%~70%"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "14",
+      "number": "4",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "旧教材以约 50%～60% 描述基础代谢在婴幼儿总能量中的大致份额。",
+      "transfer": "此外需计入生长、活动及食物热效应，营养状态结合生长趋势评估。"
+    },
+    "topic": "child-feeding",
+    "uncertainty": "基础代谢占比会随月龄、生长速度和活动量变化，不能固定用于配餐。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-5",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "暖箱的湿度一般保持在",
+    "options": {
+      "A": "30%~40%",
+      "B": "40%~50%",
+      "C": "50%~60%",
+      "D": "60%~70%",
+      "E": "60%~80%"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "14",
+      "number": "5",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "提高湿度可减少特别是早产儿的经皮不显性水丢失，60%～80% 是旧题范围。",
+      "transfer": "结合体温、钠、尿量和皮肤状态调整，逐步降低湿度须按单位方案。"
+    },
+    "topic": "newborn",
+    "uncertainty": "恒温箱湿度随胎龄、日龄、皮肤成熟度和设备方案调整。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-6",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "营养不良的早期表现是",
+    "options": {
+      "A": "体重不增",
+      "B": "体重下降",
+      "C": "皮肤干燥",
+      "D": "肌肉萎缩",
+      "E": "肌张力减低"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "14",
+      "number": "6",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "儿童本应随年龄增重，体重增长停滞常早于明显肌肉萎缩或下降。",
+      "transfer": "不能只凭单点体重，结合曲线、身长、喂养史及疾病。"
+    },
+    "topic": "child-feeding"
+  },
+  {
+    "id": "b2-up-basics-ped-a-7",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "正常小儿出生时胃容量是",
+    "options": {
+      "A": "10～20 mL",
+      "B": "20～30 mL",
+      "C": "30～60 mL",
+      "D": "60～90 mL",
+      "E": "90～150 mL"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "14",
+      "number": "7",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "足月新生儿胃容量较小，存在个体差异，实际耐受量会随日龄增长。",
+      "transfer": "以喂养信号、泌乳、排泄及体重变化评估摄入，不以解剖容量决定一次喂足。"
+    },
+    "topic": "newborn",
+    "uncertainty": "参考的是传统胃解剖容量估计，不能当作出生后每次喂养量。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-8",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿出生后开始排出黑绿色胎粪的时间是",
+    "options": {
+      "A": "24小时内",
+      "B": "48小时内",
+      "C": "72小时内",
+      "D": "12小时内",
+      "E": "36小时内"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "14",
+      "number": "8",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "许多足月儿在出生后 24 小时内排出胎粪；题库强调较典型的早期时间。",
+      "transfer": "延迟排便合并腹胀、胆汁性呕吐或喂养异常时需排查梗阻等疾病。"
+    },
+    "topic": "newborn",
+    "uncertainty": "部分正常新生儿在 12 小时后才排胎粪，两个时间范围在逻辑上也重叠。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-9",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿正常尿量为",
+    "options": {
+      "A": "1～3 mL/kg",
+      "B": "2～3 mL/kg",
+      "C": "2～4 mL/kg",
+      "D": "3～4 mL/kg",
+      "E": "1～4 mL/kg"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "9",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "新生儿常通过按小时、按体重记录尿量，题库所指约为 1～3 mL/(kg·h)。",
+      "transfer": "结合生后日龄、液体摄入、灌注、体重和肾功能判断少尿。"
+    },
+    "topic": "newborn",
+    "uncertainty": "题目缺少“每小时”，单写 mL/kg 无法表示尿量速率。"
+  },
+  {
+    "id": "b2-up-basics-ped-a-10",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "小儿急性中毒时，忌用洗胃的是食入",
+    "options": {
+      "A": "不明毒物",
+      "B": "中枢抑制药",
+      "C": "强腐蚀性毒物",
+      "D": "油剂",
+      "E": "毒物超过4小时"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "10",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "强腐蚀物可损伤消化道，洗胃会增加再次暴露、误吸和穿孔风险。",
+      "transfer": "洗胃本身也不是中毒常规处理，应尽快接受专业急救评估。"
+    },
+    "topic": "emergency-med"
+  },
+  {
+    "id": "b2-up-basics-ped-a-11",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "引起小儿急性上呼吸道感染主要的病原体是",
+    "options": {
+      "A": "细菌",
+      "B": "病毒",
+      "C": "支原体",
+      "D": "衣原体",
+      "E": "真菌"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "11",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "小儿急性上呼吸道感染多由病毒引起。",
+      "transfer": "出现特定细菌疾病证据或并发症时再考虑抗菌药。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-up-basics-ped-a-12",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "造成糖尿病患儿代谢紊乱的主要原因是",
+    "options": {
+      "A": "胰岛素分泌不足",
+      "B": "胰高糖素分泌不足",
+      "C": "生长激素分泌不足",
+      "D": "皮质醇分泌不足",
+      "E": "肾上腺素分泌不足"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "12",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "胰岛素不足可使糖利用受限、肝糖输出增多，并促进脂解和产酮。",
+      "transfer": "儿童 1 型常为绝对不足，2 型也可能以胰岛素抵抗及相对不足为主。"
+    },
+    "topic": "diabetes"
+  },
+  {
+    "id": "b2-up-basics-ped-a-13",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下小儿神经反射中，终身存在的反射是",
+    "options": {
+      "A": "握持反射",
+      "B": "觅食反射",
+      "C": "拥抱反射",
+      "D": "吞咽反射",
+      "E": "吸吮反射"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "13",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "吞咽反射伴随进食与气道保护，可终身存在；拥抱、握持等原始反射随发育整合。",
+      "transfer": "反射出现和消退时点须结合胎龄，持续异常可提示神经发育问题。"
+    },
+    "topic": "newborn"
+  },
+  {
+    "id": "b2-up-basics-ped-a-14",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "苯丙酮尿症属于",
+    "options": {
+      "A": "常染色体显性遗传",
+      "B": "X连锁显性遗传",
+      "C": "常染色体隐性遗传",
+      "D": "X连锁隐性遗传",
+      "E": "Y连锁遗传"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "14",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "经典苯丙酮尿症常由双等位 PAH 变异导致，属常染色体隐性遗传。",
+      "transfer": "筛查阳性后需复查苯丙氨酸及鉴别辅因子缺陷，不能凭筛查直接确诊。"
+    },
+    "topic": "genetics"
+  }
+]

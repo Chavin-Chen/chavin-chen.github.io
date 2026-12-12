@@ -1,0 +1,443 @@
+[
+  {
+    "id": "b1-professional-surg-a-8",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "术后静脉单次给药镇痛，说法错误的是",
+    "options": {
+      "A": "血浆药物易于维持恒定",
+      "B": "起效迅速",
+      "C": "在体内分布快",
+      "D": "药效作用时间较长",
+      "E": "常用的药物有芬太尼"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "13",
+      "answerPage": "13",
+      "number": "8"
+    },
+    "analysis": {
+      "reason": "静脉单次给药可起效快，随后浓度随再分布和清除改变。D 不宜概括此类给药。",
+      "transfer": "区分单次剂量、重复给药、持续输注和患者自控的浓度波动及监测需求。"
+    },
+    "topic": "perioperative",
+    "uncertainty": "单次静脉给药也通常不能维持恒定血药浓度，且作用时长取决于药物。"
+  },
+  {
+    "id": "b1-professional-surg-a-9",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于患者自控镇痛法(PCA)的描述，正确的是",
+    "options": {
+      "A": "患者自控静脉镇痛（PCIA)以局部麻醉药为主",
+      "B": "用药总量多，中毒反应多",
+      "C": "患者容易产生呼吸抑制",
+      "D": "镇痛效果好，镇痛用药剂量比较统一",
+      "E": "可自行调节给药剂量"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "13",
+      "answerPage": "13",
+      "number": "9"
+    },
+    "analysis": {
+      "reason": "患者可在医护预设剂量、锁定时间和上限内按需触发给药，不能自行修改基础参数。",
+      "transfer": "观察疼痛、镇静深度、呼吸及不良反应，向患者说明应由本人按键。"
+    },
+    "topic": "perioperative"
+  },
+  {
+    "id": "b1-professional-surg-a-10",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于术后肠内营养优点，错误的是",
+    "options": {
+      "A": "符合解剖生理特点",
+      "B": "给药方便",
+      "C": "相对安全",
+      "D": "价格低廉",
+      "E": "效果快"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "13",
+      "answerPage": "13",
+      "number": "10"
+    },
+    "analysis": {
+      "reason": "可用的胃肠道内提供营养符合生理，有利于胃肠功能及黏膜屏障，但不能保证疗效更快。",
+      "transfer": "按胃肠功能、血流动力学、误吸风险和喂养耐受性调整途径与进度。"
+    },
+    "topic": "perioperative"
+  },
+  {
+    "id": "b1-professional-surg-a-11",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于脓毒症的临床表现，错误的是",
+    "options": {
+      "A": "寒战与高热的发生呈阵发性，呈弛张热",
+      "B": "病程多数呈急性",
+      "C": "在寒战高热时采血送细菌培养常为阳性",
+      "D": "第2周转移性脓肿可不断出现",
+      "E": "转移性脓肿一般无明显的疼痛"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "13",
+      "answerPage": "13",
+      "number": "11"
+    },
+    "analysis": {
+      "reason": "现代脓毒症指感染引起危及生命的器官功能障碍。题目把旧式脓毒血症及转移性脓肿的描述混入。",
+      "transfer": "实际识别重在感染证据与器官改变，如意识、氧合、血流动力学、尿量等。"
+    },
+    "topic": "surgical-infection",
+    "uncertainty": "现代脓毒症不以热型、血培养是否阳性或转移性脓肿作为必备条件，多个选项不普适。"
+  },
+  {
+    "id": "b1-professional-surg-a-12",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于革兰氏阴性杆菌感染的症状，错误的是",
+    "options": {
+      "A": "发热呈间歇热，多有寒战，严重时体温不升",
+      "B": "四肢厥冷发绀多见",
+      "C": "少尿无尿明显",
+      "D": "感染性休克出现晚，持续性血压下降",
+      "E": "转移性脓肿一般不多见"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "14",
+      "answerPage": "14",
+      "number": "12"
+    },
+    "analysis": {
+      "reason": "严重感染可较早出现低血压和低灌注。D 将休克一概描述为出现较晚，是题设识别点。",
+      "transfer": "按感染部位、器官功能及培养确定严重度与病原，不根据热型或休克时间直接选药。"
+    },
+    "topic": "surgical-infection",
+    "uncertainty": "体温、休克出现时间及转移性脓肿均不能单独区分革兰阴性与阳性感染。"
+  },
+  {
+    "id": "b1-professional-surg-a-13",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "深Ⅱ度烧伤，局部损伤的深度达",
+    "options": {
+      "A": "真皮浅层，部分生发层健在",
+      "B": "表皮层，生发层健在",
+      "C": "真皮深层，有皮肤附件残留",
+      "D": "脂肪层",
+      "E": "脂肪下层"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "14",
+      "answerPage": "14",
+      "number": "13"
+    },
+    "analysis": {
+      "reason": "深Ⅱ度为深部部分皮层烧伤，累及真皮深层，可保留部分毛囊或皮肤附属器。",
+      "transfer": "深度须结合外观、感觉、灌注及后续变化评估。愈合较慢或重要功能部位受累时需专科判断。"
+    },
+    "topic": "surgery-trauma"
+  },
+  {
+    "id": "b1-professional-surg-a-14",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "大面积烧伤患者休克期口渴时，可给予",
+    "options": {
+      "A": "大量冷开水",
+      "B": "少量多次盐开水",
+      "C": "大量橘子水",
+      "D": "大量糖水",
+      "E": "大量茶水"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "14",
+      "answerPage": "14",
+      "number": "14"
+    },
+    "analysis": {
+      "reason": "明显循环异常或不能保证气道安全时，饮水并非解决办法。是否允许口服取决于意识、耐受、伤情和团队方案。",
+      "transfer": "区分轻度烧伤的补液需求与大面积烧伤复苏，按生命体征、灌注和出入量监测反应。"
+    },
+    "topic": "surgery-trauma",
+    "uncertainty": "大面积烧伤休克须优先按规范评估和静脉复苏，不能以盐水口服替代。"
+  },
+  {
+    "id": "b1-professional-surg-a-15",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于器官移植急性排斥反应特征的是",
+    "options": {
+      "A": "术后1个月内发生",
+      "B": "表现为发热，局部出现炎症反应",
+      "C": "由T细胞介导的免疫反应所致",
+      "D": "多次重复发生",
+      "E": "术后24小时内发生"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "14",
+      "answerPage": "14",
+      "number": "15"
+    },
+    "analysis": {
+      "reason": "传统将数分钟到数小时发生的排斥多归为超急性。急性排斥可在术后不同阶段发生，类型需结合器官功能、抗体及病理判断。",
+      "transfer": "移植器官功能下降要同时鉴别感染、缺血、药物毒性和排斥，必要时由专科确诊。"
+    },
+    "topic": "renal",
+    "uncertainty": "急性排斥并非只发生在术后 1 个月内，也存在抗体介导的类型。"
+  },
+  {
+    "id": "b1-professional-surg-a-16",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "为预防化疗药物外渗导致的组织坏死，以下措施错误的是",
+    "options": {
+      "A": "立即停止注药，拔除针头",
+      "B": "皮下注入解毒药",
+      "C": "局部涂氢化可的松",
+      "D": "冰敷24小时",
+      "E": "多柔比星可用碳酸氢钠解毒"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "14",
+      "answerPage": "14",
+      "number": "16"
+    },
+    "analysis": {
+      "reason": "应立即停止输注，但初期一般应保留通路以便评估或按流程回抽，随后按药物特性处理并通知团队。",
+      "transfer": "区别不同药物所致刺激或坏死风险，冷敷、热敷及解毒各有指征，避免给所有药套用同一方案。"
+    },
+    "topic": "surgery-oncology",
+    "uncertainty": "外渗处理依据具体药物；选项中的解毒与冷敷方案不能通用。"
+  },
+  {
+    "id": "b1-professional-surg-a-17",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "甲状腺功能亢进症患者在甲状腺大部切除术后出现呼吸困难的常见原因是",
+    "options": {
+      "A": "一侧喉返神经损伤",
+      "B": "双侧喉上神经内支损伤",
+      "C": "伤口内出血或喉头水肿",
+      "D": "双侧喉上神经外支损伤",
+      "E": "甲状腺危象"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "14",
+      "answerPage": "14",
+      "number": "17"
+    },
+    "analysis": {
+      "reason": "术后颈部血肿可迅速压迫气道，喉头水肿也能导致通气受限。两者均须迅速识别。",
+      "transfer": "关注颈部紧胀、声音变化、喘鸣和呼吸费力，及时启动气道评估。双侧喉返神经功能异常也应鉴别。"
+    },
+    "topic": "thyroid"
+  },
+  {
+    "id": "b1-professional-surg-a-18",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "乳腺癌患者乳头内陷是由于",
+    "options": {
+      "A": "淋巴管回流受阻",
+      "B": "邻近乳晕的癌肿侵犯乳管",
+      "C": "乳头深部癌块侵及乳管",
+      "D": "静脉阻塞",
+      "E": "Cooper韧带受侵"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "14–15",
+      "answerPage": "15",
+      "number": "18"
+    },
+    "analysis": {
+      "reason": "乳头深部癌灶侵及和牵拉乳管可致乳头内陷。Cooper 韧带受累更常与局部皮肤凹陷有关。",
+      "transfer": "对照乳头回缩、酒窝征和淋巴水肿所致橘皮样改变，各对应不同解剖机制。"
+    },
+    "topic": "breast-surgery",
+    "uncertainty": "B 与 C 都涉及深部乳管牵拉，选项表述存在重叠。"
+  },
+  {
+    "id": "b1-professional-surg-a-19",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "乳癌根治术后，开始患侧上肢肘部功能锻炼的时间是",
+    "options": {
+      "A": "1~2天",
+      "B": "2~3天",
+      "C": "3~5天",
+      "D": "1周",
+      "E": "1周以上"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "15",
+      "answerPage": "15",
+      "number": "19"
+    },
+    "analysis": {
+      "reason": "本题给的是传统时间表。现代术后循序恢复上肢活动，要考虑重建、腋窝处理和组织保护要求。",
+      "transfer": "区分手指、肘关节、肩关节和负重练习，结合术后评估制定递进方案。"
+    },
+    "topic": "breast-surgery",
+    "uncertainty": "活动开始时间取决于手术方式、伤口、引流和康复方案，不普遍固定。"
+  },
+  {
+    "id": "b1-professional-surg-a-20",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "嵌顿疝和绞窄疝的鉴别要点是",
+    "options": {
+      "A": "疝块有否压痛",
+      "B": "疝块能否回纳",
+      "C": "有无休克表现",
+      "D": "有无肠梗阻表现",
+      "E": "疝内容物有无血液循环障碍"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "15",
+      "answerPage": "15",
+      "number": "20"
+    },
+    "analysis": {
+      "reason": "嵌顿说明疝内容物不能回纳，绞窄还伴疝内容物血供受阻，可能出现缺血坏死。",
+      "transfer": "是否已有肠梗阻或休克不是唯一区别，持续疼痛和血运异常需紧急评估。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b1-professional-surg-a-21",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "腹外疝嵌顿是指",
+    "options": {
+      "A": "所有不能回纳的腹外疝",
+      "B": "内容物与疝囊粘连的腹外疝",
+      "C": "疝囊颈弹性收缩将内容物卡住的腹外疝",
+      "D": "肠管成疝囊一部分的腹外疝",
+      "E": "所有回纳后又复发的腹外疝"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "15",
+      "answerPage": "15",
+      "number": "21"
+    },
+    "analysis": {
+      "reason": "题设的嵌顿描述疝内容物被卡住而不能回纳，与单纯慢性粘连所致难复性疝不同。",
+      "transfer": "现代术语还常区分急性不可复性、慢性不可复性及已证实绞窄，结合病程辨别风险。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b1-professional-surg-a-22",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性腹膜炎时，提示病情恶化的征象是",
+    "options": {
+      "A": "脉搏快，体温反而下降",
+      "B": "体温升高",
+      "C": "恶心、呕吐",
+      "D": "脉搏加快",
+      "E": "腹痛加重"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "15",
+      "answerPage": "15",
+      "number": "22"
+    },
+    "analysis": {
+      "reason": "严重腹膜炎若心率加快而体温反而下降，可提示全身状态和灌注恶化。",
+      "transfer": "不能单凭体温判断，结合意识、血压、尿量、呼吸和感染进展评估。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b1-professional-surg-a-23",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性腹膜炎，患者病情稳定的情况下应采取的卧位是",
+    "options": {
+      "A": "半卧位",
+      "B": "侧卧位",
+      "C": "上半身及下腹各抬高30°",
+      "D": "平卧位",
+      "E": "俯卧位"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "15",
+      "answerPage": "15",
+      "number": "23"
+    },
+    "analysis": {
+      "reason": "在稳定且允许改变体位时，半卧位可减轻不适和腹部张力。失代偿或体位受限时另作个体化安排。",
+      "transfer": "先分清稳定支持护理与休克急救。体位调整不能代替观察和病因处置。"
+    },
+    "topic": "acute-abdomen",
+    "uncertainty": "体位取决于循环、呼吸、疼痛和术后限制，半卧位适用于部分病情稳定者。"
+  }
+]

@@ -1,0 +1,454 @@
+[
+  {
+    "id": "b2-up-basics-med-a-49",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "一氧化碳中毒，口唇黏膜可出现",
+    "options": {
+      "A": "潮红",
+      "B": "发绀",
+      "C": "苍白",
+      "D": "樱桃色",
+      "E": "黄疸"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "4",
+      "number": "49",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "一氧化碳中毒可出现樱桃红色表现，题干中的“可出现”是关键。",
+      "transfer": "临床表现常不典型，不能凭颜色有无排除或确诊。评估要结合暴露史和适当的检测。"
+    },
+    "topic": "emergency-med",
+    "source_url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html"
+  },
+  {
+    "id": "b2-up-basics-med-a-50",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "病原体进入人体后，仅引起机体发生特异性免疫应答，病理变化轻微，临床上不显出任何症状、体征，只有通过免疫学检查才能发现者，称为",
+    "options": {
+      "A": "隐性感染",
+      "B": "病原携带状态",
+      "C": "潜伏期感染",
+      "D": "轻型病例",
+      "E": "恢复期病例"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "4",
+      "number": "50",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "特异性免疫应答已出现而没有可见症状体征，符合隐性感染的题设。",
+      "transfer": "病原携带强调存在病原体与可能排出。潜伏期则描述从感染到临床发病之间的时间。"
+    },
+    "topic": "infection"
+  },
+  {
+    "id": "b2-up-basics-med-a-51",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "艾滋病最主要的传播途径是",
+    "options": {
+      "A": "饮食传播",
+      "B": "垂直传播",
+      "C": "蚊虫叮咬",
+      "D": "血液传播",
+      "E": "性接触传播"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "4",
+      "number": "51",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "在列出的传播途径中，性接触是常见的主要传播路径。",
+      "transfer": "血液与母婴传播也可发生。换成某一人群、地区或时期的病例，应按实际传播构成判断。"
+    },
+    "topic": "infection",
+    "source_url": "https://www.cdc.gov/hiv/causes/"
+  },
+  {
+    "id": "b2-up-basics-med-a-52",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "流行性出血热的病毒传播途径不包括",
+    "options": {
+      "A": "夏天蚊虫叮咬患者，然后再叮咬其他人",
+      "B": "吸入鼠类带病毒排泄物污染的尘土",
+      "C": "进食鼠类带病毒排泄物污染的食物",
+      "D": "孕妇感染的病毒经胎盘感染胎儿",
+      "E": "经过皮肤伤口感染"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "5",
+      "number": "52",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "常见暴露来自带病毒鼠类及其排泄物，题干所述“蚊虫从患者再叮咬他人”不是相应的传播路径。",
+      "transfer": "区分特定的蚊虫人际传播叙述和更宽泛的虫媒一词，不能把针对某个选项的排除任意扩大。"
+    },
+    "topic": "infection",
+    "source_url": "https://www.yncdc.cn/jkzt/jbss/lxxcxr/zskp/2025/14999.shtml"
+  },
+  {
+    "id": "b2-up-basics-med-a-53",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "中枢神经系统的组成包括",
+    "options": {
+      "A": "脑神经和脊神经",
+      "B": "脑和脊髓",
+      "C": "大脑和小脑",
+      "D": "脑和脑神经",
+      "E": "延髓和脊髓"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "5",
+      "number": "53",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "中枢神经系统由脑和脊髓组成。",
+      "transfer": "脑神经和脊神经在基础解剖的分类题中通常与周围神经系统相联系。"
+    },
+    "topic": "neurology"
+  },
+  {
+    "id": "b2-up-basics-med-a-54",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "正常人体脊神经有",
+    "options": {
+      "A": "12 对",
+      "B": "30 对",
+      "C": "31 对",
+      "D": "33 对",
+      "E": "35 对"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "5",
+      "number": "54",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "脊神经共有 31 对，可按颈 8、胸 12、腰 5、骶 5、尾 1 相加核对。",
+      "transfer": "“12 对”容易与脑神经的对数混淆。"
+    },
+    "topic": "neurology"
+  },
+  {
+    "id": "b2-up-basics-med-a-55",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下选项中与重症肌无力发病相关的是",
+    "options": {
+      "A": "多巴胺受体",
+      "B": "内因子抗体",
+      "C": "肾上腺素受体",
+      "D": "乙酰胆碱受体抗体",
+      "E": "壁细胞抗体"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "5",
+      "number": "55",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "乙酰胆碱受体抗体可介导神经肌肉接头传递障碍，是重症肌无力常考机制。",
+      "transfer": "并非每位患者都检出这种抗体。题干若问阴性结果能否排除，需要考虑其他抗体和检查。"
+    },
+    "topic": "neurology"
+  },
+  {
+    "id": "b2-up-basics-med-a-56",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，65 岁。风湿性心脏病史 30 年，心房颤动 10 年，高血压病史 15 年。今晨锻炼时突然出现左侧肢体抽搐、意识模糊，进而出现右侧肢体瘫痪、严重感觉障碍，伴有失语。与患者此次发病最相关的原因是",
+    "options": {
+      "A": "高血压",
+      "B": "心房颤动",
+      "C": "晨起锻炼",
+      "D": "年龄",
+      "E": "女性"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "5",
+      "number": "56",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "风湿性心脏病合并长期房颤提供了心源性栓塞的关键线索，在本题选项中优先考虑房颤。",
+      "transfer": "急性局灶神经缺损仍需影像鉴别缺血性卒中与脑出血，不能单凭高血压或活动时发作判断。"
+    },
+    "topic": "neurology"
+  },
+  {
+    "id": "b1-basics-med-a-1",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "吸气时进入肺泡进行气体交换的气量，称为",
+    "options": {
+      "A": "潮气量",
+      "B": "每分通气量",
+      "C": "肺泡通气量",
+      "D": "最大通气量",
+      "E": "肺活量"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_内科护理学.pdf",
+      "pages": "1",
+      "number": "1",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "题眼是“进入肺泡进行气体交换”。计算每分钟有效通气时，先从每次吸入量减去无效腔，再乘呼吸频率。",
+      "pitfall": "潮气量说的是每次进出肺的气量，每分通气量说的是每分钟的总进出气量。",
+      "transfer": "若两种呼吸模式的每分通气量相同，比较每次呼吸扣掉无效腔后还剩多少，再算每分钟有效通气量。"
+    },
+    "topic": "ventilation",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK482502/"
+  },
+  {
+    "id": "b1-basics-med-a-2",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "呼吸中枢所在的位置是",
+    "options": {
+      "A": "大脑",
+      "B": "小脑",
+      "C": "脑干",
+      "D": "脑桥",
+      "E": "延髓"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_内科护理学.pdf",
+      "pages": "1",
+      "number": "2",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "呼吸调控网络包括延髓和脑桥，题干没有限定具体功能，因此无法选出唯一答案。",
+      "pitfall": "脑干是上位解剖结构，脑桥与延髓都在脑干内。",
+      "transfer": "若题目改问产生基本呼吸节律，关注延髓。若限定调节呼吸相位，再考虑脑桥。"
+    },
+    "topic": "ventilation",
+    "source_url": "https://openstax.org/books/anatomy-and-physiology/pages/22-3-the-process-of-breathing",
+    "uncertainty": "题干未区分呼吸节律生成和呼吸相位调节"
+  },
+  {
+    "id": "b1-basics-med-a-3",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "导致慢性支气管炎发生、发展和急性发作的重要因素是",
+    "options": {
+      "A": "吸烟",
+      "B": "感染",
+      "C": "大气污染",
+      "D": "遗传因素",
+      "E": "变态反应"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_内科护理学.pdf",
+      "pages": "1",
+      "number": "3",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "长期危险因素与急性加重诱因需要分开判断。题干把多个阶段放在一起，难以确定唯一答案。",
+      "pitfall": "问长期形成时要考虑烟草等危险因素，问近期突然加重时还要考虑感染等诱因。",
+      "transfer": "先标出题干的时间轴，再判断它让你解释慢性病史还是一次急性变化。"
+    },
+    "topic": "airways",
+    "source_url": "https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd",
+    "uncertainty": "题干混合了发病危险因素和急性加重诱因"
+  },
+  {
+    "id": "b1-basics-med-a-4",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性上呼吸道感染最常见的致病微生物是",
+    "options": {
+      "A": "细菌",
+      "B": "病毒",
+      "C": "支原体",
+      "D": "衣原体",
+      "E": "立克次体"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_内科护理学.pdf",
+      "pages": "1",
+      "number": "4",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "一般性的急性上呼吸道感染题，病毒是常见病原类别。",
+      "pitfall": "题目问病原类别。若题干限定疾病和检查表现，需要重新判断。",
+      "transfer": "选项顺序变化时，仍然按病原类别判断，记住病毒这一类别即可。"
+    },
+    "topic": "airways",
+    "source_url": "https://www.cdc.gov/common-cold/about/"
+  },
+  {
+    "id": "b1-basics-med-a-5",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列疾病一般无杵状指（趾）的是",
+    "options": {
+      "A": "支气管扩张",
+      "B": "肺脓肿",
+      "C": "支气管肺癌",
+      "D": "急性风湿性心脏病",
+      "E": "先天性心脏病"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_内科护理学.pdf",
+      "pages": "1",
+      "number": "5",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "杵状指常与慢性肺部病变或部分心脏病相联系。题干问“一般无”，选择急性风湿性心脏病。",
+      "pitfall": "先天性心脏病是宽泛类别，题目用它提示部分慢性发绀型疾病的关联。",
+      "transfer": "遇到体征题先区分它提示一组病因还是足以独立确诊。"
+    },
+    "source_url": "https://my.clevelandclinic.org/health/diseases/23957-clubbed-fingers",
+    "topic": "airways"
+  },
+  {
+    "id": "b1-basics-med-a-6",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于哮喘的表述，正确的是",
+    "options": {
+      "A": "哮喘典型表现为发作性伴有哮鸣音的吸气性呼吸困难",
+      "B": "哮喘通常于午后时分发作或加重",
+      "C": "哮喘发作时，典型的体征为双肺可闻及广泛的哮鸣音，呼气音延长",
+      "D": "未闻及哮鸣音，可排除哮喘",
+      "E": "哮喘患者的痰液涂片中可见到较多的嗜酸性粒细胞"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_内科护理学.pdf",
+      "pages": "1–2",
+      "number": "6",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "呼气延长和双肺哮鸣是哮喘发作的典型组合。哮喘表型不同，痰嗜酸性粒细胞增多适用于部分患者。",
+      "transfer": "问典型体征时看呼气和哮鸣。问病情重不重，还要看进气量、说话能力和意识；哮鸣减少也可能见于严重气流受限。"
+    },
+    "topic": "airways",
+    "uncertainty": "部分嗜酸性哮喘也可能符合另一备选描述",
+    "source_url": "https://ginasthma.org/2026-gina-summary-guide/"
+  },
+  {
+    "id": "b1-basics-med-a-7",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "未曾接种卡介苗的 3 岁以下儿童，结核菌素试验阳性提示",
+    "options": {
+      "A": "机体反应性差",
+      "B": "需接种卡介苗",
+      "C": "有活动性结核病灶",
+      "D": "曾有结核菌感染",
+      "E": "严重营养不良"
+    },
+    "answer": "D",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_内科护理学.pdf",
+      "pages": "2",
+      "number": "7",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "未接种卡介苗使接种造成阳性的解释不适用，阳性结果提示结核感染的可能。皮试单独不能确认活动性病灶。",
+      "transfer": "如果改问是否患活动性结核，需结合接触史、临床评估、影像和适当的病原学检查，不能用皮试替代。"
+    },
+    "topic": "tuberculosis",
+    "source_url": "https://www.cdc.gov/tb/testing/diagnosing-tuberculosis.html"
+  },
+  {
+    "id": "b1-basics-med-a-8",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "诊断肺结核的常规首选方法是",
+    "options": {
+      "A": "胸部 X 线检查",
+      "B": "结核菌素试验",
+      "C": "纤维支气管镜检查",
+      "D": "痰涂片查结核菌",
+      "E": "结核菌培养"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_内科护理学.pdf",
+      "pages": "2",
+      "number": "8",
+      "answerPage": "2"
+    },
+    "analysis": {
+      "reason": "胸片可提示肺部异常，但结核诊断还需结合病原学证据。怀疑肺结核时也可优先安排快速分子检测。",
+      "transfer": "分开记“发现疑似病灶”和“验证有无结核分枝杆菌”，前者看影像，后者按检测目的选择标本和检验。"
+    },
+    "topic": "tuberculosis",
+    "uncertainty": "题干未区分初步影像检查与病原学诊断",
+    "source_url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+  }
+]

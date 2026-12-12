@@ -1,0 +1,456 @@
+[
+  {
+    "id": "b2-practice-med-a-17",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，45岁。护士为其测得的血压为 145/95 mmHg，该患者的血压属于",
+    "options": {
+      "A": "理想血压",
+      "B": "正常血压",
+      "C": "临界高血压",
+      "D": "高血压",
+      "E": "单纯收缩期高血压"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "94",
+      "number": "17",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "规范诊室测量为 145/95 mmHg，收缩压和舒张压均达到常用高血压阈值。",
+      "transfer": "分类题问的是读数在哪一档。真正诊断还要看重复规范测量，必要时结合家庭或动态血压。"
+    },
+    "topic": "circulation",
+    "uncertainty": "数值落在高血压范围，单次测量不能据此确诊长期高血压。"
+  },
+  {
+    "id": "b2-practice-med-a-18",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，56岁。突发气促，咳粉红色泡沫样痰，血压195/90 mmHg，心率136次/min。 护士应首先备好的一组药物是",
+    "options": {
+      "A": "毛花苷C，硝酸甘油，异丙肾上腺素",
+      "B": "硝普钠，毛花苷C,呋塞米",
+      "C": "毒毛花苷K，硝普钠，普萘洛尔",
+      "D": "胍乙啶，酚妥拉明，毛花苷C",
+      "E": "硝酸甘油，毛花苷C，多巴胺"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "94",
+      "number": "18",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "高血压伴粉红泡沫痰提示急性心源性肺水肿。应及时监测呼吸和循环，按血压、淤血和氧合情况选择通气支持、血管扩张与利尿。",
+      "transfer": "根据容量超负荷、后负荷升高或低灌注选择不同策略，并尽快查明缺血及心律失常等诱因。"
+    },
+    "topic": "acute-hf",
+    "uncertainty": "硝普钠、毛花苷 C 与呋塞米是题库方案，洋地黄并非急性肺水肿的常规首选。"
+  },
+  {
+    "id": "b2-practice-med-a-19",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "人工心脏起搏术后患者的卧位应为",
+    "options": {
+      "A": "平卧位",
+      "B": "左侧卧位",
+      "C": "右侧卧位",
+      "D": "头低足高位",
+      "E": "头高足低位"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "94",
+      "number": "19",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "术后早期护理应监测穿刺或切口、装置功能和心律，并避免牵扯新植入部位。",
+      "transfer": "区分永久起搏器经静脉植入、无导线装置与临时起搏的活动限制，出院时具体讲清允许的运动范围。"
+    },
+    "topic": "circulation",
+    "uncertainty": "平卧是部分术后的短期安排，体位与活动时间取决于植入路径、固定方式和医嘱。"
+  },
+  {
+    "id": "b2-practice-med-a-20",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，入监护室当晚突然意识丧失，触摸不到脉搏，心电监护仪示形状和振幅不同的不规则波动曲线，分不清QRS与T波。 应考虑为",
+    "options": {
+      "A": "室性心动过速",
+      "B": "房性期前收缩",
+      "C": "交界区期前收缩",
+      "D": "室性期前收缩",
+      "E": "心室颤动"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "94",
+      "number": "20",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "心室颤动可表现为无可辨识 QRS 和 T 波的紊乱波形，伴意识丧失和无脉时为可电击的心搏骤停节律。",
+      "transfer": "监护出现疑似室颤应立即看患者并处理心搏骤停。有脉且清醒时则需要迅速排查导联伪差。"
+    },
+    "topic": "emergency-med"
+  },
+  {
+    "id": "b2-practice-med-a-21",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列心力衰竭患者的护理措施中，正确的是",
+    "options": {
+      "A": "低蛋白、高维生素饮食",
+      "B": "低盐、低脂饮食，少食多餐",
+      "C": "服用地高辛的患者若一次漏服，应嘱下次补服",
+      "D": "若患者心率>100次/min,不能服用地高辛",
+      "E": "患者每日液体入量无须限制"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "94",
+      "number": "21",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "心衰应避免过量钠摄入。分餐可减轻饱腹不适，漏服地高辛不应自行加倍补服。",
+      "transfer": "同时评估体重趋势、食欲、水肿和肾功能，向患者说明何时联系团队调整方案。"
+    },
+    "topic": "acute-hf",
+    "uncertainty": "题选 B 包含常规膳食建议，钠和液体限制仍须结合充血、低钠及营养状态个体化。"
+  },
+  {
+    "id": "b2-practice-med-a-22",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "洋地黄中毒的特征性表现是",
+    "options": {
+      "A": "食欲缺乏、恶心、呕吐",
+      "B": "头痛",
+      "C": "视物模糊",
+      "D": "快速房性心律失常伴传导阻滞",
+      "E": "低钾血症"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "94",
+      "number": "22",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "洋地黄毒性可兼有异位自律性升高和房室传导抑制。房性快速心律失常同时伴房室阻滞是有提示性的组合。",
+      "transfer": "恶心、视物异常与新发心律失常并存时，要检查药物用量、采血时间、肾功能及血钾。"
+    },
+    "topic": "acute-hf"
+  },
+  {
+    "id": "b2-practice-med-a-23",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "当患者发生心室颤动时，首选的抢救措施是",
+    "options": {
+      "A": "开放呼吸道",
+      "B": "开放静脉",
+      "C": "胸外心脏按压",
+      "D": "气管插管",
+      "E": "电除颤"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "23",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "室颤属于可电击节律，尽早除颤可提高复苏机会。在设备取得、贴电极和充电时继续高质量胸外按压。",
+      "transfer": "电击后按流程立即恢复按压，再在规定的周期评估节律，减少没有按压的时间。"
+    },
+    "topic": "emergency-med"
+  },
+  {
+    "id": "b2-practice-med-a-24",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，60岁，有高血压病史10年，1小时前与他人争吵后血压急剧上升至240/120 mmHg， 发生癫痫、抽搐、呕吐、意识模糊等中枢神经系统功能障碍表现。护士判断该患者最可能发生的情况是",
+    "options": {
+      "A": "脑出血",
+      "B": "脑梗死",
+      "C": "蛛网膜下腔出血",
+      "D": "高血压脑病",
+      "E": "暂时性脑出血"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "24",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "严重血压升高并急发癫痫、呕吐和意识异常可提示高血压脑病。仍须及时排查脑出血、缺血性卒中及其他急症。",
+      "transfer": "极高血压合并急性靶器官损伤才构成高血压急症，降压方案和速度需结合病因。"
+    },
+    "topic": "stroke-care"
+  },
+  {
+    "id": "b2-practice-med-a-25",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，30岁，风湿性心脏病二尖瓣狭窄并关闭不全、全心衰竭5年，平日坚持服用地高辛及利尿剂，每年冬季好发心力衰竭。 心力衰竭控制后，责任护士对患者及其家属进行健康教育，正确的是",
+    "options": {
+      "A": "平时加大运动量，以促进康复",
+      "B": "为减轻心脏负荷，应保持饥饿状态",
+      "C": "饮食中可增加糖、盐等调味品，以促进食欲",
+      "D": "遵医瞩按时服药即可，不必改变生活方式",
+      "E": "积极防治风湿热，做好防寒保暖"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "25",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "风湿性瓣膜病合并心衰者，维持治疗和感染预防有助降低失代偿风险。需要评估风湿热复发的二级预防。",
+      "transfer": "随访要结合体重、活动耐量、水肿和用药情况，给出心衰恶化的联络信号及适度活动计划。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b2-practice-med-a-26",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肝硬化大量腹水患者取半卧位的主要原因是",
+    "options": {
+      "A": "增加回心血量",
+      "B": "促进舒适",
+      "C": "减轻呼吸困难",
+      "D": "减轻心脏负担",
+      "E": "有利于腹水消失"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "26",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "大量腹水向上抬高膈肌，限制肺扩张。半卧位可部分减轻膈肌受压和呼吸费力。",
+      "transfer": "体位能缓解症状，但仍要评估血氧、腹压相关症状与腹水治疗方案，并留意感染警示。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-practice-med-a-27",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肝硬化失代偿期患者可出现",
+    "options": {
+      "A": "雄激素增多",
+      "B": "雌激素增多",
+      "C": "糖皮质激素增多",
+      "D": "合成凝血因子增多",
+      "E": "血红蛋白增多"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "27",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "失代偿肝硬化可因肝脏代谢和激素调节改变出现相对雌激素效应增加，并伴蜘蛛痣、肝掌等表现。",
+      "transfer": "评估失代偿时还要关注胆红素、凝血、白蛋白、腹水及脑病，体征不能单独用于分期。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-practice-med-a-28",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肝性脑病患者禁用的灌肠溶液是",
+    "options": {
+      "A": "生理盐水",
+      "B": "液体石蜡",
+      "C": "弱酸性溶液",
+      "D": "乳果糖",
+      "E": "肥皂水"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "28",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "肝性脑病避免碱性刺激性灌肠。乳果糖可使结肠环境酸化，减少氨吸收，也能促进含氮物质排出。",
+      "transfer": "对有脑病的患者同时寻找消化道出血、便秘、感染、药物和电解质异常等诱因，再选安全给药途径。"
+    },
+    "topic": "hepatic-encephalopathy"
+  },
+  {
+    "id": "b2-practice-med-a-29",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "三腔管使用过程中发生窒息的最主要原因是",
+    "options": {
+      "A": "牵引过紧",
+      "B": "喉头水肿",
+      "C": "气道炎症",
+      "D": "胃气囊破裂阻塞咽喉",
+      "E": "血液反流入气管"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "29",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "球囊压迫是曲张静脉出血难控时的短期过渡措施。严重并发症包括气道阻塞、误吸及黏膜损伤。",
+      "transfer": "放置后需监测管位和呼吸，在具备紧急处理条件的环境使用，并尽早衔接确定性止血。"
+    },
+    "topic": "hepatic-encephalopathy",
+    "uncertainty": "题中“气囊破裂阻塞咽喉”指向气囊或管道移位；气囊上移压迫和反流误吸均可导致窒息。"
+  },
+  {
+    "id": "b2-practice-med-a-30",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "胃炎患者少量出血时，为中和胃酸可给予",
+    "options": {
+      "A": "米汤",
+      "B": "肉汤",
+      "C": "绿色蔬菜",
+      "D": "温开水",
+      "E": "凉开水"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "30",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "上消化道出血应先评估循环与出血风险，按病情使用抑酸、内镜和其他止血处理。是否可以进食须结合病情和检查安排。",
+      "transfer": "出现呕血、黑便或晕厥时优先医疗评估。区分恢复期饮食和活动性出血处理。"
+    },
+    "topic": "digestive",
+    "uncertainty": "米汤不能作为出血时的中和胃酸或止血治疗。"
+  },
+  {
+    "id": "b2-practice-med-a-31",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "可诱发消化性溃疡的药物是",
+    "options": {
+      "A": "阿司匹林",
+      "B": "雷尼替丁",
+      "C": "奥美拉唑",
+      "D": "碳酸氢钠",
+      "E": "西沙必利"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "31",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "阿司匹林可抑制胃黏膜保护性前列腺素并影响血小板功能，增加黏膜损伤和出血风险。",
+      "transfer": "对有溃疡史而又有抗血小板适应证者，应结合再出血和缺血风险评估胃保护，而不是自行停药。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-practice-med-a-32",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，50岁。因肝硬化腹水入院。住院期间患者突然出现淡漠少言，神情恍惚，衣冠不整，吐词不清。此时应警惕患者可能出现了",
+    "options": {
+      "A": "肝癌",
+      "B": "继发感染",
+      "C": "肝性脑病",
+      "D": "肝肾综合征",
+      "E": "上消化道出血"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "95",
+      "number": "32",
+      "answerPage": "9",
+      "answerFile": "题库2/下册.pdf"
+    },
+    "analysis": {
+      "reason": "肝硬化伴突发行为、言语和注意力改变，应警惕显性肝性脑病，也要排查感染、低血糖和脑血管原因。",
+      "transfer": "做护理评估时记录意识变化和扑翼样震颤，核查排便、用药、出血和感染等可能诱因。"
+    },
+    "topic": "hepatic-encephalopathy"
+  }
+]

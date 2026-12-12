@@ -1,0 +1,455 @@
+[
+  {
+    "id": "b2-up-basics-ob-b-23",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "骨盆入口横径平均值约",
+    "options": {
+      "A": "1 cm",
+      "B": "2 cm",
+      "C": "4～5 cm",
+      "D": "7～9 cm",
+      "E": "13 cm"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "23",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "骨盆入口的最大横径约 13 cm，通常比前后径长。",
+      "transfer": "中骨盆横径考坐骨棘间距，出口横径常考坐骨结节间距。"
+    },
+    "topic": "ob-prenatal",
+    "sharedOptions": "b2-up-basics-ob-b-22-24"
+  },
+  {
+    "id": "b2-up-basics-ob-b-24",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "阴道前壁长约",
+    "options": {
+      "A": "1 cm",
+      "B": "2 cm",
+      "C": "4～5 cm",
+      "D": "7～9 cm",
+      "E": "13 cm"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "24",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "阴道前壁常较后壁短，旧题范围 7～9 cm 最吻合。",
+      "transfer": "阴道具伸展性，长度受测量与个体差异影响。"
+    },
+    "topic": "gyn-care",
+    "sharedOptions": "b2-up-basics-ob-b-22-24"
+  },
+  {
+    "id": "b2-up-basics-ob-b-25",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "正常白色恶露持续时间是",
+    "options": {
+      "A": "3～4 天",
+      "B": "3 周",
+      "C": "4 周",
+      "D": "5 周",
+      "E": "6 周以上"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "25",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "白色恶露以白细胞和组织碎屑为主，通常在血性、浆液性恶露之后出现。",
+      "transfer": "关注量是否重新增多、有无异味或发热，结合产后天数判断。"
+    },
+    "topic": "ob-postpartum",
+    "uncertainty": "持续约 3 周是教学参考，恶露变化有个体差异。",
+    "sharedOptions": "b2-up-basics-ob-b-25-26"
+  },
+  {
+    "id": "b2-up-basics-ob-b-26",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "正常血性恶露持续时间是",
+    "options": {
+      "A": "3～4 天",
+      "B": "3 周",
+      "C": "4 周",
+      "D": "5 周",
+      "E": "6 周以上"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "26",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "血性恶露通常出现在产后最初几日，之后颜色逐渐变浅。",
+      "transfer": "鲜红出血持续增多、伴大血块或头晕时要评估继发性产后出血。"
+    },
+    "topic": "ob-postpartum",
+    "sharedOptions": "b2-up-basics-ob-b-25-26"
+  },
+  {
+    "id": "b2-up-basics-ob-b-27",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "胎盘早剥的临床表现是",
+    "options": {
+      "A": "头痛、眼花、胸闷、恶心、呕吐等症状",
+      "B": "突发性阴道出血，伴腹痛，病情进展快",
+      "C": "妊娠早期轻度恶心、呕吐、倦怠等症状",
+      "D": "妊娠晚期或临产时，无诱因、无痛性阴道出血",
+      "E": "剧烈头痛，发生抽搐，甚至昏迷"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "27",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "突然腹痛、子宫紧张或压痛合并阴道出血，提示胎盘早剥。",
+      "transfer": "隐性出血可使外流血量不大，不能因此低估严重程度。"
+    },
+    "topic": "ob-bleeding",
+    "sharedOptions": "b2-up-basics-ob-b-27-31"
+  },
+  {
+    "id": "b2-up-basics-ob-b-28",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "前置胎盘的临床表现是",
+    "options": {
+      "A": "头痛、眼花、胸闷、恶心、呕吐等症状",
+      "B": "突发性阴道出血，伴腹痛，病情进展快",
+      "C": "妊娠早期轻度恶心、呕吐、倦怠等症状",
+      "D": "妊娠晚期或临产时，无诱因、无痛性阴道出血",
+      "E": "剧烈头痛，发生抽搐，甚至昏迷"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "28",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "前置胎盘典型为妊娠晚期或临产时反复无痛性出血。",
+      "transfer": "先定位胎盘并评估母胎稳定，不能因暂时止血而忽视再次出血风险。"
+    },
+    "topic": "ob-bleeding",
+    "sharedOptions": "b2-up-basics-ob-b-27-31"
+  },
+  {
+    "id": "b2-up-basics-ob-b-29",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "先兆子痫的临床表现是",
+    "options": {
+      "A": "头痛、眼花、胸闷、恶心、呕吐等症状",
+      "B": "突发性阴道出血，伴腹痛，病情进展快",
+      "C": "妊娠早期轻度恶心、呕吐、倦怠等症状",
+      "D": "妊娠晚期或临产时，无诱因、无痛性阴道出血",
+      "E": "剧烈头痛，发生抽搐，甚至昏迷"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "29",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "头痛、视物异常及上腹部等症状提示子痫前期可能有严重表现。",
+      "transfer": "联合血压、血小板、肝肾功能及胎儿情况评估，不由单一症状诊断。"
+    },
+    "topic": "pregnancy-heart",
+    "sharedOptions": "b2-up-basics-ob-b-27-31"
+  },
+  {
+    "id": "b2-up-basics-ob-b-30",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "子痫的临床表现是",
+    "options": {
+      "A": "头痛、眼花、胸闷、恶心、呕吐等症状",
+      "B": "突发性阴道出血，伴腹痛，病情进展快",
+      "C": "妊娠早期轻度恶心、呕吐、倦怠等症状",
+      "D": "妊娠晚期或临产时，无诱因、无痛性阴道出血",
+      "E": "剧烈头痛，发生抽搐，甚至昏迷"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "30",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "妊娠期或产后出现不能用其他原因解释的抽搐，结合高血压相关背景考虑子痫。",
+      "transfer": "优先保障气道和安全，按规范控制抽搐、严重高血压并评估分娩。"
+    },
+    "topic": "pregnancy-heart",
+    "sharedOptions": "b2-up-basics-ob-b-27-31"
+  },
+  {
+    "id": "b2-up-basics-ob-b-31",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "为早孕反应的是",
+    "options": {
+      "A": "头痛、眼花、胸闷、恶心、呕吐等症状",
+      "B": "突发性阴道出血，伴腹痛，病情进展快",
+      "C": "妊娠早期轻度恶心、呕吐、倦怠等症状",
+      "D": "妊娠晚期或临产时，无诱因、无痛性阴道出血",
+      "E": "剧烈头痛，发生抽搐，甚至昏迷"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "31",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "妊娠初期可有恶心、轻度呕吐及疲倦，通常会逐渐缓解。",
+      "transfer": "若不能摄入、体重下降或出现脱水，评估是否妊娠剧吐及其他原因。"
+    },
+    "topic": "ob-prenatal",
+    "sharedOptions": "b2-up-basics-ob-b-27-31"
+  },
+  {
+    "id": "b2-up-basics-ob-b-32",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "妊娠 35 周，子痫，抽搐控制 6 小时，此时应采取的措施是",
+    "options": {
+      "A": "人工破膜",
+      "B": "剖宫产",
+      "C": "引产",
+      "D": "会阴侧切",
+      "E": "低位产钳术"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "32",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "题库选择剖宫产，实际应根据母胎状况、宫颈条件及能否及时阴道分娩判断。",
+      "transfer": "先保障气道和循环，预防再发抽搐并控制严重高血压，再选择分娩路径。"
+    },
+    "topic": "ob-labor",
+    "uncertainty": "稳定病情后通常应终止妊娠，分娩方式不能仅由抽搐控制 6 小时决定。",
+    "sharedOptions": "b2-up-basics-ob-b-32-34"
+  },
+  {
+    "id": "b2-up-basics-ob-b-33",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "轻度妊娠期高血压疾病初产妇，妊娠 39 周，临产，宫口开全 1 小时，LOA，S+3，胎心率 110 次/分，羊水轻度胎粪污染，此时应采取的措施是",
+    "options": {
+      "A": "人工破膜",
+      "B": "剖宫产",
+      "C": "引产",
+      "D": "会阴侧切",
+      "E": "低位产钳术"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "33",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "胎头位置低时可评估是否即将分娩及是否需要助产，会阴切开只能按指征选择。",
+      "transfer": "结合胎心变异、减速、宫缩及产程，评估直接阴道分娩、器械助产或手术的风险。"
+    },
+    "topic": "ob-labor",
+    "uncertainty": "会阴侧切不应常规实施，单凭胎心基线 110 和轻度胎粪不能确立指征。",
+    "sharedOptions": "b2-up-basics-ob-b-32-34"
+  },
+  {
+    "id": "b2-up-basics-ob-b-34",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "妊娠 40⁺² 周，临产，宫口开 6 cm，4 小时无进展，此时应采取的措施是",
+    "options": {
+      "A": "人工破膜",
+      "B": "剖宫产",
+      "C": "引产",
+      "D": "会阴侧切",
+      "E": "低位产钳术"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "34",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "胎膜完整且无禁忌时，可评估人工破膜以利产程进展。",
+      "transfer": "破膜前后看胎先露是否衔接及胎心变化，鉴别是否已达到活跃期停滞。"
+    },
+    "topic": "ob-labor",
+    "uncertainty": "人工破膜以前提条件为限，题干未交代胎膜、胎先露与宫缩强度。",
+    "sharedOptions": "b2-up-basics-ob-b-32-34"
+  },
+  {
+    "id": "b2-up-basics-ob-b-35",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "骨盆形态正常，但各平面均小于正常值 2 cm 的骨盆为",
+    "options": {
+      "A": "扁平骨盆",
+      "B": "漏斗骨盆",
+      "C": "佝偻骨盆",
+      "D": "均小骨盆",
+      "E": "畸形骨盆"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "35",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "均小骨盆指形态比例大致正常，但不同平面径线普遍偏小。",
+      "transfer": "评估分娩时同时考虑胎儿大小、胎位和实际产程。"
+    },
+    "topic": "ob-prenatal",
+    "sharedOptions": "b2-up-basics-ob-b-35-36"
+  },
+  {
+    "id": "b2-up-basics-ob-b-36",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "骨盆的前后径短而横径正常的骨盆为",
+    "options": {
+      "A": "扁平骨盆",
+      "B": "漏斗骨盆",
+      "C": "佝偻骨盆",
+      "D": "均小骨盆",
+      "E": "畸形骨盆"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "36",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "前后径缩短、横径相对保留符合扁平骨盆的形态特征。",
+      "transfer": "漏斗骨盆表现为入口相对正常、中骨盆或出口偏窄，层面不同。"
+    },
+    "topic": "ob-prenatal",
+    "sharedOptions": "b2-up-basics-ob-b-35-36"
+  },
+  {
+    "id": "b2-up-basics-ob-b-37",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "产后沮丧出现的时间通常是",
+    "options": {
+      "A": "产后 2～3 天",
+      "B": "产后 3～4 天",
+      "C": "产后 5～14 天",
+      "D": "产后 14 天左右",
+      "E": "产后 9～10 天"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "37",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "产后情绪波动常在分娩后数天出现，通常短暂且能在两周内缓解。",
+      "transfer": "持续加重、明显影响功能或出现安全问题时需排查抑郁或其他疾病。"
+    },
+    "topic": "ob-postpartum",
+    "sharedOptions": "b2-up-basics-ob-b-37-38"
+  },
+  {
+    "id": "b2-up-basics-ob-b-38",
+    "book": "基础知识",
+    "chapter": "妇产科护理学",
+    "type": "B 型题",
+    "stem": "产后抑郁症出现的时间通常是",
+    "options": {
+      "A": "产后 2～3 天",
+      "B": "产后 3～4 天",
+      "C": "产后 5～14 天",
+      "D": "产后 14 天左右",
+      "E": "产后 9～10 天"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "13",
+      "number": "38",
+      "answerPage": "14"
+    },
+    "analysis": {
+      "reason": "产后抑郁可在孕期起病，也可在分娩后较长时间才出现。",
+      "transfer": "重点看症状持续性、功能受损和安全风险，并按随访计划筛查。"
+    },
+    "topic": "ob-postpartum",
+    "uncertainty": "起病时间不固定，产后约两周只是常见识别时点。",
+    "sharedOptions": "b2-up-basics-ob-b-37-38"
+  }
+]

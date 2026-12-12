@@ -1,0 +1,442 @@
+[
+  {
+    "id": "b1-professional-ped-a-9",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "判断脱水性质最有效的辅助检查是",
+    "options": {
+      "A": "测量体重",
+      "B": "尿量",
+      "C": "血钠浓度",
+      "D": "血钾浓度",
+      "E": "二氧化碳结合力"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "9"
+    },
+    "analysis": {
+      "reason": "血钠有助于区分低钠性、等钠性与高钠性脱水。体重变化估计水分丢失程度，不能判定钠类型。",
+      "transfer": "补液计划结合循环、病程及动态血钠变化，不能单用尿量判断脱水性质。"
+    },
+    "topic": "water-balance"
+  },
+  {
+    "id": "b1-professional-ped-a-10",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "判断婴幼儿腹泻程度的是",
+    "options": {
+      "A": "体重变化",
+      "B": "每日排便的次数",
+      "C": "精神变化",
+      "D": "水、电解质紊乱",
+      "E": "尿量的变化"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "10"
+    },
+    "analysis": {
+      "reason": "水、电解质紊乱对总体严重度有重要影响，需结合精神状态、末梢循环、尿量和体重等。",
+      "transfer": "区分排便频次与疾病风险。严重程度更侧重灌注、意识和维持摄入的能力。"
+    },
+    "topic": "water-balance",
+    "uncertainty": "题干“腹泻程度”未明确是排便次数、脱水或总体病情，单项不能代替完整评估。"
+  },
+  {
+    "id": "b1-professional-ped-a-11",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿生理性黄疸产生的重要原理为",
+    "options": {
+      "A": "胆红素产量过多及肠肝循环正常",
+      "B": "肝酶系统发育不完善及肠肝循环正常",
+      "C": "肝酶系统功能活跃",
+      "D": "胆红素产量过多及肝酶系统发育不完善",
+      "E": "胆红素的联结运送增加所致"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "11"
+    },
+    "analysis": {
+      "reason": "新生儿红细胞更新使胆红素生成相对多，肝脏摄取和结合能力尚未成熟，因此易出现胆红素升高。",
+      "transfer": "按出生小时、胎龄和风险解读胆红素。出生早期即黄疸、增长快或病态表现要进一步评估。"
+    },
+    "topic": "newborn"
+  },
+  {
+    "id": "b1-professional-ped-a-12",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿硬肿症的主要临床表现是",
+    "options": {
+      "A": "体温降低、拒乳",
+      "B": "皮肤黄染、少尿",
+      "C": "牙关紧闭、口唇皱缩",
+      "D": "微循环障碍",
+      "E": "皮肤硬肿，咀嚼肌先受累"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "12"
+    },
+    "analysis": {
+      "reason": "低体温、喂养差和硬肿提示新生儿病情可能较重，需评估感染、循环与代谢。",
+      "transfer": "注意低温可与败血症等并存，应在复温时同步评估呼吸、血糖及灌注。"
+    },
+    "topic": "newborn",
+    "uncertainty": "皮肤板样硬肿也是重要体征，A 只概括低体温和拒乳等主要全身表现。"
+  },
+  {
+    "id": "b1-professional-ped-a-13",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿轻度窒息的Apgar评分为",
+    "options": {
+      "A": "出生后1分钟，评分为0～3分",
+      "B": "出生后1分钟，评分为3～5分",
+      "C": "出生后1分钟，评分为4～7分",
+      "D": "出生后5分钟，评分为0～3分",
+      "E": "出生后5分钟，评分为3～6分"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "13"
+    },
+    "analysis": {
+      "reason": "题目按 1 分钟评分描述新生儿状态。出生后最重要的是即时评估呼吸和心率，并根据复苏流程处理。",
+      "transfer": "把评分记录与实时急救决定分开，不为等评分延迟必要的通气或其他支持。"
+    },
+    "topic": "newborn",
+    "uncertainty": "4～7 分是旧教材分组，Apgar 不能单独诊断窒息或决定是否启动复苏。"
+  },
+  {
+    "id": "b1-professional-ped-a-14",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿胃-食管反流最常见的临床表现为",
+    "options": {
+      "A": "喂养困难",
+      "B": "反复呕吐",
+      "C": "肌张力低",
+      "D": "吸吮困难",
+      "E": "拒乳"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "14"
+    },
+    "analysis": {
+      "reason": "婴儿胃食管反流可见反复溢奶或呕吐，多数为生理性。",
+      "transfer": "结合体重、喂养和是否有胆汁、血液等警讯，区别良性反流和需要进一步评估的情况。"
+    },
+    "topic": "newborn"
+  },
+  {
+    "id": "b1-professional-ped-a-15",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿硬肿症患儿皮肤受累部位的特点是",
+    "options": {
+      "A": "局限性水肿",
+      "B": "皮肤易捏起",
+      "C": "按之有热痛感",
+      "D": "按之如硬橡皮",
+      "E": "颜色黄染"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "15"
+    },
+    "analysis": {
+      "reason": "皮下组织硬化时皮肤紧实、难捏起，触感可像硬橡皮，符合题设表现。",
+      "transfer": "分清局部皮肤改变和全身低体温、喂养差及低灌注，护理不能只观察皮肤。"
+    },
+    "topic": "newborn"
+  },
+  {
+    "id": "b1-professional-ped-a-16",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿破伤风的潜伏期多为",
+    "options": {
+      "A": "4～8天",
+      "B": "3～5天",
+      "C": "3～8天",
+      "D": "4～10天",
+      "E": "5～9天"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "34",
+      "answerPage": "34",
+      "number": "16"
+    },
+    "analysis": {
+      "reason": "典型患儿出生初期能吸吮，数日后出现拒乳、牙关紧闭或刺激后肌痉挛。",
+      "transfer": "预防取决于孕产妇免疫和卫生分娩、脐带护理。出现相应急症应迅速评估。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "新生儿破伤风潜伏或发病时间有范围，4～8 天仅是部分病例的常见时段。"
+  },
+  {
+    "id": "b1-professional-ped-a-17",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿腭中线和牙龈切缘上出现黄白色小斑点，俗称“板牙”或“马牙”，应如何处理",
+    "options": {
+      "A": "挑破",
+      "B": "刮擦",
+      "C": "抗感染治疗",
+      "D": "涂制霉菌素",
+      "E": "无须特殊处理，可自行消失"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "34",
+      "answerPage": "34",
+      "number": "17"
+    },
+    "analysis": {
+      "reason": "新生儿上腭或牙龈的白黄小结节常为良性上皮包涵囊肿，可自行消失。",
+      "transfer": "与擦不去的念珠菌白斑、出现松动的出生牙等区分，无需刺破或刮擦。"
+    },
+    "topic": "newborn"
+  },
+  {
+    "id": "b1-professional-ped-a-18",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿肺透明膜病应尽早使用的氧疗方法为",
+    "options": {
+      "A": "PSV",
+      "B": "SIMV",
+      "C": "CPAP",
+      "D": "IPPV",
+      "E": "CMV"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "34",
+      "answerPage": "34",
+      "number": "18"
+    },
+    "analysis": {
+      "reason": "早产儿呼吸窘迫综合征常先采取无创呼吸支持，CPAP 有助维持肺泡开放。",
+      "transfer": "区分单纯提高氧浓度和提供正压支持，按胎龄、呼吸功及氧合决定是否需要其他干预。"
+    },
+    "topic": "newborn"
+  },
+  {
+    "id": "b1-professional-ped-a-19",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "诊断小儿尿路感染的主要依据为",
+    "options": {
+      "A": "尿细菌培养及菌落计数",
+      "B": "尿细菌培养及尿常规",
+      "C": "尿涂片及肾盂造影",
+      "D": "尿常规及排泄性膀胱尿道造影",
+      "E": "尿培养及影像学检查"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "34",
+      "answerPage": "34",
+      "number": "19"
+    },
+    "analysis": {
+      "reason": "合适采样的尿培养和菌落计数是确认儿童尿路感染的重要证据，通常还需看尿检炎症线索及临床表现。",
+      "transfer": "不同取样方法对应的污染风险和判定界值不同，不能用未控制污染的培养结果直接诊断。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b1-professional-ped-a-20",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "在肾病综合征并发的感染中，最常发生的是",
+    "options": {
+      "A": "上呼吸道感染",
+      "B": "胃肠炎",
+      "C": "原发性腹膜炎",
+      "D": "脑膜炎",
+      "E": "尿路感染"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "34",
+      "answerPage": "34",
+      "number": "20"
+    },
+    "analysis": {
+      "reason": "呼吸道感染较常见，也可触发肾病综合征复发。持续发热、腹痛等仍须警惕腹膜炎及其他侵袭性感染。",
+      "transfer": "观察水肿、尿蛋白及感染表现是否同步改变，并按症状追踪病灶。"
+    },
+    "topic": "renal",
+    "uncertainty": "最常见感染部位随儿童年龄、病程和免疫抑制治疗而异，需优先排查严重感染。"
+  },
+  {
+    "id": "b1-professional-ped-a-21",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "与肉眼血尿的颜色有关的因素为",
+    "options": {
+      "A": "尿蛋白量",
+      "B": "尿比重",
+      "C": "尿酸碱度",
+      "D": "尿肌酐量",
+      "E": "尿量"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "34",
+      "answerPage": "34",
+      "number": "21"
+    },
+    "analysis": {
+      "reason": "尿液酸碱度可改变血红蛋白及尿色表现。尿色还受出血量、尿浓度、排出时间和出血部位影响。",
+      "transfer": "肉眼血尿应结合尿沉渣和病史确认，不能仅凭颜色确定原因及部位。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b1-professional-ped-a-22",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "惊厥持续状态是指",
+    "options": {
+      "A": "惊厥持续时间超过1小时",
+      "B": "抽搐间期有清醒期",
+      "C": "惊厥持续时间超过30分钟，间期有清醒期",
+      "D": "抽搐超过1小时，间歇期无清醒期",
+      "E": "抽搐超过30分钟，间歇期无清醒期"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "34",
+      "answerPage": "34",
+      "number": "22"
+    },
+    "analysis": {
+      "reason": "持续强直阵挛发作或反复发作而发作间未恢复意识，符合惊厥持续状态的临床危险模式。",
+      "transfer": "不要为等到旧定义时长而延误救治，尽快按流程评估呼吸、循环及可逆病因。"
+    },
+    "topic": "neurology",
+    "uncertainty": "30 分钟是历史阈值，持续惊厥约 5 分钟就应按急症识别与处理。"
+  },
+  {
+    "id": "b1-professional-ped-a-23",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "在心肺复苏抢救中，最基本的措施是",
+    "options": {
+      "A": "保持呼吸道通畅",
+      "B": "人工辅助呼吸",
+      "C": "循环支持",
+      "D": "肾上腺素静脉注射",
+      "E": "阿托品静脉注射"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "34",
+      "answerPage": "34",
+      "number": "23"
+    },
+    "analysis": {
+      "reason": "保持气道通畅是有效通气基础。儿童心肺复苏同时关注按压、通气和及时除颤等环节。",
+      "transfer": "区别有脉但呼吸不充分与无脉心搏骤停。新生儿出生时复苏也有不同流程。"
+    },
+    "topic": "circulation",
+    "uncertainty": "儿童无脉心搏骤停需尽快按压并兼顾通气，不能把开放气道理解为要推迟按压。"
+  },
+  {
+    "id": "b1-professional-ped-a-24",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "有关急性支气管炎的治疗措施，不当的是",
+    "options": {
+      "A": "控制感染",
+      "B": "雾化吸人",
+      "C": "平喘",
+      "D": "镇咳",
+      "E": "化痰"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "34",
+      "answerPage": "34",
+      "number": "24"
+    },
+    "analysis": {
+      "reason": "多数病例以支持护理为主。幼儿尤其不宜常规用镇咳药，应评估咳嗽是否用于清除分泌物及有无喘息。",
+      "transfer": "症状治疗取决于年龄、病因和单独的治疗指征，先看呼吸费力及进食脱水风险。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "抗菌药、雾化和平喘也不是所有急性支气管炎患儿的常规措施。"
+  }
+]

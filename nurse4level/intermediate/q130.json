@@ -1,0 +1,455 @@
+[
+  {
+    "id": "b2-up-professional-community-case-106",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "患者自诉双足趾有针刺样疼痛感，双足有袜套感，应考虑其出现了",
+    "options": {
+      "A": "下肢动脉粥样硬化",
+      "B": "糖尿病足",
+      "C": "自主神经功能紊乱",
+      "D": "下肢静脉血栓",
+      "E": "周围神经病变"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "90",
+      "number": "106",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "双侧远端针刺样痛和袜套样感觉异常符合远端对称性周围神经病变。仍需评估足部血供与其他神经病因。",
+      "transfer": "用单丝联合其他感觉检查识别保护性感觉丧失，及时指导穿鞋、防烫和每日检查足底。"
+    },
+    "topic": "diabetes",
+    "case": "患者男，60 岁。身高 164 cm，体重 75 kg。平素食欲佳，近 1 个月饮水增加，每天约 1500 mL，伴尿量增多。空腹血糖 6.9 mmol/L，餐后 2 小时血糖 11.1 mmol/L。"
+  },
+  {
+    "id": "b2-up-professional-community-case-107",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "该患者最可能的症状是",
+    "options": {
+      "A": "强迫性思维",
+      "B": "强制性思维",
+      "C": "思维奔逸",
+      "D": "思维松弛",
+      "E": "思维不连贯"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "90–91",
+      "number": "107",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "传统精神检查把突然大量涌入、难以控制的思潮称为强制性思维。强迫思维常呈反复、侵入，并让患者苦恼。",
+      "transfer": "访谈时问念头的归属感、能否抵抗、是否反复以及有无相关仪式行为和情绪变化。"
+    },
+    "topic": "community-mental",
+    "uncertainty": "题干未说明涌现的念头是否被体验为自己的、是否反复或能否抵抗，难以仅凭这句话定性。",
+    "case": "患者男，30 岁。近日感觉脑内涌现大量无现实意义的问题，工作效率明显下降。"
+  },
+  {
+    "id": "b2-up-professional-community-case-108",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "需要与之相鉴别的症状是",
+    "options": {
+      "A": "强迫性思维",
+      "B": "焦虑体验",
+      "C": "思维奔逸",
+      "D": "意志活动增强",
+      "E": "强制性思维"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "90–91",
+      "number": "108",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "两类体验均可能感觉不请自来。强迫性思维的线索包括念头、意象或冲动反复出现，令人苦恼并试图压制或以其他行为消解。",
+      "transfer": "用开放式提问了解体验，而不是只根据患者使用“控制不住”这类词作分类。"
+    },
+    "topic": "community-mental",
+    "case": "患者男，30 岁。近日感觉脑内涌现大量无现实意义的问题，工作效率明显下降。"
+  },
+  {
+    "id": "b2-up-professional-community-case-109",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "对该患者病情的初步判断为",
+    "options": {
+      "A": "急性甲型病毒性肝炎",
+      "B": "急性乙型病毒性肝炎",
+      "C": "慢性乙型活动性肝炎",
+      "D": "慢性乙型迁延性肝炎",
+      "E": "肝硬化活动期"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91",
+      "number": "109",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "急性肝炎症状、明显转氨酶升高和抗 HAV IgM 阳性共同支持近日感染所致急性甲肝。",
+      "transfer": "将 IgM 与 IgG 的用途分开。前者有助诊断近期感染，单有 IgG 或总抗体不能单独判断急性甲肝。"
+    },
+    "topic": "infection",
+    "case": "患者女，22 岁。突起高热、上腹不适、恶心、食欲减退，体温 38.5 ℃，出现黄疸、皮肤瘙痒，肝肋下 1.5 cm，腹水阴性，ALT 1200 U/L，抗 HAV IgM 阳性。"
+  },
+  {
+    "id": "b2-up-professional-community-case-110",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "此型肝炎的传播途径是",
+    "options": {
+      "A": "呼吸道传播",
+      "B": "消化道传播",
+      "C": "性传播",
+      "D": "母乳传播",
+      "E": "血液传播"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91",
+      "number": "110",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "甲肝主要经粪口途径传播，可由受污染的饮水、食物或密切接触传播。",
+      "transfer": "社区出现病例时核实共餐、饮水和密接，落实手卫生并根据指南安排适宜的暴露后预防。"
+    },
+    "topic": "infection",
+    "case": "患者女，22 岁。突起高热、上腹不适、恶心、食欲减退，体温 38.5 ℃，出现黄疸、皮肤瘙痒，肝肋下 1.5 cm，腹水阴性，ALT 1200 U/L，抗 HAV IgM 阳性。"
+  },
+  {
+    "id": "b2-up-professional-community-case-111",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "急性病毒性肝炎患者最合理的饮食为",
+    "options": {
+      "A": "适量蛋白、高维生素",
+      "B": "低热量、高脂",
+      "C": "低热量、高蛋白",
+      "D": "高糖、低脂",
+      "E": "高糖、适量维生素"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91",
+      "number": "111",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "急性病毒性肝炎以充足能量和液体、均衡饮食为基础，根据恶心、食欲和合并症调整。题内的适量蛋白及适当维生素最符合。",
+      "transfer": "进食困难时可少量多餐，监测脱水和肝功能异常，避免机械地长期高糖或大幅限制蛋白。"
+    },
+    "topic": "hepatobiliary",
+    "case": "患者女，22 岁。突起高热、上腹不适、恶心、食欲减退，体温 38.5 ℃，出现黄疸、皮肤瘙痒，肝肋下 1.5 cm，腹水阴性，ALT 1200 U/L，抗 HAV IgM 阳性。"
+  },
+  {
+    "id": "b2-up-professional-community-case-112",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "下列评估项目中，不属于日常生活活动能力评定(ADL评定)的是",
+    "options": {
+      "A": "身体功能",
+      "B": "大小便",
+      "C": "床椅转移",
+      "D": "进食",
+      "E": "修饰(洗脸、梳头、刷牙、刮脸)"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91",
+      "number": "112",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "常用 Barthel 指数评价进食、修饰、大小便管理和转移等日常活动。笼统的“身体功能”不是该量表中的某个项目。",
+      "transfer": "制定出院计划时分别记录肌力等身体功能，以及患者实际穿衣、转移和如厕所需的帮助。"
+    },
+    "topic": "community-rehab",
+    "case": "患者男，55 岁。脑卒中后经医院抢救，病情稳定，准备出院。护士为其进行评估并制订出院计划。"
+  },
+  {
+    "id": "b2-up-professional-community-case-113",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "对患者行徒手肌力评定，观察肌肉有收缩，但无关节运动，应评定为肌力",
+    "options": {
+      "A": "0级",
+      "B": "1级",
+      "C": "2级",
+      "D": "3级",
+      "E": "4级"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91",
+      "number": "113",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "徒手肌力 1 级能看到或摸到肌肉收缩但不会产生关节运动。2 级时可在消除重力的平面完成运动。",
+      "transfer": "测试时先核对体位及患者能否配合，区分肌肉启动、关节活动、抗重力和抗阻能力。"
+    },
+    "topic": "community-rehab",
+    "case": "患者男，55 岁。脑卒中后经医院抢救，病情稳定，准备出院。护士为其进行评估并制订出院计划。"
+  },
+  {
+    "id": "b2-up-professional-community-case-114",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "对该患者，下列选择中合适的肌力训练技术为",
+    "options": {
+      "A": "徒手助力肌力训练",
+      "B": "主动等长收缩训练",
+      "C": "主动等张收缩训练",
+      "D": "抗阻力运动训练",
+      "E": "等速训练"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91",
+      "number": "114",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "只能感到肌肉收缩时，应从安全的活动度训练和诱发主动收缩开始，有可用主动收缩时可适当助力。",
+      "transfer": "康复中可从辅助运动逐步过渡到主动和抗阻训练，以实现具体功能任务为目标调整难度。"
+    },
+    "topic": "community-rehab",
+    "uncertainty": "题干信息不足以决定唯一训练方法，须结合主动运动、肌张力、疼痛及功能任务选择。",
+    "case": "患者男，55 岁。脑卒中后经医院抢救，病情稳定，准备出院。护士为其进行评估并制订出院计划。"
+  },
+  {
+    "id": "b2-up-professional-community-case-115",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "该患者最可能的诊断为",
+    "options": {
+      "A": "慢性阻塞性肺疾病",
+      "B": "支气管扩张",
+      "C": "支气管哮喘",
+      "D": "肺炎",
+      "E": "肺间质纤维化"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91",
+      "number": "115",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "长期吸烟、慢性咳嗽和进行性活动后气短提示慢阻肺。确诊需肺功能证实持续气流受限。",
+      "transfer": "病史和听诊可用于初筛，最后结合支气管舒张后肺功能、症状和其他检查区分哮喘等疾病。"
+    },
+    "topic": "airways",
+    "case": "患者男，64 岁。慢性咳嗽 10 年，近 4 年出现活动后气短，吸烟 40 年。查体双肺哮鸣音，双肺底可闻及干、湿啰音。"
+  },
+  {
+    "id": "b2-up-professional-community-case-116",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "对该患者进行呼吸功能评定时采取的运动试验是",
+    "options": {
+      "A": "慢跑",
+      "B": "游泳",
+      "C": "活动平板试验",
+      "D": "抗阻力练习",
+      "E": "骑单车"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91",
+      "number": "116",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "跑台或功率自行车都能用于规范化运动负荷评估。6 分钟步行试验更常用来观察功能性步行耐力。",
+      "transfer": "先明确要评估运动耐受、低氧还是心肺运动机制，再选择标准化试验和适合患者功能的设备。"
+    },
+    "topic": "airways",
+    "uncertainty": "活动平板是可用方式之一，功率自行车也可进行运动试验，需按评估目的和设备选择。",
+    "case": "患者男，64 岁。慢性咳嗽 10 年，近 4 年出现活动后气短，吸烟 40 年。查体双肺哮鸣音，双肺底可闻及干、湿啰音。"
+  },
+  {
+    "id": "b2-up-professional-community-case-117",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "患者进行家庭氧疗，对其指导不正确的是",
+    "options": {
+      "A": "吸氧可提高生活质量",
+      "B": "氧流量不可小于2L/min",
+      "C": "远离火源、高温",
+      "D": "定期更换氧疗装置",
+      "E": "应戒烟"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91",
+      "number": "117",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "居家氧疗流量按血气、血氧和处方调节，没有统一的至少 2 L/min 要求。戒烟及远离火源仍是重要安全措施。",
+      "transfer": "出院前应确认静息、活动或夜间所需的氧疗方案，教会患者正确使用设备和识别异常。"
+    },
+    "topic": "airways",
+    "case": "患者男，64 岁。慢性咳嗽 10 年，近 4 年出现活动后气短，吸烟 40 年。查体双肺哮鸣音，双肺底可闻及干、湿啰音。"
+  },
+  {
+    "id": "b2-up-professional-community-case-118",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "该患者此时心理反应属于",
+    "options": {
+      "A": "忧郁期",
+      "B": "愤怒期",
+      "C": "否认期",
+      "D": "接受期",
+      "E": "协议期"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91–92",
+      "number": "118",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "晚期患者悲哀和绝望可与无法控制的疼痛、呼吸困难、抑郁或谵妄并存，需要同时评估这些因素。",
+      "transfer": "面对自伤想法应直接而温和地询问紧迫性，安排及时守护和专业协作，同时改善身体不适。"
+    },
+    "topic": "community-mental",
+    "uncertainty": "安宁照护中的情绪反应没有固定阶段顺序，出现自杀念头时需要立即安全评估并通知团队。",
+    "case": "患者女，61 岁。晚期肝癌，治疗效果不佳，肝区疼痛剧烈，腹水，呼吸困难。患者感到痛苦、悲哀，有自杀念头。"
+  },
+  {
+    "id": "b2-up-professional-community-case-119",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "随着病情进展，患者出现意识模糊不清， 进而昏迷，首先应采取的护理措施是",
+    "options": {
+      "A": "头偏向一侧，有呼吸道分泌物及时吸出",
+      "B": "躁动时选用保护具",
+      "C": "眼睑不能闭合，盖凡士林纱布",
+      "D": "保持患者口腔清洁，定期漱口",
+      "E": "注意营养及水分的补充"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91–92",
+      "number": "119",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "昏迷后需优先评估气道、呼吸及循环，采取适当体位并依据分泌物或阻塞情况处理气道。临终照护还要结合治疗目标。",
+      "transfer": "保护气道优先于常规口腔整理或补充营养。昏迷患者不能自行漱口，应按安全方法进行口腔护理。"
+    },
+    "topic": "emergency-med",
+    "case": "患者女，61 岁。晚期肝癌，治疗效果不佳，肝区疼痛剧烈，腹水，呼吸困难。患者感到痛苦、悲哀，有自杀念头。"
+  },
+  {
+    "id": "b2-up-professional-community-case-120",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A3/A4 型题",
+    "stem": "患者昏迷 1 周，对其皮肤护理的重点是",
+    "options": {
+      "A": "保持皮肤清洁卫生",
+      "B": "防止压疮发生",
+      "C": "防止皮肤过敏",
+      "D": "防止皮肤感染",
+      "E": "防止出汗过多"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "91–92",
+      "number": "120",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "长时间昏迷、不能自主翻身使压力性损伤风险增高。风险部位包括骶尾、足跟及医疗器械接触处。",
+      "transfer": "根据皮肤和舒适度安排个体化翻身、足跟减压与支撑面，做好皮肤检查和失禁湿度管理。"
+    },
+    "topic": "community-rehab",
+    "case": "患者女，61 岁。晚期肝癌，治疗效果不佳，肝区疼痛剧烈，腹水，呼吸困难。患者感到痛苦、悲哀，有自杀念头。"
+  },
+  {
+    "id": "b1-practice-med-a-1",
+    "book": "专业实践能力",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "腹式呼吸训练指导方法正确的是",
+    "options": {
+      "A": "深呼缓吸",
+      "B": "取俯卧屈膝位",
+      "C": "用鼻吸气、用口呼气",
+      "D": "吸气时尽力收腹",
+      "E": "呼气时尽力挺腹"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业实践能力.pdf",
+      "pages": "1",
+      "number": "1",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "按训练题的描述，鼻吸时感受腹部抬起，口呼时感受腹部回落。",
+      "pitfall": "把收腹和挺腹的时相倒过来，是这个题最直接的干扰。",
+      "transfer": "辨析腹式呼吸与缩唇呼吸时，前者留意腹部运动，后者留意呼气方式，两者也可以结合练习。"
+    },
+    "topic": "ventilation",
+    "source_url": "https://www.lung.org/lung-health-diseases/wellness/breathing-exercises"
+  }
+]

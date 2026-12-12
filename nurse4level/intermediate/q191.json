@@ -1,0 +1,441 @@
+[
+  {
+    "id": "b2-practice-community-a-11",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "对社区人群的评估内容，不必要的是",
+    "options": {
+      "A": "人口数量和分布",
+      "B": "人口年龄、性别、信仰的构成及变动情况",
+      "C": "人口相貌的评估",
+      "D": "经济阶层和文化程度",
+      "E": "健康水平"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "52–53",
+      "number": "11",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "社区评估收集人口结构、分布、经济教育处境和健康指标，以发现服务需求。相貌与该评估目标无关。",
+      "transfer": "选择可定义、可更新且与行动相关的数据，以汇总数据保护社区个人隐私。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-practice-community-a-12",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区健康教育的讲座或演讲时间一般为",
+    "options": {
+      "A": "25分钟",
+      "B": "35分钟",
+      "C": "45分钟",
+      "D": "60分钟",
+      "E": "90分钟"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "12",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "计划讲座要考虑注意力、互动和反馈。45 分钟可作一般场次参考。",
+      "transfer": "儿童、高龄听众和认知负担较重的内容可分短段，并用提问或演示检查掌握程度。"
+    },
+    "topic": "health-education",
+    "uncertainty": "45 分钟为教材经验，讲座长度需按对象和内容调整。"
+  },
+  {
+    "id": "b2-practice-community-a-13",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "“帮助教育对象排列健康教育需求的次序” 应在社区健康教育程序哪一个步骤内完成",
+    "options": {
+      "A": "社区健康教育评估",
+      "B": "社区健康教育诊断",
+      "C": "制订社区健康教育计划",
+      "D": "实施社区健康教育计划",
+      "E": "社区健康教育评价"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "13",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "评估收集需求，诊断将问题分类并排序，之后才能选教育目标和执行方式。",
+      "transfer": "排序时比较问题严重度、可改变性、居民优先意愿和资源。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b2-practice-community-a-14",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "某项研究想证明音乐疗法是否有效减轻癌症患者疼痛时，随机抽取了两组研究对象，分为实验组和对照组，实验组给予音乐疗法，对照组给予常规护理。该研究方法属于",
+    "options": {
+      "A": "描述性研究",
+      "B": "历史性研究",
+      "C": "实验研究",
+      "D": "分析性研究",
+      "E": "调查性研究"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "14",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "研究者主动安排音乐干预并设置对照，属于实验性比较。要称随机对照还需明确随机分配。",
+      "transfer": "区分随机抽样和随机分组，评价因果证据时再核对分配隐藏、失访及结局测量。"
+    },
+    "topic": "health-evaluation",
+    "uncertainty": "题干写到随机抽取，未明确是否随机分组。"
+  },
+  {
+    "id": "b2-practice-community-a-15",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者复诊调取健康档案后，由接诊医师根据复诊情况及时更新补充相应记录内容的行为是",
+    "options": {
+      "A": "建立档案流程",
+      "B": "健康档案管理",
+      "C": "健康档案的建立",
+      "D": "健康档案的应用",
+      "E": "健康档案的补充"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "15",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "复诊调取并更新档案，是将既有健康档案用于持续服务，补写是应用中的记录动作。",
+      "transfer": "更新慢病用药、检查与随访结果时保留日期及责任人，便于后续团队沿同一记录接续。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-practice-community-a-16",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "对社区评估收集的资料进行整理和分析时，下列做法错误的是",
+    "options": {
+      "A": "得到的资料与相同条件的其他社区资料进行比较",
+      "B": "资料量少时可用率作比较",
+      "C": "分析各种资料的相关性",
+      "D": "纵向比较各年资料的变化",
+      "E": "文字资料要进行含义的解释与分析"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "16",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "样本或事件数很少时，单个事件就会令率大幅波动，直接用率比较容易误导。",
+      "transfer": "报告原始计数、分母和不确定性。跨社区或跨时间比较还应核对口径和人口构成。"
+    },
+    "topic": "health-evaluation"
+  },
+  {
+    "id": "b2-practice-community-a-17",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "家庭健康护理的评价过程包括",
+    "options": {
+      "A": "对家庭健康护理结果的总结性评价",
+      "B": "对家庭健康护理过程的阶段评价",
+      "C": "对家庭健康护理的评估、诊断做评价",
+      "D": "对家庭健康护理的评估、诊断和目标做评价",
+      "E": "对家庭健康护理的评估、诊断、计划和实施等不同阶段的评价"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "17",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "家庭护理评价包括过程评价和结果评价，从评估、诊断到计划执行均有对应检查点。",
+      "transfer": "目标未达成时，排查问题归因、计划可行性、实施情况和结局测量，分清应改哪一步。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-practice-community-a-18",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "家庭访视时，护士的着装应该为",
+    "options": {
+      "A": "护理职业服装",
+      "B": "便装",
+      "C": "正式着装",
+      "D": "只要不穿白大衣均可",
+      "E": "休闲服装"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "18",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "家庭访视着装应整洁、便于工作并能表明身份，按服务机构规范执行。题目对应护理职业服装。",
+      "transfer": "上门前核对身份凭证、访视目的和感染防护需求，入户后向家庭说明。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-practice-community-a-19",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "某家庭，女儿8岁，父母非常注重女儿的培养，参加补习班学习才艺，陪伴女儿读书学习。当女儿成绩不佳，交友受挫时给予她鼓励支持，并且指导她如何处理社交关系。 此案例主要体现了",
+    "options": {
+      "A": "健康照顾功能",
+      "B": "生殖养育功能",
+      "C": "经济功能",
+      "D": "社会化功能",
+      "E": "情感功能"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "19",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "父母教孩子处理社交关系、学习技能及适应社会角色，主要体现社会化功能。鼓励只是情感支持的体现。",
+      "transfer": "一段互动可兼具多种功能，分类时看行为的主要目标及结果。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-practice-community-a-20",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于女患者导尿术的操作，错误的是",
+    "options": {
+      "A": "患者取屈膝仰卧位",
+      "B": "脱下近侧裤腿盖到对侧腿上",
+      "C": "初步消毒外阴的顺序为自上而下，由外向内",
+      "D": "第二次消毒顺序为自上而下，由内向外",
+      "E": "导尿管插入尿道4～6cm，见尿后再插入 1～2cm"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "20",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "参考选项判 B。导尿安全重点包括核对指征、保护隐私、无菌置管并保持闭合引流。",
+      "transfer": "评估是否需要导尿和何时拔除，与置管时的无菌操作同等重要。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "脱哪一侧裤腿属于教材操作细节，临床按机构流程与隐私要求处理。"
+  },
+  {
+    "id": "b2-practice-community-a-21",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于换药程序的描述，错误的是",
+    "options": {
+      "A": "揭开伤口上层敷料方向应与伤口纵向一致",
+      "B": "蘸取生理盐水取下粘在伤口的敷料",
+      "C": "清洗伤口从伤口中央由内向外环状进行",
+      "D": "消毒范围距伤口边缘2cm以上",
+      "E": "胶布固定方向应与伤口肌肉走向平行"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53",
+      "number": "21",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "敷料固定应防止移位、牵拉和皮肤损伤。题设“与肌肉走向平行”不是可靠的固定原则。",
+      "transfer": "换药时分别评估清洁方向、粘连敷料处理及固定后的皮肤和活动舒适度。"
+    },
+    "topic": "perioperative"
+  },
+  {
+    "id": "b2-practice-community-a-22",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于更换气管内套管操作方法，错误的是",
+    "options": {
+      "A": "右手将内套管开关顺时针旋转90°",
+      "B": "用生理盐水棉球消毒造口",
+      "C": "消毒造口方向由内向外",
+      "D": "用过氧化氢溶液清除外套管上的分泌物",
+      "E": "Y形纱布垫于气管套管与皮肤之间"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "53–54",
+      "number": "22",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "气管套管内套需按专用结构解锁、取下并重新固定。清洁与更换过程中要保障通气。",
+      "transfer": "操作前识别设备类型、固定点和备用套管，观察气道阻力、分泌物及氧合变化。"
+    },
+    "topic": "airways",
+    "uncertainty": "内套管的解锁方向和清洁方法因型号而异，按设备说明与机构规程执行。"
+  },
+  {
+    "id": "b2-practice-community-a-23",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "6 个月婴儿可添加的辅食是",
+    "options": {
+      "A": "米粥、面条",
+      "B": "蛋黄",
+      "C": "肉饼",
+      "D": "面包",
+      "E": "苹果、桃"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "23",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "熟蛋黄是题目所给适龄食物。辅食应兼顾铁、蛋白和口感，从细软质地起步，逐步丰富。",
+      "transfer": "关注防噎、食物安全与过敏观察，同时保留母乳或配方奶作为主要营养来源。"
+    },
+    "topic": "child-feeding",
+    "uncertainty": "6 月龄可添加多种适龄辅食，米粥等调成合适质地时也可以。"
+  },
+  {
+    "id": "b2-practice-community-a-24",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "进行人工喂养时，错误的做法是",
+    "options": {
+      "A": "按需喂养",
+      "B": "两顿奶之间需喂适量温开水以补充水分",
+      "C": "调制的配方奶溶液可浓不可稀",
+      "D": "根据月龄选择奶嘴",
+      "E": "奶液应即冲即食"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "24",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "配方粉和水按标示比例配制，随意调浓可增加溶质负荷，调稀可使营养不足。",
+      "transfer": "同时检查水源、器具、冲调比例与剩余奶处理。额外补水按月龄和情况评估。"
+    },
+    "topic": "child-feeding",
+    "uncertainty": "两餐之间并非一律需要喂水，尤其未满 6 月龄。"
+  },
+  {
+    "id": "b2-practice-community-a-25",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于老年前列腺增生症的家庭护理内容， 错误的是",
+    "options": {
+      "A": "避免过度劳累",
+      "B": "温热水坐浴",
+      "C": "不宜久坐",
+      "D": "多吃含脂肪及纤维素的食物",
+      "E": "不饮酒，防止便秘"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "25",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "适量纤维、饮水和活动有助于防便秘，多摄入脂肪对减轻前列腺增生症状无特定益处。",
+      "transfer": "记录夜尿和尿流变化，优化晚间液体和酒精摄入。突然完全排不出尿需及时就诊。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-practice-community-a-26",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "慢性病社区管理需要团队的合作，其中团队的核心是",
+    "options": {
+      "A": "全科医生",
+      "B": "社区护士",
+      "C": "患者和家属",
+      "D": "康复师",
+      "E": "社会工作者"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "26",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "本题从社区护理视角选负责评估、教育与随访协调的护士。各成员共同完成诊疗、行为管理和康复支持。",
+      "transfer": "交接时明确谁调整用药、谁随访、谁在异常后转诊，避免只靠一个核心岗位。"
+    },
+    "topic": "community-care",
+    "uncertainty": "团队协调角色随服务体系变化，全科医生、护士和患者均可能主导不同工作。"
+  }
+]

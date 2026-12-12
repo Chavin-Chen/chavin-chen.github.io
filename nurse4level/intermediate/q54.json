@@ -1,0 +1,440 @@
+[
+  {
+    "id": "b1-related-management-a-15",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "中期计划是指",
+    "options": {
+      "A": "时间一般在5年以上，由中层管理者制定",
+      "B": "时间一般在5年以上，由高层管理者制定",
+      "C": "时间一般在10年以上，由高层管理者制定",
+      "D": "时间一般在1～5年，由中层管理者制定",
+      "E": "时间一般在1～5年，由高层管理者制定"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "15"
+    },
+    "analysis": {
+      "reason": "题设把中期计划放在战略方向和近期执行方案之间，由中层结合资源层层展开。",
+      "transfer": "识别计划层级时看决策范围、参与人员及时间长度，不只用年限判断。"
+    },
+    "topic": "nursing-planning",
+    "uncertainty": "规划期限和编制职责依组织而变，1～5 年由中层制定是教学划分。"
+  },
+  {
+    "id": "b1-related-management-a-16",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于计划工作原则的是",
+    "options": {
+      "A": "创新原则",
+      "B": "重视成果原则",
+      "C": "目标性原则",
+      "D": "以成员为中心原则",
+      "E": "重视效益原则"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "16"
+    },
+    "analysis": {
+      "reason": "创新原则要求计划能适应环境变化、调整方案和利用机会。",
+      "transfer": "明确目标和安全边界后，可先小范围试验改进，并保留根据结果调整的空间。"
+    },
+    "topic": "nursing-planning",
+    "uncertainty": "教材原则清单存在差异，计划实践也需要目标明确和效益考量。"
+  },
+  {
+    "id": "b1-related-management-a-17",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "“计划的制定既要考虑全局，又要分清主次轻重”体现了计划的",
+    "options": {
+      "A": "整体性原则",
+      "B": "重点性原则",
+      "C": "系统性原则",
+      "D": "组织性原则",
+      "E": "统筹性原则"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "17"
+    },
+    "analysis": {
+      "reason": "题干强调在兼顾全局时分清主次，关键词是抓重点。",
+      "transfer": "将重点性与整体性区分。前者讲优先顺序，后者讲是否覆盖关键关联环节。"
+    },
+    "topic": "nursing-planning"
+  },
+  {
+    "id": "b1-related-management-a-18",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "计划的最后一个步骤是",
+    "options": {
+      "A": "选定方案",
+      "B": "反馈",
+      "C": "评价方案",
+      "D": "制定辅助计划",
+      "E": "编制预算"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "18"
+    },
+    "analysis": {
+      "reason": "在方案与辅助计划明确后，预算将资源需求量化为可执行配置。",
+      "transfer": "计划编制与实施周期不同，用预算保障执行，并在执行后比较成本与目标。"
+    },
+    "topic": "nursing-planning",
+    "uncertainty": "编预算是教材所述计划编制阶段的末项，实际项目仍需复评和反馈。"
+  },
+  {
+    "id": "b1-related-management-a-19",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "评估形势时首先应将以下哪一项内容看作一个整体，通过调查进行分析",
+    "options": {
+      "A": "社会需求",
+      "B": "对手",
+      "C": "服务",
+      "D": "组织",
+      "E": "系统"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "19"
+    },
+    "analysis": {
+      "reason": "系统视角把组织、服务对象、资源和外部条件作为相互关联的整体来分析。",
+      "transfer": "找到不同环节的限制及依赖关系，避免只改善一个岗位却使其他环节变差。"
+    },
+    "topic": "nursing-planning"
+  },
+  {
+    "id": "b1-related-management-a-20",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于时间管理策略的是",
+    "options": {
+      "A": "保持时间利用的间断性",
+      "B": "学会拒绝",
+      "C": "善于应用管理",
+      "D": "事事应亲力亲为",
+      "E": "无须标准化消耗的时间"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "20"
+    },
+    "analysis": {
+      "reason": "对不合适或低优先度请求作出有依据的拒绝，可保护必要工作的时间。",
+      "transfer": "先分类紧急性和影响，再说明限制、替代方案或合适的处理时间。"
+    },
+    "topic": "nursing-planning"
+  },
+  {
+    "id": "b1-related-management-a-21",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "确定目标时应包括的要素是",
+    "options": {
+      "A": "时间",
+      "B": "目标",
+      "C": "资源",
+      "D": "潜力",
+      "E": "人口"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "21"
+    },
+    "analysis": {
+      "reason": "写目标需要时间界限，便于做进度控制和判断是否达成。",
+      "transfer": "同时明确定义对象、行为或结果、尺度及范围，让后续评估可重复。"
+    },
+    "topic": "nursing-planning"
+  },
+  {
+    "id": "b1-related-management-a-22",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于时间管理的方法是",
+    "options": {
+      "A": "ABC时间管理法",
+      "B": "四维时间管理法",
+      "C": "记录统筹法",
+      "D": "拟定时间计划表",
+      "E": "地区管理法"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "22"
+    },
+    "analysis": {
+      "reason": "ABC 时间管理按重要程度给任务分层，将主要资源放在 A 类事项。",
+      "transfer": "对照四象限法的紧急性与重要性两个维度，避免同一事项只按截止时间判断。"
+    },
+    "topic": "nursing-planning"
+  },
+  {
+    "id": "b1-related-management-a-23",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "目标管理的基本程序是",
+    "options": {
+      "A": "计划阶段、执行阶段、检查评价、反馈机制",
+      "B": "目标设定、计划阶段、执行阶段、总结评估",
+      "C": "目标设定、执行阶段、总结评估",
+      "D": "计划阶段、执行阶段、检查评价",
+      "E": "计划阶段、执行阶段、总结评估"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "27–28",
+      "answerPage": "28",
+      "number": "23"
+    },
+    "analysis": {
+      "reason": "目标管理以共同明确的目标为起点，执行期间跟进，最后按目标核对结果。",
+      "transfer": "检查评价应形成反馈，用来调整目标、资源和后续计划。"
+    },
+    "topic": "nursing-planning",
+    "uncertainty": "不同框架可把反馈显式列步，题中是计划、执行和检查评价三阶段。"
+  },
+  {
+    "id": "b1-related-management-a-24",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于直线型组织结构优点的是",
+    "options": {
+      "A": "专业化分工",
+      "B": "权力集中",
+      "C": "结构简单",
+      "D": "不适应变化",
+      "E": "利于高层管理者决策"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "24"
+    },
+    "analysis": {
+      "reason": "直线型组织指挥链清晰、结构简单，常较适合规模小和任务较直接的组织。",
+      "transfer": "权力集中可能加快简单事务，但也可能限制专业支持和下级主动性。"
+    },
+    "topic": "nursing-staffing"
+  },
+  {
+    "id": "b1-related-management-a-25",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于职能型组织结构缺点的是",
+    "options": {
+      "A": "有违专业化分工的原则",
+      "B": "权力过分集中",
+      "C": "部门间沟通少",
+      "D": "职能机构重叠",
+      "E": "不利于组织的集中领导和统一指挥"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "25"
+    },
+    "analysis": {
+      "reason": "职能组织有专业分工优势，但同一岗位可能受不同职能部门指令，造成统一指挥困难。",
+      "transfer": "判断组织结构题时分别看专业化、协调成本、报告关系与最终责任。"
+    },
+    "topic": "nursing-staffing"
+  },
+  {
+    "id": "b1-related-management-a-26",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于组织设计原则的是",
+    "options": {
+      "A": "责权分离原则",
+      "B": "最多层次原则",
+      "C": "集权原则",
+      "D": "分工协作的原则",
+      "E": "适应性原则"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "26"
+    },
+    "analysis": {
+      "reason": "分工协作让岗位职责清晰，又通过协调避免信息断裂。",
+      "transfer": "设计时同时考虑任务分配、权限、交接接口及组织面对变化的调整能力。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "适应性也是常用于组织设计的考虑，题中选教材明确列项。"
+  },
+  {
+    "id": "b1-related-management-a-27",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于组织设计步骤的是",
+    "options": {
+      "A": "评估当前形势",
+      "B": "确立组织目标",
+      "C": "提出组织框架",
+      "D": "设计组织的运作方式",
+      "E": "划分工作业务"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "27"
+    },
+    "analysis": {
+      "reason": "题中把目标确定、划分工作、建立架构和设计运作为组织设计步骤，现状评估列在准备阶段。",
+      "transfer": "和计划步骤区分时看题干限定的流程；实际工作仍应以现状资料支持设计。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "实际组织设计可先评估现状，原题按正式设计步骤的清单判分。"
+  },
+  {
+    "id": "b1-related-management-a-28",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于个案护理优点的是",
+    "options": {
+      "A": "护士及时观察患者病情变化",
+      "B": "利于培养护士解决问题能力",
+      "C": "分工明确，节省人力",
+      "D": "护士责任心增强",
+      "E": "增加与患者沟通机会"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "28"
+    },
+    "analysis": {
+      "reason": "个案护理由同一护士承担某患者较完整的护理，利于观察、决策及沟通，通常耗用更多护理人力。",
+      "transfer": "以护理任务分工来节省人力属于功能制护理更典型的特点。"
+    },
+    "topic": "nursing-staffing"
+  },
+  {
+    "id": "b1-related-management-a-29",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "功能制护理的优点是",
+    "options": {
+      "A": "护士工作的独立性增强",
+      "B": "分工明确，节省人力",
+      "C": "护士责任感增强",
+      "D": "患者的满意度较高",
+      "E": "护患之间沟通良好"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "29"
+    },
+    "analysis": {
+      "reason": "功能制按操作任务分工，流程重复且分工明确，可节省部分人力。",
+      "transfer": "这种方式可能割裂连续护理。对照患者中心的责任制时看责任是否落实到整位患者。"
+    },
+    "topic": "nursing-staffing"
+  },
+  {
+    "id": "b1-related-management-a-30",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "小组护理的优点是",
+    "options": {
+      "A": "护理工作有计划和评价，患者得到较全面的护理",
+      "B": "患者的安全感与归属感增加",
+      "C": "加强了护患的沟通合作",
+      "D": "护士工作兴趣提高",
+      "E": "节省人力和经费"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "30"
+    },
+    "analysis": {
+      "reason": "小组护理以团队和计划组织多名患者的护理，统筹分工、执行和评价，能提供较全面服务。",
+      "transfer": "关键是组长协调和信息交接，其余效果还会受团队能力及人员配置影响。"
+    },
+    "topic": "nursing-staffing"
+  }
+]

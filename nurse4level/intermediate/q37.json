@@ -1,0 +1,449 @@
+[
+  {
+    "id": "b1-related-edu-a-66",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "在健康教育诊断的过程中，来自社会的支持属于",
+    "options": {
+      "A": "倾向因素",
+      "B": "诱发因素",
+      "C": "激励因素",
+      "D": "强化因素",
+      "E": "促成因素"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "9",
+      "answerPage": "9",
+      "number": "66"
+    },
+    "analysis": {
+      "reason": "在本题中将社会支持理解为来自亲友、社区和工作人员的肯定与鼓励，帮助行为维持。",
+      "transfer": "若支持表现为时间、交通或经费，通常更接近促成条件，分类应看其实际作用。"
+    },
+    "topic": "health-evaluation",
+    "uncertainty": "有形资源支持可属促成因素，鼓励或结果反馈更符合强化因素。"
+  },
+  {
+    "id": "b1-related-edu-a-67",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "健康教育诊断中的强化因素指",
+    "options": {
+      "A": "产生某种行为的愿望",
+      "B": "诱发某种行为的因素",
+      "C": "激励行为维持、发展的因素",
+      "D": "使行为动机得以实现的因素",
+      "E": "形成某种行为所必需的社会条件"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "9",
+      "answerPage": "9",
+      "number": "67"
+    },
+    "analysis": {
+      "reason": "强化因素是行为之后的反馈、奖励或支持，能影响行为继续或停止。",
+      "transfer": "用行为前的态度、实施所需的资源、行为之后的反馈区分三要素。"
+    },
+    "topic": "health-evaluation"
+  },
+  {
+    "id": "b1-related-edu-a-68",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "健康计划的具体目标中的四个“W”指",
+    "options": {
+      "A": "who,what,when,where",
+      "B": "what,when,why, who",
+      "C": "who,what,which,why",
+      "D": "what,when,where,who",
+      "E": "when,where,which,why"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "9",
+      "answerPage": "9",
+      "number": "68"
+    },
+    "analysis": {
+      "reason": "本题采用谁、做什么、何时、何地来明确对象、行动、时间与范围。目标还可明确改变程度。",
+      "transfer": "把“提高知晓率”改成有对象、地点、时间、指标和预期水平的可检验目标。"
+    },
+    "topic": "health-evaluation",
+    "uncertainty": "A 与 D 包含同一组四要素，仅排列顺序不同，题干未限定顺序。"
+  },
+  {
+    "id": "b1-related-edu-a-69",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "一项针对肥胖的健康教育干预试验中，对观察对象在干预前后体育锻炼时间和强度变化的评估是",
+    "options": {
+      "A": "形成评价",
+      "B": "过程评价",
+      "C": "效应评价",
+      "D": "结局评价",
+      "E": "总结评价"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "9",
+      "answerPage": "9",
+      "number": "69"
+    },
+    "analysis": {
+      "reason": "运动时间和强度反映干预后的行为层变化，属于效应评价。体重或疾病的长期变化更接近健康结局。",
+      "transfer": "按是否实施、行为是否改变、长远健康如何三层分别测量。"
+    },
+    "topic": "health-evaluation"
+  },
+  {
+    "id": "b1-related-edu-a-70",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "确定需优先解决的健康问题时，不需考虑",
+    "options": {
+      "A": "重要性",
+      "B": "有效性",
+      "C": "可行性",
+      "D": "成本-效益",
+      "E": "可变性"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "9",
+      "answerPage": "9",
+      "number": "70"
+    },
+    "analysis": {
+      "reason": "教材将问题排序常见因素列为重要性、有效性、可行性和成本效益。项目中干预的可改变程度也会影响选择。",
+      "transfer": "不把高负担当作唯一条件，同时考虑实施资源、公平性和预期收益。"
+    },
+    "topic": "health-evaluation",
+    "uncertainty": "可变性在许多实际优先排序框架中也需考虑，参考分类不具普适性。"
+  },
+  {
+    "id": "b1-related-edu-a-71",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "某项健康促进项目，其目标之一是“使孕产妇剖宫产率在2030年降至30%”，其中缺少了具体目标中的",
+    "options": {
+      "A": "对象",
+      "B": "时间",
+      "C": "内容",
+      "D": "范围",
+      "E": "程度"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "9",
+      "answerPage": "9",
+      "number": "71"
+    },
+    "analysis": {
+      "reason": "目标已有对象、指标、时间和下降程度，还没有说在哪所机构、哪个地区或哪类服务范围内测量。",
+      "transfer": "检查分母、地理或机构边界及数据来源，确保不同时间能使用同一口径比较。"
+    },
+    "topic": "health-evaluation"
+  },
+  {
+    "id": "b1-related-edu-a-72",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "许多研究显示，吸烟与肺癌的关联性非常强，吸烟者越多，患肺癌的人数越多，吸烟量越大，发生肺癌危险性越大，且目标人群中吸烟行为形成不久，易于改变。此行为属于",
+    "options": {
+      "A": "高可变行为",
+      "B": "低可变行为",
+      "C": "重要行为",
+      "D": "不重要行为",
+      "E": "优先干预行为"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "10",
+      "answerPage": "10",
+      "number": "72"
+    },
+    "analysis": {
+      "reason": "“形成不久、易改变”直接对应高可变行为。与肺癌关联强描述重要性，属于另一判断维度。",
+      "transfer": "分开衡量行为健康影响与干预难度，再决定优先次序。"
+    },
+    "topic": "health-evaluation",
+    "uncertainty": "题干同时提示重要性与可变性，兼顾两项时也可能被列为优先干预。"
+  },
+  {
+    "id": "b1-related-edu-a-73",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "广义的医院健康教育是",
+    "options": {
+      "A": "以患者为中心",
+      "B": "对患者及其家属进行健康教育",
+      "C": "针对院内的健康教育",
+      "D": "对医务人员及社区人群进行健康教育",
+      "E": "对患者、家属、社区人群及医院职工进行健康教育"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "10",
+      "answerPage": "10",
+      "number": "73"
+    },
+    "analysis": {
+      "reason": "广义医院健康教育涵盖患者、家属、医院工作人员和社区人群。",
+      "transfer": "不同对象的需求不同，比如出院照护技能、职工职业健康和社区预防教育。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b1-related-edu-a-74",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于健康促进医院的工作内容的是",
+    "options": {
+      "A": "针对患者及其家属的健康教育",
+      "B": "针对医院职工的预防接种",
+      "C": "优化医院组织结构",
+      "D": "优化物质环境",
+      "E": "针对患者的疾病诊疗"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "10",
+      "answerPage": "10",
+      "number": "74"
+    },
+    "analysis": {
+      "reason": "疾病诊疗是医院的医疗服务，题目所问的健康促进任务重点是健康教育、环境和组织支持等。",
+      "transfer": "健康促进可贯穿临床诊疗，判题时应根据该活动的主要目标区分类别。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b1-related-edu-a-75",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "按照医院健康教育的场所分类，健康教育的基本形式不包括",
+    "options": {
+      "A": "门诊健康教育",
+      "B": "住院健康教育",
+      "C": "社区健康教育",
+      "D": "临床健康教育",
+      "E": "社会性宣传教育活动"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "10",
+      "answerPage": "10",
+      "number": "75"
+    },
+    "analysis": {
+      "reason": "门诊、住院、社区对应教育场所或服务渠道。“临床健康教育”范围更广，未明确一个场所。",
+      "transfer": "分开按场所、对象、传播方法或疾病阶段分类，同一活动可以落入不同维度。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b1-related-edu-a-76",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "医院健康教育的健康群体对象不包括",
+    "options": {
+      "A": "婴幼儿",
+      "B": "育龄妇女",
+      "C": "疾病急性期的患者",
+      "D": "接受常规健康体检的人员",
+      "E": "老年人"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "10",
+      "answerPage": "10",
+      "number": "76"
+    },
+    "analysis": {
+      "reason": "疾病急性期患者属于患者教育的重要对象，但本题问的是健康群体教育。",
+      "transfer": "健康群体可得到预防指导，诊疗中的患者还需要针对疾病和照护任务的个体化教育。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b1-related-edu-a-77",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "针对医护人员的健康教育形式不包括",
+    "options": {
+      "A": "对专职健康教育人员进行业务培训",
+      "B": "和患者及其家属一起学习健康促进理论",
+      "C": "对全体医护人员的岗前健康教育培训",
+      "D": "对缺乏运动锻炼的医护人员组织健康促进活动",
+      "E": "对全体医护人员进行定期在职健康教育培训"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "10",
+      "answerPage": "10",
+      "number": "77"
+    },
+    "analysis": {
+      "reason": "定期培训、岗前教育、专职人员培训和健康促进活动直接面向医护人员。和患者家属共同上课不属于本题的医护培训类别。",
+      "transfer": "先确认对象和目标。医务人员能力建设也可帮助改善后续的患者教育。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b1-related-edu-a-78",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "以下教育形式中，不属于门诊教育的是",
+    "options": {
+      "A": "候诊教育",
+      "B": "随诊教育",
+      "C": "出院教育",
+      "D": "咨询教育",
+      "E": "健康教育处方"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "10–11",
+      "answerPage": "11",
+      "number": "78"
+    },
+    "analysis": {
+      "reason": "出院教育属于住院至居家过渡环节。门诊可开展候诊、随诊、咨询教育并提供书面指导。",
+      "transfer": "根据患者所处阶段给信息，出院前核对用药、随访和何时就医。"
+    },
+    "topic": "health-settings",
+    "also": {
+      "source": {
+        "file": "题库2/上册.pdf",
+        "pages": "20",
+        "number": "48",
+        "answerPage": "21"
+      },
+      "answer": "D"
+    }
+  },
+  {
+    "id": "b1-related-edu-a-79",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于病房教育内容的是",
+    "options": {
+      "A": "为出院后慢性病患者提供长期健康指导",
+      "B": "指导继续用药和定期复查等注意事项",
+      "C": "为患者讲解探视制度",
+      "D": "提供疾病病因、治疗、并发症等知识",
+      "E": "在报刊、杂志上开辟专题栏目"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "11",
+      "answerPage": "11",
+      "number": "79"
+    },
+    "analysis": {
+      "reason": "病房教育重点是疾病、治疗、并发症及配合护理的知识和技能。",
+      "transfer": "教育安排随入院、住院和出院阶段变化；病房中也需要解释生活和安全制度。"
+    },
+    "topic": "health-settings",
+    "uncertainty": "讲解探视制度也可属于住院入院指导，D 更符合题意的疾病教育重点。"
+  },
+  {
+    "id": "b1-related-edu-a-80",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于社区健康教育内容的是",
+    "options": {
+      "A": "每月在社区举行专题健康教育讲座",
+      "B": "在居民小区设置流动卫生科普展板",
+      "C": "向社区儿童发放防溺水的宣传资料",
+      "D": "实行无烟医院政策",
+      "E": "在社区开展居民趣味运动会"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "11",
+      "answerPage": "11",
+      "number": "80"
+    },
+    "analysis": {
+      "reason": "无烟医院政策主要是医院组织制度。其余选项直接以居民社区为活动场所和对象。",
+      "transfer": "医院和社区可以合作控烟，但答题要识别措施实施的主要场所与目标人群。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b2-up-related-edu-a-2",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "健康促进即为",
+    "options": {
+      "A": "健康共治",
+      "B": "健康共享",
+      "C": "健康教育与健康共治的乘积",
+      "D": "健康教育与健康共享的乘积",
+      "E": "健康共享与健康共治的乘积"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "17",
+      "number": "2",
+      "answerPage": "21"
+    },
+    "analysis": {
+      "reason": "健康促进结合教育和环境、政策、社会支持等措施，使人们更能掌控自身健康。",
+      "transfer": "例如控烟既要帮助个体戒烟，也要有无烟环境与可及服务。"
+    },
+    "topic": "health-education",
+    "uncertainty": "“乘积”是教材的概括，不是通用公式。"
+  }
+]

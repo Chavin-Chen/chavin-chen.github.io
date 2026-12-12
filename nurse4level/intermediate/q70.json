@@ -1,0 +1,438 @@
+[
+  {
+    "id": "b2-up-professional-med-a-31",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "出现黑便提示上消化道出血量在",
+    "options": {
+      "A": "5～10 mL",
+      "B": "5～20 mL",
+      "C": "20～30 mL",
+      "D": "30～50 mL",
+      "E": "50～100 mL以上"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "31",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "血液在消化道内停留并被消化可形成柏油样便，外观受部位、通过时间和药物等影响。",
+      "transfer": "评价出血危险程度要看循环状态、血红蛋白趋势、持续出血证据和风险评分。"
+    },
+    "topic": "digestive",
+    "uncertainty": "黑便不能反推失血量，50～100 mL 是旧题常用估计。"
+  },
+  {
+    "id": "b2-up-professional-med-a-32",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下不符合急性胰腺炎腹痛特点的是",
+    "options": {
+      "A": "胀痛、绞痛或刀割样痛",
+      "B": "常位于上腹中部",
+      "C": "向腰背部呈带状放射",
+      "D": "一般止痛药无效",
+      "E": "进食后疼痛可缓解"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "32",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "典型急性胰腺炎为持续性上腹痛，可向背部放射，餐后一般不会缓解。",
+      "transfer": "联合腹痛特征、胰酶和影像判断，腹膜刺激征明显时也要排查其他急腹症。"
+    },
+    "topic": "pancreatitis"
+  },
+  {
+    "id": "b2-up-professional-med-a-33",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "硫糖铝治疗消化性溃疡的作用机制是",
+    "options": {
+      "A": "抑制迷走神经",
+      "B": "削弱壁细胞功能",
+      "C": "阻止组胺与 H₂ 受体结合",
+      "D": "作用于 H⁺/K⁺-ATP 酶",
+      "E": "黏附在溃疡表面，阻止胃酸侵袭"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "33",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "硫糖铝可在溃疡面形成保护层，减少胃酸、胃蛋白酶等刺激。",
+      "transfer": "可将黏膜保护剂、抑酸剂和抗酸剂按作用机制区分，并注意硫糖铝与部分药物需错开服用。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-up-professional-med-a-34",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下对溃疡性结肠炎临床表现的描述，错误的是",
+    "options": {
+      "A": "轻者可无腹痛症状",
+      "B": "腹痛有便意一疼痛一便后缓解的规律",
+      "C": "腹泻为最主要症状",
+      "D": "常伴有里急后重",
+      "E": "可出现与自身免疫相关的肠外表现"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "34",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "溃疡性结肠炎常表现为腹泻、便血、便急和里急后重，也可有肠外表现。",
+      "transfer": "持续便血或腹泻需结合粪便检验排除感染，再用内镜和病理评估。"
+    },
+    "topic": "digestive",
+    "uncertainty": "旧题选 B，但腹痛可在排便后缓解，选项描述不足以作为唯一错项。"
+  },
+  {
+    "id": "b2-up-professional-med-a-35",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，37岁。有消化性溃疡病史。中午饱餐后出现上腹剧烈疼痛，伴恶心、呕吐， 腹肌紧张，出冷汗，休克。首先应考虑的并发症是",
+    "options": {
+      "A": "癌变",
+      "B": "感染",
+      "C": "大出血",
+      "D": "急性穿孔",
+      "E": "幽门梗阻"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "35",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "溃疡病史加突发剧烈腹痛、腹肌紧张和休克，提示穿孔致腹膜炎。",
+      "transfer": "消化道大出血可休克，但呕血或黑便更典型；警惕不稳定患者需快速急诊和外科评估。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b2-up-professional-med-a-36",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，35岁。上腹部疼痛间歇性发作4 年，多出现在夜间，进食可缓解。近1周反复呕吐大量呈酸腐味的宿食，呕吐后疼痛减轻。此患者最可能的诊断是",
+    "options": {
+      "A": "胃癌",
+      "B": "慢性胃炎",
+      "C": "胃溃疡伴幽门梗阻",
+      "D": "十二指肠溃疡伴幽门梗阻",
+      "E": "溃疡癌变"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "36",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "夜间空腹痛、进食后缓解符合十二指肠溃疡模式，近来反复吐酸腐宿食提示胃排空受阻。",
+      "transfer": "胃出口梗阻需查病因并评估脱水和低氯低钾性碱中毒，不能凭疼痛节律排除肿瘤。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-up-professional-med-a-37",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "终末血尿提示病变位于",
+    "options": {
+      "A": "尿道",
+      "B": "膀胱颈以上",
+      "C": "后尿道或膀胱基底部",
+      "D": "肾脏",
+      "E": "输尿管"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34–35",
+      "number": "37",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "终末血尿传统上提示出血靠近膀胱颈、三角区或后尿道。",
+      "transfer": "尿液分段仅用于初步定位，肉眼血尿仍要按风险评估泌尿系统及肾小球病因。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b2-up-professional-med-a-38",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性肾小球肾炎最常见的临床表现为",
+    "options": {
+      "A": "少尿、水肿",
+      "B": "少尿、高血压",
+      "C": "血尿、水肿、高血压",
+      "D": "血尿、水肿、高血压、肾衰竭",
+      "E": "水肿、高血压"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "35",
+      "number": "38",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "肾小球炎性损害可产生血尿，滤过能力下降和钠水潴留引起水肿、高血压。",
+      "transfer": "见红细胞管型支持肾小球来源，同时观察尿量、肾功能和容量超负荷。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b2-up-professional-med-a-39",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "巨幼细胞贫血的典型血象特点是",
+    "options": {
+      "A": "小细胞性贫血",
+      "B": "低色素性贫血",
+      "C": "大细胞性贫血",
+      "D": "全血细胞减少",
+      "E": "网织红细胞比例增加"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "35",
+      "number": "39",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "叶酸或维生素 B₁₂ 缺乏影响 DNA 合成，常见大细胞性贫血和中性粒细胞核分叶过多。",
+      "transfer": "大细胞增多也见于肝病、饮酒、甲减等，应结合涂片和针对性检验。"
+    },
+    "topic": "anemia"
+  },
+  {
+    "id": "b2-up-professional-med-a-40",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，35 岁。反复发作四肢皮肤对称性紫斑 1 年。血红蛋白 100 g/L，白细胞 6.0 × 10⁹/L，血小板 60 × 10⁹/L。骨髓象示粒细胞及红细胞系基本正常，巨核细胞数量增多。为明确诊断首选的检查是",
+    "options": {
+      "A": "凝血酶原时间",
+      "B": "束臂试验",
+      "C": "血小板相关IgG",
+      "D": "溶血试验",
+      "E": "血小板聚集试验"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "35",
+      "number": "40",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "皮肤紫斑和低血小板提示评估免疫性血小板减少，但贫血还需寻找出血等原因。",
+      "transfer": "先复核血常规和外周血涂片以排除假性减少，再评估药物、感染及其他继发因素。"
+    },
+    "topic": "leukemia",
+    "uncertainty": "束臂试验不能确诊 ITP，血小板相关 IgG 也不是确诊首选。"
+  },
+  {
+    "id": "b2-up-professional-med-a-41",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，36岁。突然高热。体检：贫血貌， 下肢有少量出血点，余无特殊。实验室检查：外周血象全血细胞减少，网织红细胞减少，骨髓象提示骨髓增生降低。该患者最有可能的诊断是",
+    "options": {
+      "A": "急性白血病",
+      "B": "慢性白血病",
+      "C": "巨幼细胞贫血",
+      "D": "再生障碍性贫血",
+      "E": "特发性血小板减少性紫癜"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "35",
+      "number": "41",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "全血细胞减少、低网织红细胞及低增生骨髓组合支持骨髓造血衰竭，选项 D 更吻合。",
+      "transfer": "原始细胞异常支持急性白血病，必要时结合骨髓活检、流式与遗传学排除低增生型髓系疾病。"
+    },
+    "topic": "anemia",
+    "uncertainty": "参考答案为急性白血病，但低增生骨髓合并网织红细胞减少更符合再障。"
+  },
+  {
+    "id": "b2-up-professional-med-a-42",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "具有促进物质代谢及生长发育功能的激素是",
+    "options": {
+      "A": "皮质醇",
+      "B": "甲状腺激素",
+      "C": "胰岛素",
+      "D": "促肾上腺激素",
+      "E": "甲状旁腺激素"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "35",
+      "number": "42",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "甲状腺激素促进多种物质代谢、产热及组织生长，尤其对中枢神经发育重要。",
+      "transfer": "同是内分泌调节，胰岛素更直接促进葡萄糖利用与储存，甲状旁腺激素主要调节钙磷。"
+    },
+    "topic": "thyroid"
+  },
+  {
+    "id": "b2-up-professional-med-a-43",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "皮质醇增多症患者的饮食要求为",
+    "options": {
+      "A": "高蛋白、高维生素、高糖、低脂、低盐",
+      "B": "高蛋白、高维生素、低糖、高脂、低盐",
+      "C": "高蛋白、高维生素、低糖、低脂、低盐",
+      "D": "高蛋白、高维生素、低糖、低脂、高盐",
+      "E": "低蛋白、高维生素、高糖、低脂、低盐"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "35",
+      "number": "43",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "皮质醇过多可带来高血糖、肌肉蛋白分解、血压升高和骨骼风险，选项 C 最契合这些问题。",
+      "transfer": "营养干预根据血压、血糖、肾功能和骨健康个体化，并与病因治疗同时进行。"
+    },
+    "topic": "endocrine-surgery"
+  },
+  {
+    "id": "b2-up-professional-med-a-44",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "当甲状腺功能亢进症患者出现以下哪些表现时，护士应警惕甲状腺危象发生",
+    "options": {
+      "A": "高热、大汗、心动过速",
+      "B": "甲状腺弥漫性、对称性肿大",
+      "C": "情绪不稳，多言好动",
+      "D": "怕热,多汗,常有消瘦",
+      "E": "食欲亢进，大便次数增多"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "35",
+      "number": "44",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "甲亢患者出现显著高热、明显心动过速和大汗是失代偿信号。",
+      "transfer": "合并意识改变、心衰或消化道症状更应警惕危象，并查感染、手术等诱因。"
+    },
+    "topic": "thyroid"
+  },
+  {
+    "id": "b2-up-professional-med-a-45",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，35岁。甲状腺次全切除4小时后突感呼吸困难、颈部肿胀、口唇发绀。紧急处理的第一步应为",
+    "options": {
+      "A": "吸氧",
+      "B": "立即拆开颈部缝线，去除血块",
+      "C": "气管切开",
+      "D": "注射呼吸兴奋剂",
+      "E": "请麻醉医师插管"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "35",
+      "number": "45",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "术后快速颈部肿胀伴呼吸困难及发绀强烈提示压迫性血肿，需由受训团队立即启动气道与血肿急救。",
+      "transfer": "吸氧和呼救与紧急减压应同步考虑，区别于低钙引起的痉挛和喉返神经损伤。"
+    },
+    "topic": "thyroid"
+  },
+  {
+    "id": "b2-up-professional-med-a-46",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列关于系统性红斑狼疮的叙述，正确的是",
+    "options": {
+      "A": "盘状红斑狼疮可发展为系统性红斑狼疮",
+      "B": "皮肤损害仅有蝶形红斑与盘状红斑",
+      "C": "紫外线可改善皮肤症状",
+      "D": "妊娠期病情好转",
+      "E": "呼吸系统损害最常见"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "35",
+      "number": "46",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "盘状皮损可局限于皮肤，部分患者随后出现系统性狼疮。",
+      "transfer": "日晒可诱发皮肤损害，随访还应关注尿检、血细胞和关节等器官受累线索。"
+    },
+    "topic": "immune"
+  }
+]

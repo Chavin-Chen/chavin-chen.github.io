@@ -1,0 +1,440 @@
+[
+  {
+    "id": "b2-up-professional-med-a-15",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "为心力衰竭患者输液，应严格限制滴速在",
+    "options": {
+      "A": "10～19滴/min",
+      "B": "20～30滴/min",
+      "C": "31～40滴/min",
+      "D": "41～50滴/min",
+      "E": "61～70滴/min"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "15",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "参考滴速用于旧教材提醒防快速补液导致容量负荷过重。",
+      "transfer": "关注实际每小时输液量、出入量、呼吸和水肿变化，出现恶化及时复评。"
+    },
+    "topic": "acute-hf",
+    "uncertainty": "不能按统一滴速给全部心衰患者输液，应核对容量、医嘱及输液装置。"
+  },
+  {
+    "id": "b2-up-professional-med-a-16",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "风湿热的主要临床表现是",
+    "options": {
+      "A": "低热或不规则中度热",
+      "B": "乏力、纳差",
+      "C": "心肌炎、关节炎、皮肤损害、舞蹈症",
+      "D": "呼吸困难",
+      "E": "关节痛"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "16",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "风湿热典型表现包括心脏炎、关节炎、舞蹈症、环形红斑或皮下结节。",
+      "transfer": "应用 Jones 标准，结合近期 A 组链球菌感染证据、风险人群标准与超声。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b2-up-professional-med-a-17",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "二尖瓣狭窄最常见的早期症状是",
+    "options": {
+      "A": "呼吸困难",
+      "B": "咳嗽、咯血",
+      "C": "咳粉红色泡沫样痰",
+      "D": "肝淤血",
+      "E": "声音嘶哑"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "17",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "二尖瓣狭窄使左房压和肺静脉压升高，早期常见劳力性气促。",
+      "transfer": "与左心衰表型相似，联系瓣膜杂音、房颤及超声检查。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b2-up-professional-med-a-18",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "应用硝酸甘油缓解心绞痛，正确的护理是",
+    "options": {
+      "A": "药物用温开水送服",
+      "B": "药物置口中,立即咽下",
+      "C": "避免舌下含服，药物被唾液溶解会使吸收减少",
+      "D": "含药时宜平卧以防低血压",
+      "E": "观察头晕、血压偏高表现"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "18",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "舌下给药起效较快，通常让患者坐下或取安全体位并观察血压。",
+      "transfer": "排查低血压及近期有关用药等禁忌，持续或新发胸痛按急症流程评估。"
+    },
+    "topic": "coronary",
+    "uncertainty": "重点在避免站立及低血压，平卧并非所有患者唯一合适体位。"
+  },
+  {
+    "id": "b2-up-professional-med-a-19",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列降压药物在治疗过程中常易引起干咳症状的是",
+    "options": {
+      "A": "美托洛尔",
+      "B": "维拉帕米",
+      "C": "尼群地平",
+      "D": "厄贝沙坦",
+      "E": "卡托普利"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "19",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "卡托普利为 ACE 抑制剂，可减少缓激肽降解，从而出现持续干咳。",
+      "transfer": "药物性咳嗽需和呼吸系统疾病及心衰鉴别，药物调整由临床评估决定。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-professional-med-a-20",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "治疗高血压危象，首选药物是",
+    "options": {
+      "A": "美托洛尔",
+      "B": "利血平",
+      "C": "硝普钠",
+      "D": "硝酸甘油",
+      "E": "哌唑嗪"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "20",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "高血压急症需要在监护下使用可滴定降压药，血压下降的速度和目标依病情调整。",
+      "transfer": "区分主动脉疾病、脑卒中、急性冠脉综合征和肺水肿等不同路径。"
+    },
+    "topic": "circulation",
+    "uncertainty": "硝普钠不是所有高血压急症的一线药，须根据受累器官选择。"
+  },
+  {
+    "id": "b2-up-professional-med-a-21",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下关于急性心肌梗死患者应用极化液疗法，正确的是",
+    "options": {
+      "A": "氯化钾1.5g+10%GS500 mL",
+      "B": "胰岛素10U+10%GS500 mL",
+      "C": "氯化钾5g+胰岛素4U+10%GS500 mL",
+      "D": "氯化钾3g+胰岛素8U+10%GS500 mL",
+      "E": "氯化钾5g+硫酸镁5g+胰岛素10U+10% GS 500 mL"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "21",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "葡萄糖、胰岛素和钾合用曾用于研究心肌代谢支持，现行急性心肌梗死以规范再灌注及相应治疗为核心。",
+      "transfer": "对旧题方剂只辨认历史考点；护理观察聚焦缺血、心律、循环及出血风险。"
+    },
+    "topic": "coronary",
+    "uncertainty": "极化液是旧题疗法，不能照题中配方处理心肌梗死。"
+  },
+  {
+    "id": "b2-up-professional-med-a-22",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "长期血压增高容易引起损害的器官是",
+    "options": {
+      "A": "心、脑、肾",
+      "B": "心、脑、肺",
+      "C": "心、肝、肾",
+      "D": "脑、肾、肝",
+      "E": "肝、肾、肺"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "22",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "持续高血压可造成心室负荷增加、脑血管损害及肾小动脉损伤。",
+      "transfer": "长期管理结合血压、肾功能、尿蛋白及心脑血管风险监测。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-professional-med-a-23",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "接受降压药物治疗的高血压患者，起床时晕倒，片刻后清醒。首先考虑是",
+    "options": {
+      "A": "心源性休克",
+      "B": "高血压危象",
+      "C": "高血压脑病",
+      "D": "急性左心衰竭",
+      "E": "直立性低血压"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "23",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "降压治疗中从卧位突然起身后短暂晕厥，支持体位性低血压。",
+      "transfer": "复核体位血压、药物与容量状态，并排查心律异常等其他晕厥原因。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-professional-med-a-24",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，40岁。近日出现明显头痛、烦躁、 心悸、多汗、呕吐、面色苍白、视物模糊，测血压264/126 mmHg。其最可能的诊断是",
+    "options": {
+      "A": "高血压脑病",
+      "B": "高血压危象",
+      "C": "恶性高血压",
+      "D": "高血压Ⅱ期",
+      "E": "高血压Ⅲ期"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "24",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "极重血压升高伴视物模糊、呕吐和烦躁等需要紧急评估脑、心、肾与眼等器官受损。",
+      "transfer": "根据靶器官损害与病情选择监护和降压方案，不能直接以数值划分急症。"
+    },
+    "topic": "circulation",
+    "uncertainty": "仅凭血压和症状不足以确认急性靶器官损伤，需进一步区分高血压急症。"
+  },
+  {
+    "id": "b2-up-professional-med-a-25",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于自身免疫性胃炎,正确的是",
+    "options": {
+      "A": "病变部位在胃窦部",
+      "B": "在我国发病率较高",
+      "C": "相当于以往命名的B型胃炎",
+      "D": "可出现恶性贫血",
+      "E": "主要原因是幽门螺杆菌感染"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "25",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "自身免疫性胃炎累及胃体和胃底，壁细胞受损后胃酸和内因子减少，晚期可出现维生素 B₁₂ 缺乏性恶性贫血。",
+      "transfer": "合并贫血时同时关注铁和 B₁₂，铁缺乏可在大细胞性贫血之前出现。"
+    },
+    "topic": "atrophic-gastritis"
+  },
+  {
+    "id": "b2-up-professional-med-a-26",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "消化性溃疡最常见的并发症是",
+    "options": {
+      "A": "穿孔",
+      "B": "出血",
+      "C": "幽门梗阻",
+      "D": "感染",
+      "E": "癌变"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "26",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "溃疡侵蚀血管可致呕血、黑便，是常见并发症。",
+      "transfer": "突发刀割样腹痛和腹膜刺激征指向穿孔，反复吐宿食则提示胃出口梗阻。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-up-professional-med-a-27",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "胃溃疡患者典型的疼痛节律是",
+    "options": {
+      "A": "疼痛—进食—缓解",
+      "B": "进食—疼痛—缓解",
+      "C": "疼痛—禁食—疼痛",
+      "D": "疼痛—便意—便后缓解",
+      "E": "便意—疼痛—便后缓解"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "27",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "经典胃溃疡疼痛常于进餐后出现，随后缓解。",
+      "transfer": "十二指肠溃疡可有空腹痛或夜间痛，症状节律只能提示，不能替代胃镜或病因评估。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-up-professional-med-a-28",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列选项中抑制胃酸分泌最强的药物是",
+    "options": {
+      "A": "碳酸氢铝",
+      "B": "西咪替丁",
+      "C": "奥美拉唑",
+      "D": "硫糖铝",
+      "E": "枸橼酸铋钾"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "28",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "奥美拉唑为质子泵抑制剂，直接抑制壁细胞 H⁺/K⁺-ATP 酶，选项中抑酸作用最强。",
+      "transfer": "西咪替丁阻断 H₂ 受体，硫糖铝主要保护黏膜，铋剂也不以强抑酸为主要作用。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-up-professional-med-a-29",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肝硬化患者由于肝功能减退出现的症状不包括",
+    "options": {
+      "A": "全身症状",
+      "B": "消化道症状",
+      "C": "出血倾向和贫血",
+      "D": "意识障碍",
+      "E": "内分泌失调"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "29",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "出血倾向、贫血和内分泌异常可随慢性肝功能减退出现，明显意识障碍需另评估肝性脑病。",
+      "transfer": "肝硬化者新发嗜睡或定向力改变时，还应评估出血、感染、药物和代谢异常。"
+    },
+    "topic": "hepatic-encephalopathy",
+    "uncertainty": "旧题将意识障碍单列为并发症，肝功能减退也能导致肝性脑病。"
+  },
+  {
+    "id": "b2-up-professional-med-a-30",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于门静脉高压侧支循环的是",
+    "options": {
+      "A": "食管-胃底静脉曲张",
+      "B": "腹壁静脉曲张",
+      "C": "脐周静脉曲张",
+      "D": "痔静脉曲张",
+      "E": "下肢静脉曲张"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "34",
+      "number": "30",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "食管胃底、腹壁、脐周和部分直肠静脉是门体交通的部位，下肢静脉曲张常与静脉瓣功能异常有关。",
+      "transfer": "注意肛门痔和门静脉高压相关直肠静脉曲张是两种病变，判断出血来源需进一步检查。"
+    },
+    "topic": "hepatobiliary"
+  }
+]

@@ -1,0 +1,438 @@
+[
+  {
+    "id": "b2-up-professional-community-a-3",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "发展社区卫生服务的必要性，主要在于",
+    "options": {
+      "A": "大型医院不能满足人们的就医需要，社区是小型医院",
+      "B": "社区主要为满足儿童保健的需要",
+      "C": "疾病谱为肝炎、结核等传染病",
+      "D": "疾病谱转为心血管病、恶性肿瘤等慢性病",
+      "E": "主要满足生病患者和家属的需要"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "3",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "慢性非传染性疾病负担增加后，风险干预、长期随访和康复需要在居民日常生活环境持续开展。传染病预防也仍是基层服务的一部分。",
+      "transfer": "卒中患者出院后，可把院内的康复目标和危险因素管理交给基层团队跟踪，发现新发神经症状则及时转诊。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-4",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区卫生服务的重点对象不包括",
+    "options": {
+      "A": "青年女性",
+      "B": "老年人",
+      "C": "残疾人",
+      "D": "儿童",
+      "E": "精神病患者"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "4",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "儿童、老年人、残疾人和有精神卫生服务需求的人群存在相应的重点管理或支持需求。青年女性单按年龄和性别通常不作为这里的独立分类。",
+      "transfer": "做社区需求评估时，同时考虑常规服务人群和特定健康风险，例如在育龄女性中提供围孕期咨询。"
+    },
+    "topic": "community-care",
+    "uncertainty": "题目针对常见重点服务人群分类，青年女性因妊娠或其他健康需求也可能成为重点服务对象。"
+  },
+  {
+    "id": "b2-up-professional-community-a-5",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区卫生服务的主要目的是",
+    "options": {
+      "A": "预防疾病",
+      "B": "治疗疾病",
+      "C": "健康教育",
+      "D": "康复保健",
+      "E": "促进健康和预防疾病"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "5",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "促进健康和预防疾病共同概括了社区卫生服务的主要目标。治疗、康复和健康教育分别帮助实现其中的部分目标。",
+      "transfer": "疫苗接种主要减少感染风险，步行小组和改造步行环境还能提升活动水平和长期健康。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-6",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区护士作为社区居民的健康监护人，所扮演的角色是",
+    "options": {
+      "A": "护理提供者",
+      "B": "咨询者",
+      "C": "教育者",
+      "D": "卫生服务协调者",
+      "E": "管理者"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "6",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "健康监护包括直接评估、随访、提供护理并识别异常，对应护理提供者的角色。咨询、健康教育和协调是同一护士在不同任务中的角色。",
+      "transfer": "家访中观察伤口和换药是直接护理，替患者联络转诊机构是服务协调，示范居家换药则是健康教育。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-7",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区护士需要加强法律意识，要培养的能力是",
+    "options": {
+      "A": "独立判断、解决问题的能力",
+      "B": "人际交往与沟通能力",
+      "C": "预见能力",
+      "D": "组织、管理能力",
+      "E": "自我防护能力"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "7",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "题干将法律意识与自我防护能力相联系，具体表现在明确执业范围、遵循操作规程、保护隐私和如实记录。",
+      "transfer": "家访前取得同意，评估独自上门风险；访视中发现超出护理权限的问题，可按流程报告或转介并留存记录。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b2-up-professional-community-a-8",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "在社区护理的形成与发展过程中，地段护理阶段的主要护理内容是",
+    "options": {
+      "A": "促进健康",
+      "B": "康复护理",
+      "C": "疾病护理",
+      "D": "疾病预防",
+      "E": "自我护理"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "8",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "早期地段护理以辖区内病人的居家访视和疾病护理为主要工作，也会指导家属照护。后来服务逐渐扩展到人群预防和健康促进。",
+      "transfer": "题干出现居家照护病人时可联想地段护理；出现大范围风险调查、社区环境改善时则联想面向人群的公共卫生护理。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-9",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区预防保健服务的重点人群是",
+    "options": {
+      "A": "妇女、青少年、老年人",
+      "B": "儿童、青少年、老年人",
+      "C": "青少年、更年期妇女、老年人",
+      "D": "儿童、妇女、老年人",
+      "E": "儿童、更年期妇女、老年人"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "9",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "儿童、妇女和老年人是传统社区预防保健的重点人群，分别常见儿童生长发育、孕产期保健和老年健康管理需求。",
+      "transfer": "制定服务计划时，可按生命阶段安排儿童体检、孕产随访和老年风险评估，并按辖区实际再纳入其他需要重点支持的人群。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-10",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于社区护士职责范围的是",
+    "options": {
+      "A": "初级诊疗服务",
+      "B": "护理服务",
+      "C": "提供信息与资源",
+      "D": "开展护理科研",
+      "E": "维持健康的环境"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "10",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "初级诊疗中的独立医疗诊断、处方属于相应执业人员的职责。社区护士提供护理、健康指导和资源转介，也参与基层团队协作。",
+      "transfer": "居民因胸痛来访时，护士先做紧急评估、测量生命体征并启动相应转诊流程，病因诊断由有相应资质的人员完成。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b2-up-professional-community-a-11",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区评估中收集资料的方法不适当的是",
+    "options": {
+      "A": "实地考察",
+      "B": "问卷调查",
+      "C": "文献查阅",
+      "D": "重要人物访谈",
+      "E": "板报宣传"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "11",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "实地考察、问卷、查阅已有资料和访谈能系统取得信息。板报的主要用途是传播内容，本身没有系统的数据回收环节。",
+      "transfer": "可先用问卷了解居民的接种顾虑，再用板报回应常见问题，并用接种记录或随访调查评价效果。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-up-professional-community-a-12",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于行为与生活方式引起疾病的原因不包括",
+    "options": {
+      "A": "饮食",
+      "B": "睡眠",
+      "C": "风俗",
+      "D": "运动",
+      "E": "遗传"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "12",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "饮食、睡眠、运动和风俗相关习惯属于行为与生活方式因素，遗传属于不同类别的生物学风险因素。两类因素可共同作用。",
+      "transfer": "有糖尿病家族史时，可通过筛查跟踪基础风险，同时支持规律运动、膳食调整等可改变的行为。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b2-up-professional-community-a-13",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "健康教育时的人际沟通和谈话技巧包括",
+    "options": {
+      "A": "不要重复",
+      "B": "尽量使问题详细、复杂",
+      "C": "启发思维",
+      "D": "尽量用简单通俗的语言",
+      "E": "尽量使用医学术语"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "83",
+      "number": "13",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "通俗、具体的说法可以降低理解负担，复杂问题和专业术语容易妨碍沟通。开放式提问也能促进对话。",
+      "transfer": "教患者读药签时，先把服用方法说明白，再请患者用自己的话复述，按复述结果补讲。"
+    },
+    "topic": "health-communication",
+    "uncertainty": "启发思维也可用于健康教育。题目给出的单选参考答案强调通俗表达。"
+  },
+  {
+    "id": "b2-up-professional-community-a-14",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "健康促进的领域不包括",
+    "options": {
+      "A": "建立促进健康的公共政策",
+      "B": "创造支持的环境",
+      "C": "加强社区行动",
+      "D": "发展医护技能",
+      "E": "调整卫生服务方向"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "14",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "健康促进的五个行动领域包括公共政策、支持性环境、社区行动、个人技能，以及调整卫生服务方向。面向个人的技能发展不限于医护人员。",
+      "transfer": "让居民学会看营养标签属于发展个人技能；让服务机构调整流程以提供预防咨询属于调整卫生服务方向。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b2-up-professional-community-a-15",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于健康促进的任务不包括",
+    "options": {
+      "A": "制定健康公共政策",
+      "B": "强化家庭行动",
+      "C": "创造支持性环境",
+      "D": "发展个人技能",
+      "E": "调整卫生服务方向"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "15",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "五个行动领域中的群体参与表述是加强社区行动。家庭可以参与具体项目，强化家庭行动本身不属于五项的并列名称。",
+      "transfer": "家庭参与无烟活动时，家庭约定是实施措施；居民、学校和社区组织共同决策并推进项目则属于社区行动。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b2-up-professional-community-a-16",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于健康促进的任务，主要需要强化的是",
+    "options": {
+      "A": "政策行动",
+      "B": "家庭行动",
+      "C": "个人行动",
+      "D": "社区行动",
+      "E": "社会行动"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "16",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "加强社区行动强调居民和基层组织参与决策、设定优先问题并共同采取行动。",
+      "transfer": "居民协商改善老人容易跌倒的路段，随后共同推动修复照明和地面，体现社区行动。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b2-up-professional-community-a-17",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "健康促进的重点是",
+    "options": {
+      "A": "社区",
+      "B": "个人",
+      "C": "家庭",
+      "D": "社会",
+      "E": "国家"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "17",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "社区便于协调居民、服务机构和基层组织，也方便观察健康活动覆盖了哪些人和群体。",
+      "transfer": "针对青少年控烟，可同时安排社区咨询、学校参与和无烟公共场所管理，形成不同层面相互配合的方案。"
+    },
+    "topic": "health-settings",
+    "uncertainty": "社区是重要实施场所。健康促进还涵盖学校、工作场所和公共政策等层面。"
+  },
+  {
+    "id": "b2-up-professional-community-a-18",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "语言性健康教育不包括",
+    "options": {
+      "A": "交谈",
+      "B": "健康咨询",
+      "C": "小组讨论",
+      "D": "同伴教育",
+      "E": "卫生专栏"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "84",
+      "number": "18",
+      "answerPage": "92"
+    },
+    "analysis": {
+      "reason": "交谈、咨询、小组讨论和同伴教育通常依靠面对面的口语互动。卫生专栏以文字或图片传播。",
+      "transfer": "教胰岛素注射可用面对面讨论和回示确认技能，用图文专栏帮助居民回顾步骤。"
+    },
+    "topic": "health-communication",
+    "uncertainty": "本题的“语言性”按口头交流分类，卫生专栏虽然也使用文字，仍归入书面传播。"
+  }
+]

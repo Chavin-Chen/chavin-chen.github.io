@@ -1,0 +1,457 @@
+[
+  {
+    "id": "b2-up-professional-ped-case-114",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "以下护理措施不正确的是",
+    "options": {
+      "A": "减少活动，避免哭闹",
+      "B": "保持呼吸道通畅",
+      "C": "密切观察体温变化，超过38.5℃时给予物理降温",
+      "D": "补充足量的水分和营养",
+      "E": "若患儿烦躁，遵医嘱使用氯丙嗪"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "114",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "上气道梗阻患儿用镇静药可能抑制呼吸并掩盖恶化，氯丙嗪不是常规护理措施。",
+      "transfer": "减少激惹并密切看呼吸，按严重程度启动气道支持和适当药物治疗。"
+    },
+    "topic": "airways",
+    "case": "患儿女，11 个月。发热 3 天，伴声音嘶哑、犬吠样咳嗽、喉鸣及吸气性呼吸困难，烦躁不安，口周发绀。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-115",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "出现上述临床表现的原因是",
+    "options": {
+      "A": "上呼吸道感染加重",
+      "B": "急性心力衰竭加重",
+      "C": "室间隔缺损的表现",
+      "D": "强心苷中毒反应",
+      "E": "胃肠道感染"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "115",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "服用地高辛又使用另一强心苷后出现胃肠症状和视物模糊，符合强心苷毒性线索。",
+      "transfer": "及时查心电图、肾功能、电解质并核对全部用药，警惕缓慢或快速心律失常。"
+    },
+    "topic": "acute-hf",
+    "case": "患儿男，4 岁，体重 10 kg，身高 85 cm。确诊室间隔缺损，长期服用地高辛。上呼吸道感染诱发心力衰竭，遵医嘱应用抗生素和毛花苷 C，之后出现恶心、呕吐和视物模糊。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-116",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "导致患儿生长发育落后的主要原因是",
+    "options": {
+      "A": "体循环血流量增多，肺循环血流量减少",
+      "B": "体循环血流量减少，肺循环血流量增多",
+      "C": "体循环血流量减少，肺循环血流量减少",
+      "D": "左向右分流存在",
+      "E": "体循环、肺循环血流量无变化"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "116",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "较大室间隔缺损的左向右分流可造成肺血流过多、心脏负荷增加，影响有效营养摄入与生长。",
+      "transfer": "评估进食疲劳、体重变化和反复感染，治疗还需结合超声及心衰严重度。"
+    },
+    "topic": "child-cardiac",
+    "case": "患儿男，4 岁，体重 10 kg，身高 85 cm。确诊室间隔缺损，长期服用地高辛。上呼吸道感染诱发心力衰竭，遵医嘱应用抗生素和毛花苷 C，之后出现恶心、呕吐和视物模糊。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-117",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "此时应采取的措施是",
+    "options": {
+      "A": "调慢输液速度",
+      "B": "禁食",
+      "C": "给患儿吸入乙醇湿化的氧气",
+      "D": "密切观察心率变化",
+      "E": "暂停使用强心苷并通知医生"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "117",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "疑强心苷中毒应暂停继续给药并通知团队，同时评估心率、心律和循环。",
+      "transfer": "留意合用药、肾功能、钾镁和采血时点；重症按中毒急救流程考虑特异治疗。"
+    },
+    "topic": "acute-hf",
+    "case": "患儿男，4 岁，体重 10 kg，身高 85 cm。确诊室间隔缺损，长期服用地高辛。上呼吸道感染诱发心力衰竭，遵医嘱应用抗生素和毛花苷 C，之后出现恶心、呕吐和视物模糊。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-118",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "护士应建议家长",
+    "options": {
+      "A": "尽早食用配方乳",
+      "B": "满月后可添加蛋黄",
+      "C": "避免出门通风",
+      "D": "补充维生素D",
+      "E": "尽早补充鱼油"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "118",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "早产母乳喂养儿应评估维生素 D 补充需求，减少缺乏相关骨代谢问题。",
+      "transfer": "剂量与起始时间依据胎龄、出生体重、强化母乳或配方奶及当地早产儿指南。"
+    },
+    "topic": "child-feeding",
+    "case": "男婴，孕 35 周出生，现出生 2 周，母乳喂养。家长为预防佝偻病来院咨询。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-119",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "若患儿诊断为佝偻病初期，可出现的症状是",
+    "options": {
+      "A": "方颅",
+      "B": "乒乓头",
+      "C": "鸡胸",
+      "D": "肋骨串珠",
+      "E": "易激惹、多汗、夜惊"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "119",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "旧题将这些变化视为早期线索，诊断仍要结合营养摄入、生长、理化指标与影像。",
+      "transfer": "区分骨骼活动期表现和单纯不安，不凭夜汗自行加量用药。"
+    },
+    "topic": "child-feeding",
+    "uncertainty": "易激惹、多汗、夜惊不具有诊断特异性。",
+    "case": "男婴，孕 35 周出生，现出生 2 周，母乳喂养。家长为预防佝偻病来院咨询。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-120",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "若患儿诊断为佝偻病活动期，其长骨X线检查可显示",
+    "options": {
+      "A": "钙化带稍模糊",
+      "B": "钙化带消失",
+      "C": "骨密度增厚",
+      "D": "骨骺软骨盘变窄",
+      "E": "骨皮质变厚"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "120",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "活动期佝偻病可见临时钙化带模糊或消失，同时出现干骺端杯口样改变等。",
+      "transfer": "结合碱性磷酸酶、钙磷及病因评估，愈合期可重新见矿化带。"
+    },
+    "topic": "child-feeding",
+    "case": "男婴，孕 35 周出生，现出生 2 周，母乳喂养。家长为预防佝偻病来院咨询。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-121",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "该女童的年龄大概是",
+    "options": {
+      "A": "6个月",
+      "B": "9个月",
+      "C": "12个月",
+      "D": "15个月",
+      "E": "18个月"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "121",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "独立站立、能称呼熟悉事物并结合体重、头围，最接近周岁。",
+      "transfer": "里程碑存在个体范围，发育年龄以多个领域综合评估。"
+    },
+    "topic": "child-growth",
+    "case": "女童，体重 9 kg，头围 45 cm，能独立站立，可叫出物品名字，对人和事有喜憎之分。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-122",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "该女童的身高约是",
+    "options": {
+      "A": "65cm",
+      "B": "75cm",
+      "C": "85cm",
+      "D": "95cm",
+      "E": "100cm"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "122",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "约 12 月龄身长 75 cm 是典型教材估计。",
+      "transfer": "实际身长受性别、遗传和孕周影响，用实测及生长曲线评估。"
+    },
+    "topic": "child-growth",
+    "case": "女童，体重 9 kg，头围 45 cm，能独立站立，可叫出物品名字，对人和事有喜憎之分。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-123",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "该女童的胸围是",
+    "options": {
+      "A": "33cm",
+      "B": "35cm",
+      "C": "40cm",
+      "D": "45cm",
+      "E": "50cm"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "123",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "传统估算约 1 岁时胸围可与头围相近，题中头围 45 cm，故选 45 cm。",
+      "transfer": "胸围需实际测量，不能依头围数值判断呼吸或营养疾病。"
+    },
+    "topic": "child-growth",
+    "case": "女童，体重 9 kg，头围 45 cm，能独立站立，可叫出物品名字，对人和事有喜憎之分。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-124",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "该女童腕部的骨化中心不少于",
+    "options": {
+      "A": "1块",
+      "B": "2块",
+      "C": "3块",
+      "D": "4块",
+      "E": "5块"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "124",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "头状骨和钩骨通常较早出现，旧题据此作大致估计。",
+      "transfer": "临床在有指征时用标准骨龄方法读片，联系性别、年龄和生长趋势。"
+    },
+    "topic": "child-growth",
+    "uncertainty": "腕骨骨化时间可有个体差异，不能用周岁固定骨化中心数量诊断。",
+    "case": "女童，体重 9 kg，头围 45 cm，能独立站立，可叫出物品名字，对人和事有喜憎之分。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-125",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "该患儿腹泻的病原体最可能是",
+    "options": {
+      "A": "大肠埃希菌",
+      "B": "轮状病毒",
+      "C": "白念珠菌",
+      "D": "痢疾杆菌",
+      "E": "金黄色葡萄球菌"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80",
+      "number": "125",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "病毒性胃肠炎常以水样便、呕吐为主，轮状病毒是可能病因之一。",
+      "transfer": "首先识别脱水、电解质异常和需做病原检测的情形，不能凭推断延误补液。"
+    },
+    "topic": "child-diarrhea",
+    "uncertainty": "蛋花样便和呕吐可见于轮状病毒，但不能仅凭大便外观确定病原。",
+    "case": "患儿女，13 个月。呕吐、腹泻 3 日入院。每日排蛋花样便 8～10 次，无腥臭，呕吐 4～5 次，尿量少、眼泪少，血清钠 125 mmol/L。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-126",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "该患儿由于腹泻出现了",
+    "options": {
+      "A": "无异常",
+      "B": "轻度脱水",
+      "C": "中度脱水",
+      "D": "重度脱水",
+      "E": "轻度至中度脱水"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80–81",
+      "number": "126",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "尿少、眼泪少可见于临床脱水，血钠 125 mmol/L 表明还伴低钠。",
+      "transfer": "区分容量丢失的严重度和脱水的张力类型，有神经症状时应迅速复测电解质。"
+    },
+    "topic": "child-diarrhea",
+    "uncertainty": "题面支持脱水，程度仍需结合精神、循环及体重变化评估。",
+    "case": "患儿女，13 个月。呕吐、腹泻 3 日入院。每日排蛋花样便 8～10 次，无腥臭，呕吐 4～5 次，尿量少、眼泪少，血清钠 125 mmol/L。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-127",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "对该患儿第1天的补液方案是",
+    "options": {
+      "A": "口服补液盐",
+      "B": "静脉滴注2/3张含钠液120～150 mL/kg",
+      "C": "静脉滴注1/3张含钠液120～150 mL/kg",
+      "D": "静脉滴注2/3张含钠液150～180 mL/kg",
+      "E": "静脉滴注1/3张含钠液150～180 mL/kg"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80–81",
+      "number": "127",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "能耐受时通常考虑口服补液，需静脉治疗时按休克、血钠和持续丢失制定方案。",
+      "transfer": "核对体重、灌注、血糖和电解质趋势，监测纠正速度及液体过负荷。"
+    },
+    "topic": "child-diarrhea",
+    "uncertainty": "固定液量和 2/3 张含钠液是旧题写法，低钠患儿补液需个体化。",
+    "case": "患儿女，13 个月。呕吐、腹泻 3 日入院。每日排蛋花样便 8～10 次，无腥臭，呕吐 4～5 次，尿量少、眼泪少，血清钠 125 mmol/L。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-128",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "若患儿血气分析提示HCO₃⁻ 15 mmol/L，提示该患儿出现了",
+    "options": {
+      "A": "轻度代谢性酸中毒",
+      "B": "轻度代谢性碱中毒",
+      "C": "中度代谢性酸中毒",
+      "D": "中度代谢性碱中毒",
+      "E": "重度代谢性酸中毒"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80–81",
+      "number": "128",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "腹泻可丢失碱性液体；低碳酸氢根仍要结合 pH 和二氧化碳判断。",
+      "transfer": "用阴离子间隙和代偿方向区分单一失衡与合并休克等情况。"
+    },
+    "topic": "water-balance",
+    "uncertainty": "碳酸氢根 15 mmol/L 支持代谢性酸中毒线索，单值不足以可靠分级。",
+    "case": "患儿女，13 个月。呕吐、腹泻 3 日入院。每日排蛋花样便 8～10 次，无腥臭，呕吐 4～5 次，尿量少、眼泪少，血清钠 125 mmol/L。"
+  },
+  {
+    "id": "b2-up-professional-ped-case-129",
+    "book": "专业知识",
+    "chapter": "儿科护理学",
+    "type": "A3/A4 型题",
+    "stem": "液体治疗后，该患儿脱水、代谢性酸中毒症状好转，第3天突然发生惊厥，最可能的原因是",
+    "options": {
+      "A": "低血钾",
+      "B": "低钠血症",
+      "C": "低钙血症",
+      "D": "低血糖",
+      "E": "高钠血症"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "80–81",
+      "number": "129",
+      "answerPage": "82"
+    },
+    "analysis": {
+      "reason": "pH 变化可降低游离钙，可能诱发惊厥或搐搦。",
+      "transfer": "先处理气道及惊厥，并尽快测床旁血糖、钠和离子钙，避免先入为主。"
+    },
+    "topic": "water-balance",
+    "uncertainty": "酸中毒纠正后可出现低钙症状，但再次惊厥也要急查血糖和血钠。",
+    "case": "患儿女，13 个月。呕吐、腹泻 3 日入院。每日排蛋花样便 8～10 次，无腥臭，呕吐 4～5 次，尿量少、眼泪少，血清钠 125 mmol/L。"
+  }
+]

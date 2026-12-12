@@ -1,0 +1,450 @@
+[
+  {
+    "id": "b1-professional-ob-a-19",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "均小骨盆径线的特点是",
+    "options": {
+      "A": "每条径线小于正常值的0.5cm",
+      "B": "每条径线小于正常值的1cm",
+      "C": "每条径线小于正常值的1.5cm",
+      "D": "每条径线小于正常值的2cm",
+      "E": "每条径线小于正常值的0.1cm"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "25–26",
+      "answerPage": "26",
+      "number": "19"
+    },
+    "analysis": {
+      "reason": "均小骨盆的传统描述是骨盆形态相对正常但各径线普遍减小。",
+      "transfer": "评价能否经阴道分娩还要结合胎儿大小、方位、产程以及实际母胎状态。"
+    },
+    "topic": "ob-labor",
+    "uncertainty": "骨盆径线界值依测量方法及人群而变，减小 2 cm 是传统教材定义。"
+  },
+  {
+    "id": "b1-professional-ob-a-20",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列可以试产的情况是",
+    "options": {
+      "A": "头位，骨盆入口狭窄(相对性）",
+      "B": "头位，骨盆出口狭窄(相对性）",
+      "C": "横位，骨盆入口狭窄（相对性）",
+      "D": "臀位，骨盆入口狭窄(相对性）",
+      "E": "臀位，骨盆出口狭窄（相对性）"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "20"
+    },
+    "analysis": {
+      "reason": "题设将头位且入口相对狭窄视为可在合适条件下试产的选项。需要连续观察产程与母胎状况。",
+      "transfer": "相对狭窄与明确梗阻不同。胎儿无下降、监护异常或其他危险迹象时及时复评。"
+    },
+    "topic": "ob-labor",
+    "uncertainty": "相对狭窄能否试产需个体化，头位并不自动满足条件。"
+  },
+  {
+    "id": "b1-professional-ob-a-21",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于重型胎盘早剥的描述，正确的是",
+    "options": {
+      "A": "多见于重度妊娠高血压综合征孕妇",
+      "B": "以外出血为主",
+      "C": "阴道出血量与贫血程度成正比",
+      "D": "出现无痛性无原因性阴道出血",
+      "E": "胎盘剥离面超过胎盘的1/5"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "21"
+    },
+    "analysis": {
+      "reason": "妊娠期高血压疾病是胎盘早剥的风险因素。重型可表现为腹痛、隐性失血和胎儿异常，外出血量不反映全部失血。",
+      "transfer": "区分胎盘早剥、前置胎盘和子宫破裂，按母胎紧急状态判断，不能以单一剥离面积教条分型。"
+    },
+    "topic": "ob-bleeding"
+  },
+  {
+    "id": "b1-professional-ob-a-22",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于完全性子宫破裂的描述，正确的是",
+    "options": {
+      "A": "子宫肌层全部或部分破裂，浆膜层尚未穿破",
+      "B": "胎心音正常",
+      "C": "病理性缩复环上升",
+      "D": "子宫出现强直性收缩",
+      "E": "产妇突然感到宫缩停止"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "22"
+    },
+    "analysis": {
+      "reason": "完全性子宫破裂可出现突然剧痛、宫缩改变或停止、胎心异常和循环恶化。",
+      "transfer": "病理性缩复环与分娩受阻可提示破裂风险，已完全破裂时常见母胎状态突变。"
+    },
+    "topic": "ob-bleeding",
+    "also": {
+      "source": {
+        "file": "题库2/上册.pdf",
+        "pages": "60",
+        "number": "13",
+        "answerPage": "71"
+      },
+      "answer": "E"
+    }
+  },
+  {
+    "id": "b1-professional-ob-a-23",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不是产褥感染表现的是",
+    "options": {
+      "A": "产后10天，恶露多且臭",
+      "B": "高热、头痛",
+      "C": "子宫有压痛",
+      "D": "产后宫缩痛",
+      "E": "产后10天阴道排出大量小块肉样物"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "23"
+    },
+    "analysis": {
+      "reason": "产后正常子宫收缩可引发短暂宫缩痛，尤其哺乳时。发热、子宫明显压痛或恶露恶臭更支持感染。",
+      "transfer": "同时考虑恶露异常、胎盘组织残留、伤口、乳房及尿路等病因。"
+    },
+    "topic": "ob-postpartum",
+    "uncertainty": "排出肉样组织常提示残留或其他异常，不能单凭这一项确认感染。"
+  },
+  {
+    "id": "b1-professional-ob-a-24",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "初产妇，30岁。顺产后第4天，下列表现异常的是",
+    "options": {
+      "A": "体温36.8℃",
+      "B": "分泌的乳汁减少",
+      "C": "多汗",
+      "D": "哺乳时有轻微宫缩痛",
+      "E": "子宫底平脐"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "24"
+    },
+    "analysis": {
+      "reason": "顺产后第 4 天宫底通常已下降，若仍平脐需评估膀胱充盈、子宫复旧及阴道出血。",
+      "transfer": "按连续宫底高度和恶露变化判断。泌乳量受含接方式、乳汁排出和喂养情况影响。"
+    },
+    "topic": "ob-postpartum"
+  },
+  {
+    "id": "b1-professional-ob-a-25",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列需要进行遗传咨询的是",
+    "options": {
+      "A": "亲属中生过先天畸形孩子的待婚青年",
+      "B": "得过肝炎的夫妇",
+      "C": "父母中有残疾的待婚青年",
+      "D": "得过乙型脑炎的夫妇",
+      "E": "住在缺碘地区的夫妇"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "25"
+    },
+    "analysis": {
+      "reason": "家族内出现先天异常的病史是咨询线索，可通过家系资料评估是否需要遗传检测。",
+      "transfer": "先明确异常类型、亲缘关系和已知病因，只有发育异常或残疾的名称不足以确定遗传风险。"
+    },
+    "topic": "genetics"
+  },
+  {
+    "id": "b1-professional-ob-a-26",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "首次产前检查的必查项目不包括",
+    "options": {
+      "A": "血常规",
+      "B": "尿常规",
+      "C": "肝、肾功能",
+      "D": "NST检查",
+      "E": "空腹血糖"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "26"
+    },
+    "analysis": {
+      "reason": "NST 根据胎龄和母胎指征开展，通常不是首次产检中所有孕妇的必查项目。",
+      "transfer": "基础产检先核实孕周、既往风险和常规检查。胎儿监护的时间及方式依据妊娠阶段选择。"
+    },
+    "topic": "ob-prenatal"
+  },
+  {
+    "id": "b1-professional-ob-a-27",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "产妇产后到医院接受全面健康检查的时间是",
+    "options": {
+      "A": "产后1个月",
+      "B": "产后42天",
+      "C": "产后28天",
+      "D": "出院后14天",
+      "E": "出院后28天"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "27"
+    },
+    "analysis": {
+      "reason": "我国常安排产后 42 天健康检查，评估子宫复旧、伤口、喂养、盆底及心理等。",
+      "transfer": "产后护理也包括更早的随访。出现严重出血、发热及呼吸不适等异常时不应等待例行复查。"
+    },
+    "topic": "ob-postpartum"
+  },
+  {
+    "id": "b1-professional-ob-a-28",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "外阴阴道假丝酵母菌病典型的阴道分泌物特点为",
+    "options": {
+      "A": "黄白色泡沫状白带",
+      "B": "凝乳或豆渣样白带",
+      "C": "血性白带",
+      "D": "均质稀薄白带",
+      "E": "米汤样白带"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "28"
+    },
+    "analysis": {
+      "reason": "凝乳或豆渣样分泌物合并外阴瘙痒常提示外阴阴道念珠菌病。",
+      "transfer": "白带性状仅是线索。区分滴虫、细菌性阴道病及念珠菌病，应结合其他症状和检查。"
+    },
+    "topic": "gyn-care"
+  },
+  {
+    "id": "b1-professional-ob-a-29",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于外阴炎临床表现的是",
+    "options": {
+      "A": "外阴皮肤瘙痒",
+      "B": "排尿时外阴灼痛",
+      "C": "外阴皮肤充血、肿胀",
+      "D": "外阴皮肤溃疡或湿疹",
+      "E": "白带增多呈脓性"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "29"
+    },
+    "analysis": {
+      "reason": "外阴炎主要表现为外阴瘙痒、红肿、灼痛和皮损。脓性白带应另评估分泌物来源。",
+      "transfer": "不要以某一症状把两个部位互相排除。检查可分别观察外阴、阴道和宫颈。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "脓性分泌物可与外阴炎并存，但更提示须检查阴道、宫颈及其他来源。"
+  },
+  {
+    "id": "b1-professional-ob-a-30",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对绝经过渡期功能失调性子宫出血患者的首选治疗是",
+    "options": {
+      "A": "诊刮或分段诊刮",
+      "B": "促排卵治疗",
+      "C": "口服甲羟孕酮",
+      "D": "补充铁剂",
+      "E": "手术切除子宫"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "30"
+    },
+    "analysis": {
+      "reason": "绝经过渡期持续异常出血需要排除内膜病变。可依据个体情况选择内膜取样、影像和处理方式。",
+      "transfer": "先评估出血严重程度与妊娠可能，再看结构性、排卵和凝血等原因。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "需按年龄和危险因素评估内膜取样，现代不把诊刮作为每位患者的首选治疗。"
+  },
+  {
+    "id": "b1-professional-ob-a-31",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "原发性痛经的临床特点不包括",
+    "options": {
+      "A": "常见于青少年期",
+      "B": "多在月经初潮6个月内发病",
+      "C": "下腹疼痛是主要症状",
+      "D": "月经第1天疼痛最剧烈",
+      "E": "妇科检查无异常发现"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "31"
+    },
+    "analysis": {
+      "reason": "典型原发性痛经表现为经期下腹痛且未发现盆腔器质性病变，可从青春期开始。",
+      "transfer": "明显进行性疼痛、持续盆腔痛或治疗反应差时要考虑继发性病因。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "原发性痛经多在建立排卵周期后出现，时间存在个体差异，6 个月不是硬界限。"
+  },
+  {
+    "id": "b1-professional-ob-a-32",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "外阴鳞状细胞癌的主要症状为",
+    "options": {
+      "A": "外阴持续性瘙痒",
+      "B": "外阴色素沉着",
+      "C": "外阴皮下的巨大肿块",
+      "D": "外阴溃疡",
+      "E": "外阴皮肤变硬"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "32"
+    },
+    "analysis": {
+      "reason": "持续外阴瘙痒是外阴鳞癌可能表现之一，也可伴局灶溃疡、肿块或出血。",
+      "transfer": "持续或不愈合皮损需检查并按指征活检。瘙痒单独出现并不能诊断肿瘤。"
+    },
+    "topic": "gyn-oncology"
+  },
+  {
+    "id": "b1-professional-ob-a-33",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于先天性无阴道患者，叙述正确的是",
+    "options": {
+      "A": "外阴检查均见2cm短浅的阴道盲端",
+      "B": "第二性征发育正常",
+      "C": "多数患者伴泌尿道异常",
+      "D": "多数患者有发育正常的子宫",
+      "E": "半数患者伴脊椎异常"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "27",
+      "answerPage": "27",
+      "number": "33"
+    },
+    "analysis": {
+      "reason": "苗勒管发育异常所致先天性无阴道患者常有正常卵巢功能和第二性征，子宫或阴道上段可发育不全。",
+      "transfer": "原发性闭经应同时了解子宫、卵巢功能及可能伴发的泌尿、骨骼异常。"
+    },
+    "topic": "gyn-care"
+  },
+  {
+    "id": "b1-professional-ob-a-34",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "口服避孕药的作用是",
+    "options": {
+      "A": "非细菌性异物反应",
+      "B": "使宫颈黏液变稀薄",
+      "C": "减少子宫内膜前列腺素的形成",
+      "D": "抑制排卵",
+      "E": "抑制输卵管蠕动"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "34"
+    },
+    "analysis": {
+      "reason": "复方口服避孕药通过抑制促性腺激素调节，从而抑制排卵。各制剂的主要机制和禁忌不同。",
+      "transfer": "先分复方、单孕激素及其他途径，再判断适用范围和漏服处理。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "抑制排卵主要概括复方口服避孕药，部分单孕激素制剂也依赖宫颈黏液作用。"
+  }
+]

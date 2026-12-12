@@ -1,0 +1,442 @@
+[
+  {
+    "id": "b2-up-professional-surg-a-39",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "“熊猫眼征”提示",
+    "options": {
+      "A": "颅中窝骨折",
+      "B": "颅后窝骨折",
+      "C": "颅盖骨折",
+      "D": "颅前窝骨折",
+      "E": "颅盖线性骨折"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "39",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "前颅窝骨折可有眶周瘀斑，即熊猫眼征，也可伴脑脊液鼻漏。",
+      "transfer": "乳突后瘀斑及耳漏是其他颅底损伤线索，可通过影像进一步定位。"
+    },
+    "topic": "neuro-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-40",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "脑震荡的表现是",
+    "options": {
+      "A": "逆行性遗忘",
+      "B": "颅内压增高",
+      "C": "意识障碍不超过30分钟",
+      "D": "神经系统检查有阳性体征",
+      "E": "脑脊液检查有红细胞"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "40",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "脑震荡可表现为短暂意识改变、遗忘、头痛或头晕。",
+      "transfer": "结合受伤机制和持续观察，有危险征象时按颅脑外伤路径评估。"
+    },
+    "topic": "neuro-surgery",
+    "uncertainty": "短暂意识障碍是旧题线索，脑震荡也可无意识丧失，逆行性遗忘也可出现。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-41",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "颅内肿瘤患者最常见的临床表现是",
+    "options": {
+      "A": "颅内压增高的表现",
+      "B": "感觉障碍",
+      "C": "运动障碍",
+      "D": "注意力不集中",
+      "E": "视力障碍"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "41",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "肿瘤占位、周围水肿或脑脊液循环受阻可造成颅压升高。",
+      "transfer": "神经定位与影像相互印证，避免将任何单一表现当作肿瘤的必备症状。"
+    },
+    "topic": "neuro-surgery",
+    "uncertainty": "颅压增高是常见表现，肿瘤部位不同时也可先有癫痫或局灶症状。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-42",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，68岁。高血压20余年，与他人争吵后突然出现头痛、呕吐、言语不清，跌倒在地，至医院后头颅CT示一侧基底节内囊区高密度影，初步诊断为",
+    "options": {
+      "A": "脑出血",
+      "B": "脑梗死",
+      "C": "短暂性脑缺血发作",
+      "D": "蛛网膜下腔出血",
+      "E": "脑肿瘤破裂"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48–49",
+      "number": "42",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "高血压背景下突发头痛、呕吐和言语异常，CT 示基底节高密度影支持脑出血。",
+      "transfer": "急诊记录发病时间并评估神经功能、血压和血肿位置，用影像区别脑梗死。"
+    },
+    "topic": "stroke-care"
+  },
+  {
+    "id": "b2-up-professional-surg-a-43",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "张力性气胸首选的治疗方法是",
+    "options": {
+      "A": "迅速排气减压",
+      "B": "吸氧",
+      "C": "呼吸兴奋剂",
+      "D": "紧急封闭伤口",
+      "E": "气管切开"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "43",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "张力性气胸造成呼吸和循环受损，需要由受训人员紧急减压。",
+      "transfer": "给氧和监测应同步，典型不稳定的情况不能为等待影像延误救治。"
+    },
+    "topic": "thoracic-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-44",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列均为形成慢性脓胸的主要原因，除了",
+    "options": {
+      "A": "急性脓胸未及时治疗或处理不当",
+      "B": "脓腔内有异物残留",
+      "C": "合并气管或食管瘘而未及时处理",
+      "D": "肺部感染",
+      "E": "与胸膜腔毗邻的慢性病灶"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "44",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "胸腔引流不足、异物和未处理瘘管可使感染持续并逐渐机化。",
+      "transfer": "把肺炎导致急性脓胸的起因与脓腔长期不能闭合的机制分开。"
+    },
+    "topic": "thoracic-surgery",
+    "uncertainty": "肺部感染可引发胸膜感染，旧题仅把它排除在慢性化的直接因素之外。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-45",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺癌患者发生 Horner 综合征的原因是",
+    "options": {
+      "A": "肿瘤压迫臂丛神经",
+      "B": "肿瘤压迫锁骨下动静脉",
+      "C": "肿瘤压迫上腔静脉",
+      "D": "肿瘤压迫喉返神经",
+      "E": "肿瘤压迫颈交感神经"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "45",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "肺尖肿瘤累及颈胸交感通路可导致霍纳综合征，表现为同侧上睑下垂、瞳孔缩小等。",
+      "transfer": "同部位肿瘤侵犯臂丛可引起肩臂痛，声音嘶哑则提示喉返神经受累。"
+    },
+    "topic": "thoracic-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-46",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "食管癌切除术后，最常见和最严重的并发症是",
+    "options": {
+      "A": "脓胸",
+      "B": "乳糜胸",
+      "C": "吻合口瘘",
+      "D": "吻合口狭窄",
+      "E": "反流性食管炎"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "46",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "吻合口瘘可导致纵隔或胸腔感染，术后发热、心动过速、胸痛和引流异常均需警惕。",
+      "transfer": "将吻合口瘘与乳糜胸、吻合口狭窄及反流等按时间和引流特点鉴别。"
+    },
+    "topic": "thoracic-surgery",
+    "uncertainty": "吻合口瘘是严重并发症，但并发症频率随手术方式与人群而异。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-47",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "食管癌最常见的转移途径为",
+    "options": {
+      "A": "直接扩散",
+      "B": "淋巴转移",
+      "C": "血行转移",
+      "D": "直接浸润",
+      "E": "骨转移"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "47",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "食管黏膜下淋巴网丰富，食管癌可沿长轴发生区域淋巴转移。",
+      "transfer": "手术或放疗范围需结合病理、原发部位、影像及区域淋巴结分期。"
+    },
+    "topic": "thoracic-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-48",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列关于二尖瓣关闭不全的临床表现错误的是",
+    "options": {
+      "A": "病变轻、心功能代偿良好者可无明显症状",
+      "B": "心尖搏动增强，并向左下移位",
+      "C": "晚期常出现急性肺水肿、咯血、右心衰竭",
+      "D": "病变较重或病程长者，可出现心悸、乏力和劳累后气促等症状",
+      "E": "晚期患者出现左心衰竭体征"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "48",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "慢性反流使左房与左室容量负荷增加，可有劳力气促和肺淤血，严重时也可进展为肺高压和右心衰。",
+      "transfer": "急性重度反流可迅速发生肺水肿，而慢性反流常有代偿期，均需超声评估。"
+    },
+    "topic": "heart-valves",
+    "uncertainty": "晚期二尖瓣关闭不全可以出现左心衰，E 不宜判为明确错项。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-49",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "重度主动脉瓣狭窄的临床表现正确的是",
+    "options": {
+      "A": "血压升高",
+      "B": "脉压增大",
+      "C": "脉搏细弱",
+      "D": "心律失常",
+      "E": "肺动脉高压"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "49",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "重度主动脉瓣狭窄限制射血，可触及细弱、上升迟缓的脉搏。",
+      "transfer": "结合主动脉瓣区杂音和劳力胸痛、气促或晕厥，瓣口严重度依超声测定。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b2-up-professional-surg-a-50",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "男性生殖系统结核常见于",
+    "options": {
+      "A": "幼儿",
+      "B": "20岁以下少年",
+      "C": "20～40岁人群",
+      "D": "40～60岁人群",
+      "E": "60岁以上人群"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "50",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "泌尿生殖系统结核可见附睾结节、不育、慢性泌尿症状等，需结合结核病史与专科检验。",
+      "transfer": "把持续无菌性脓尿、反复感染和附睾异常与常见细菌性疾病鉴别。"
+    },
+    "topic": "tuberculosis",
+    "uncertainty": "20～40 岁是旧题常见年龄段，实际诊断不能靠年龄筛除。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-51",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "老年男性急性尿潴留的最常见原因是",
+    "options": {
+      "A": "膀胱结核",
+      "B": "前列腺增生",
+      "C": "膀胱肿瘤",
+      "D": "膀胱炎",
+      "E": "尿道狭窄"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "51",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "膀胱出口梗阻可因前列腺增生出现，感染、药物及术后等也可诱发潴留。",
+      "transfer": "先评估膀胱充盈与排尿能力，并查诱因、肾功能及是否有导尿禁忌。"
+    },
+    "topic": "renal",
+    "uncertainty": "参考答案是膀胱炎，老年男性急性尿潴留常见原因应考虑前列腺增生。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-52",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肾癌的临床表现是",
+    "options": {
+      "A": "全程肉眼血尿",
+      "B": "全程无痛镜下血尿",
+      "C": "全程无痛肉眼血尿",
+      "D": "间歇无痛镜下血尿",
+      "E": "间歇无痛肉眼血尿"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "52",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "间歇性无痛肉眼血尿是肾癌的经典线索，但也见于其他泌尿系统肿瘤。",
+      "transfer": "不少肾癌由影像偶然发现，血尿即使消失也应根据风险评估其来源。"
+    },
+    "topic": "renal"
+  },
+  {
+    "id": "b2-up-professional-surg-a-53",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "属于重度勃起功能障碍的是",
+    "options": {
+      "A": "性欲下降",
+      "B": "阳痿",
+      "C": "无性高潮",
+      "D": "早泄",
+      "E": "不射精"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "53",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "勃起或维持勃起困难属于勃起功能障碍，性欲、射精和高潮异常是不同维度。",
+      "transfer": "分级结合问卷、持续时间、生活影响与合并症，也可评估心血管及内分泌风险。"
+    },
+    "topic": "reproductive-evaluation",
+    "uncertainty": "“阳痿”是旧称，不能单靠这个称谓判断勃起功能障碍的严重度。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-54",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "原发性醛固酮增多症最常见和最早出现的临床表现是",
+    "options": {
+      "A": "心律失常",
+      "B": "高血钠",
+      "C": "周期性瘫痪",
+      "D": "高血压",
+      "E": "低血钾"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "49",
+      "number": "54",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "醛固酮自主分泌使钠潴留和容量增加，高血压可早于低血钾出现。",
+      "transfer": "遇难治性高血压或高血压伴低钾考虑筛查，血钾正常不能排除。"
+    },
+    "topic": "endocrine-surgery"
+  }
+]

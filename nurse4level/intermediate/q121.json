@@ -1,0 +1,438 @@
+[
+  {
+    "id": "b1-professional-community-a-1",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于社区卫生服务的阐述，错误的是",
+    "options": {
+      "A": "政府领导、社区参与",
+      "B": "上级卫生机构指导",
+      "C": "以医院为主体",
+      "D": "针对社区存在的主要健康问题",
+      "E": "主动为社区居民提供基本卫生服务"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "38",
+      "answerPage": "38",
+      "number": "1"
+    },
+    "analysis": {
+      "reason": "社区卫生服务以基层卫生机构为主体，根据居民需求提供基本医疗和公共卫生服务，并接受上级机构指导和支持。",
+      "transfer": "区分首诊和连续管理的基层职责与医院提供的转诊、专科诊疗及技术支持。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b1-professional-community-a-2",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于社区护士预见能力，错误的是",
+    "options": {
+      "A": "运用逆向思维方式",
+      "B": "提前采取措施",
+      "C": "运用顺向思维方式",
+      "D": "找出潜在因素",
+      "E": "实施医疗干预"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "38–39",
+      "answerPage": "39",
+      "number": "2"
+    },
+    "analysis": {
+      "reason": "预见能力强调从现有信息识别潜在风险、推演可能结果并预先准备。实施干预是将判断转为行动。",
+      "transfer": "用居家跌倒作例，先发现环境和用药风险、预测可能损伤，再制定并执行预防措施。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b1-professional-community-a-3",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区流行病学研究中，现状调查属于",
+    "options": {
+      "A": "分析性研究",
+      "B": "回顾性研究",
+      "C": "实验研究",
+      "D": "描述性研究",
+      "E": "筛检性研究"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "39",
+      "answerPage": "39",
+      "number": "3"
+    },
+    "analysis": {
+      "reason": "现状调查在某个时点或期间描述人群的健康状态和分布，通常归为描述性研究。",
+      "transfer": "横断面资料也可用于分析相关性，但暴露与结局时间关系难确认，不能直接判因果。"
+    },
+    "topic": "health-evaluation"
+  },
+  {
+    "id": "b1-professional-community-a-4",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "目前国际上常用的社区护理方法不包括",
+    "options": {
+      "A": "家庭访视",
+      "B": "传染病隔离",
+      "C": "健康指导",
+      "D": "流行病学调查",
+      "E": "健康普查"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "39",
+      "answerPage": "39",
+      "number": "4"
+    },
+    "analysis": {
+      "reason": "家庭访视、健康指导和健康检查属于直接护理服务方式。流行病学调查更偏向群体资料收集与分析。",
+      "transfer": "在实际社区项目中，先用调查识别需求，再用访视、咨询等方法实施干预。"
+    },
+    "topic": "community-care",
+    "uncertainty": "流行病学调查也可为社区护理服务，题目采用常规服务方法的特定分类。"
+  },
+  {
+    "id": "b1-professional-community-a-5",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于健康促进的任务，主要需要强化的是",
+    "options": {
+      "A": "强化政策行动",
+      "B": "强化家庭行动",
+      "C": "强化个人行动",
+      "D": "强化社区行动",
+      "E": "强化社会行动"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "39",
+      "answerPage": "39",
+      "number": "5"
+    },
+    "analysis": {
+      "reason": "加强社区行动是《渥太华宪章》健康促进的重要领域之一，强调居民参与设定目标和采取行动。",
+      "transfer": "健康促进还涉及政策、支持环境、技能和卫生服务方向，项目可同时落实这些领域。"
+    },
+    "topic": "health-settings"
+  },
+  {
+    "id": "b1-professional-community-a-6",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于家庭权力结构的描述，正确的是",
+    "options": {
+      "A": "包括权力来源、权力结果和决策过程",
+      "B": "决策过程须视其成员的个性、角色、能力、家人认同而定",
+      "C": "权力来源指的是最后做主的人",
+      "D": "权力结果是家庭产生共识而采取的行动方式",
+      "E": "是权力在家庭外部分布情况的反映"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "39",
+      "answerPage": "39",
+      "number": "6"
+    },
+    "analysis": {
+      "reason": "家庭权力结构可从权力来源、决策过程及谁对结果有影响等角度评估。",
+      "transfer": "询问家庭中谁参与重要决策、怎样沟通并形成行动。不要根据年龄或称谓猜测真正决策者。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b1-professional-community-a-7",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于家庭压力事件与家庭危机叙述，正确的是",
+    "options": {
+      "A": "家庭资源不足，可通过调试，应对家庭压力事件，恢复正常功能",
+      "B": "家庭危机包括由意外事件引发的危机、 家庭发展所伴随的危机、与照顾者有关的危机和家庭结构本身造成的危机",
+      "C": "家庭发展所伴随的危机有灾害、意外事故",
+      "D": "丧偶、离婚属于家庭结构本身造成的危机",
+      "E": "家庭某一成员长期患病需要照顾属于由意外事件引发的危机"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "39",
+      "answerPage": "39",
+      "number": "7"
+    },
+    "analysis": {
+      "reason": "家庭危机既可能来自意外，也可伴随家庭生命周期、照护压力或家庭结构变化。",
+      "transfer": "评估面对压力时可用的人力、社会支持和应对方式，再决定护理介入。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b1-professional-community-a-8",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于居家护理的范畴，一般不包括",
+    "options": {
+      "A": "临终关怀",
+      "B": "急性病护理",
+      "C": "用药指导",
+      "D": "慢性病管理",
+      "E": "消毒隔离"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "39",
+      "answerPage": "39",
+      "number": "8"
+    },
+    "analysis": {
+      "reason": "传统居家护理多见慢病管理、用药及姑息照护；急危重症需要符合救治条件和转运途径。",
+      "transfer": "能否在家护理看病情稳定性、服务能力、照护资源以及紧急情况下能否迅速升级。"
+    },
+    "topic": "community-care",
+    "uncertainty": "居家医疗模式也可为适宜的急性病或急性期后患者提供照护，不能一概排除。"
+  },
+  {
+    "id": "b1-professional-community-a-9",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "第一次产前检查最迟在怀孕后的",
+    "options": {
+      "A": "1周",
+      "B": "3周",
+      "C": "6周",
+      "D": "12周",
+      "E": "15周"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "39",
+      "answerPage": "39",
+      "number": "9"
+    },
+    "analysis": {
+      "reason": "孕早期开始产前保健有助确认孕周、识别风险并安排早期检查。WHO 建议首次产前接触在孕 12 周内。",
+      "transfer": "若已超过该时点，也宜尽快开始。不同地区可能用相邻周数表达早孕服务范围。"
+    },
+    "topic": "ob-prenatal"
+  },
+  {
+    "id": "b1-professional-community-a-10",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于老年人药效学特点，正确的是",
+    "options": {
+      "A": "对大多数药物敏感性减弱",
+      "B": "不良反应增加",
+      "C": "依从性增强",
+      "D": "多药合用耐受性增高",
+      "E": "对肝脏有损害的药物耐受性增高"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "39",
+      "answerPage": "39",
+      "number": "10"
+    },
+    "analysis": {
+      "reason": "高龄时肝肾清除、体成分和药物敏感性可发生变化。尤其多药合用时，不良反应和相互作用风险增高。",
+      "transfer": "复查处方药与非处方药、适应证、剂量和肾功能，关注跌倒、嗜睡和意识变化。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b1-professional-community-a-11",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于慢性病的定义，叙述正确的是",
+    "options": {
+      "A": "暂时性的疾病",
+      "B": "不会造成残疾",
+      "C": "有可逆转的病理变化",
+      "D": "需要长期的照顾",
+      "E": "可以自然消退的疾病"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "40",
+      "answerPage": "40",
+      "number": "11"
+    },
+    "analysis": {
+      "reason": "慢性病通常病程较长，需要长期管理、照护或随访。病情可波动，也可能出现急性加重。",
+      "transfer": "护理计划应兼顾长期自我管理、功能、安全及急性恶化的求助条件。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b1-professional-community-a-12",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "慢性病社区管理需要团队的合作，其中团队的核心是",
+    "options": {
+      "A": "全科医生",
+      "B": "社区护士",
+      "C": "患者和家属",
+      "D": "康复师",
+      "E": "社会工作者"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "40",
+      "answerPage": "40",
+      "number": "12"
+    },
+    "analysis": {
+      "reason": "社区护士常在评估、教育、随访和服务协调中发挥核心作用。临床决策与生活中的自我管理由多方共同承担。",
+      "transfer": "区分具体角色和患者中心原则，明确谁负责随访、调整治疗和处理异常。"
+    },
+    "topic": "community-care",
+    "uncertainty": "团队核心因管理模式而异，社区护士、全科医生与患者家属的角色均重要。"
+  },
+  {
+    "id": "b1-professional-community-a-13",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "高血压患者的饮食指导正确的说法是",
+    "options": {
+      "A": "低盐饮食",
+      "B": "高脂、高蛋白饮食",
+      "C": "高胆固醇饮食",
+      "D": "低钙饮食",
+      "E": "少吃水果、蔬菜"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "40",
+      "answerPage": "40",
+      "number": "13"
+    },
+    "analysis": {
+      "reason": "减少食盐摄入是高血压生活方式干预之一，也应结合整体膳食、运动和体重。",
+      "transfer": "识别加工食品、调味品等隐性钠。饮食建议结合肾功能和基础病调整。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b1-professional-community-a-14",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于慢性阻塞性肺疾病患者的家庭氧疗， 叙述正确的是",
+    "options": {
+      "A": "低浓度吸氧：氧流量2～4L/min",
+      "B": "一昼夜不少于10小时",
+      "C": "夜间为避免影响休息，可间断、暂停吸氧",
+      "D": "使PaO2≥80mmHg，使SaO2>90%",
+      "E": "慢性阻塞性肺疾病以及慢性呼吸衰竭者提倡长期家庭氧疗"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "40",
+      "answerPage": "40",
+      "number": "14"
+    },
+    "analysis": {
+      "reason": "符合指征的严重静息低氧可获益于长期家庭氧疗。流量、时长与目标氧合须按专科处方和复评结果调整。",
+      "transfer": "区别急性期控制性给氧和长期家庭氧疗，注意家庭用氧安全及火灾风险。"
+    },
+    "topic": "airways",
+    "uncertainty": "并非所有慢阻肺或慢性呼吸衰竭都需长期氧疗，主要依据稳定期低氧及个体情况。"
+  },
+  {
+    "id": "b1-professional-community-a-15",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "我国引起肝硬化最主要的病因是",
+    "options": {
+      "A": "酒精中毒",
+      "B": "病毒性肝炎",
+      "C": "胆汁淤滞",
+      "D": "循环障碍",
+      "E": "工业药物或毒物"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "40",
+      "answerPage": "40",
+      "number": "15"
+    },
+    "analysis": {
+      "reason": "在我国，病毒性肝炎尤其慢性乙肝是肝硬化的重要病因。酒精和代谢相关因素也可造成慢性肝损伤。",
+      "transfer": "按病史、病毒标志物、代谢指标及影像明确病因，不能依据常见病因直接假定单个病例。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b1-professional-community-a-16",
+    "book": "专业知识",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "精神分裂症最常见的幻觉是",
+    "options": {
+      "A": "触幻觉",
+      "B": "视幻觉",
+      "C": "嗅幻觉",
+      "D": "听幻觉",
+      "E": "味幻觉"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "40",
+      "answerPage": "40",
+      "number": "16"
+    },
+    "analysis": {
+      "reason": "听幻觉，尤其听到言语，是精神分裂症常见的感觉异常。",
+      "transfer": "幻听也可见于其他疾病或物质作用。评估内容、困扰、功能及安全风险，再结合完整诊断。"
+    },
+    "topic": "community-mental"
+  }
+]

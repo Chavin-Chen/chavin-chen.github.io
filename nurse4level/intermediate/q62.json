@@ -1,0 +1,452 @@
+[
+  {
+    "id": "b1-related-management-b-3",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "由学者莱金提出的时间管理方法是",
+    "options": {
+      "A": "四象限时间管理法",
+      "B": "区域管理法",
+      "C": "ABC 时间管理法",
+      "D": "PATC 管理法",
+      "E": "PBL 管理法"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "3"
+    },
+    "analysis": {
+      "reason": "ABC 法将事项按重要程度归入不同类别，常与莱金的时间管理思想相联系。",
+      "transfer": "识别重要事项并优先配置资源，和四象限同时分析紧急程度的做法区分。"
+    },
+    "topic": "nursing-planning",
+    "sharedOptions": "b1-related-management-b-3-5"
+  },
+  {
+    "id": "b1-related-management-b-4",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "将事情按重要性排序，然后灵活有序安排工作的时间管理方法是",
+    "options": {
+      "A": "四象限时间管理法",
+      "B": "区域管理法",
+      "C": "ABC 时间管理法",
+      "D": "PATC 管理法",
+      "E": "PBL 管理法"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "4"
+    },
+    "analysis": {
+      "reason": "四象限法按紧急和重要两个维度安排任务，A 是参考答案。",
+      "transfer": "面对“重要但不紧急”的事项，要预留计划时间，避免等到变成紧急事务。"
+    },
+    "topic": "nursing-planning",
+    "uncertainty": "只写重要性也符合 ABC 法，四象限法还应明确紧急性。",
+    "sharedOptions": "b1-related-management-b-3-5"
+  },
+  {
+    "id": "b1-related-management-b-5",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "将时间分为整体、阶段、瞬时三个阶段进行管理的时间管理方法是",
+    "options": {
+      "A": "四象限时间管理法",
+      "B": "区域管理法",
+      "C": "ABC 时间管理法",
+      "D": "PATC 管理法",
+      "E": "PBL 管理法"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "5"
+    },
+    "analysis": {
+      "reason": "题设的区域管理法强调从整体、阶段到短时层层分配时间。",
+      "transfer": "先固定整体计划的关键节点，再在各阶段内合理安排小任务。"
+    },
+    "topic": "nursing-planning",
+    "sharedOptions": "b1-related-management-b-3-5"
+  },
+  {
+    "id": "b1-related-management-b-6",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "提出保健－激励理论的是",
+    "options": {
+      "A": "赫兹伯格",
+      "B": "马斯洛",
+      "C": "弗隆姆",
+      "D": "珀恩士",
+      "E": "亚当斯"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "6"
+    },
+    "analysis": {
+      "reason": "赫兹伯格区分工作条件等保健因素和成就、认可等激励因素。",
+      "transfer": "比如改善不公平排班减少不满，提供专业成长机会更能激励参与。"
+    },
+    "topic": "nursing-leadership",
+    "sharedOptions": "b1-related-management-b-6-8"
+  },
+  {
+    "id": "b1-related-management-b-7",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "提出期望理论的是",
+    "options": {
+      "A": "赫兹伯格",
+      "B": "马斯洛",
+      "C": "弗隆姆",
+      "D": "珀恩士",
+      "E": "亚当斯"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "7"
+    },
+    "analysis": {
+      "reason": "弗隆姆的期望理论关注努力能否带来绩效、绩效能否带来结果、以及结果对个人有无价值。",
+      "transfer": "分析动机不足时逐段检查能力、评价制度及奖励是否有意义。"
+    },
+    "topic": "nursing-leadership",
+    "sharedOptions": "b1-related-management-b-6-8"
+  },
+  {
+    "id": "b1-related-management-b-8",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "提出公平理论的是",
+    "options": {
+      "A": "赫兹伯格",
+      "B": "马斯洛",
+      "C": "弗隆姆",
+      "D": "珀恩士",
+      "E": "亚当斯"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "8"
+    },
+    "analysis": {
+      "reason": "亚当斯公平理论强调个体比较自身投入、所得与他人相应比例。",
+      "transfer": "解释排班或晋升不满时，兼看真实分配、规则透明度和比较对象。"
+    },
+    "topic": "nursing-leadership",
+    "sharedOptions": "b1-related-management-b-6-8"
+  },
+  {
+    "id": "b1-related-management-b-9",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "属于“韧性”沟通的方法是",
+    "options": {
+      "A": "平等待人",
+      "B": "传达有效信息",
+      "C": "尽量排除外界干扰",
+      "D": "重视沟通细节",
+      "E": "进行反复沟通"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "9"
+    },
+    "analysis": {
+      "reason": "题设强调通过多次沟通和后续跟进保持交流，不因首次未取得进展便停止。",
+      "transfer": "反复沟通可改换时机、表达方式或渠道，并根据反馈调整内容。"
+    },
+    "topic": "nursing-communication",
+    "sharedOptions": "b1-related-management-b-9-10"
+  },
+  {
+    "id": "b1-related-management-b-10",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "属于有效聆听的方法是",
+    "options": {
+      "A": "平等待人",
+      "B": "传达有效信息",
+      "C": "尽量排除外界干扰",
+      "D": "重视沟通细节",
+      "E": "进行反复沟通"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "10"
+    },
+    "analysis": {
+      "reason": "尽量减少噪声和多任务干扰可提高注意力并减少遗漏。",
+      "transfer": "在有时间压力时，保留关键信息回读和不确定事项确认。"
+    },
+    "topic": "nursing-communication",
+    "sharedOptions": "b1-related-management-b-9-10"
+  },
+  {
+    "id": "b1-related-management-b-11",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "“在控制工作中发现问题、分析原因、纠正偏差时应寻求发展”体现的控制原则是",
+    "options": {
+      "A": "与计划相一致原则",
+      "B": "标准合理性原则",
+      "C": "追求卓越原则",
+      "D": "直接控制原则",
+      "E": "控制关键点原则"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "11"
+    },
+    "analysis": {
+      "reason": "追求卓越强调对偏差开展改进，使系统优于原状态，而非只消除偏差数字。",
+      "transfer": "结合改进循环，以实际结果检验措施是否有效。"
+    },
+    "topic": "nursing-quality",
+    "sharedOptions": "b1-related-management-b-11-12"
+  },
+  {
+    "id": "b1-related-management-b-12",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "“合格的主管人员发生错误最少”体现的控制原则是",
+    "options": {
+      "A": "与计划相一致原则",
+      "B": "标准合理性原则",
+      "C": "追求卓越原则",
+      "D": "直接控制原则",
+      "E": "控制关键点原则"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "12"
+    },
+    "analysis": {
+      "reason": "教材的直接控制原则强调提升管理者能力，以减少工作和决策错误。",
+      "transfer": "个人培训之外，也需要清晰制度、可用信息及独立复核，降低系统性失误。"
+    },
+    "topic": "nursing-quality",
+    "uncertainty": "题干是管理理论假设，现实错误风险也取决于系统与资源。",
+    "sharedOptions": "b1-related-management-b-11-12"
+  },
+  {
+    "id": "b1-related-management-b-13",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "为收集数据而设计的图表是",
+    "options": {
+      "A": "分层法",
+      "B": "调查表法",
+      "C": "排列图法",
+      "D": "因果分析图",
+      "E": "控制图"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "13"
+    },
+    "analysis": {
+      "reason": "调查表或检查表可按统一分类实时记录频次和特征，便于整理资料。",
+      "transfer": "先定义事件类型和记数规则。收集完成后再按目标做分层、排列或时间序列分析。"
+    },
+    "topic": "nursing-quality",
+    "sharedOptions": "b1-related-management-b-13-15"
+  },
+  {
+    "id": "b1-related-management-b-14",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "又称为主次因素分析图的是",
+    "options": {
+      "A": "分层法",
+      "B": "调查表法",
+      "C": "排列图法",
+      "D": "因果分析图",
+      "E": "控制图"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "14"
+    },
+    "analysis": {
+      "reason": "排列图按频数或影响由高到低排列类别，常配累计比例，用于识别主要因素。",
+      "transfer": "先解决可改变且影响较大的因素；若关心原因之间的关系，更适合用因果分析图等工具。"
+    },
+    "topic": "nursing-quality",
+    "sharedOptions": "b1-related-management-b-13-15"
+  },
+  {
+    "id": "b1-related-management-b-15",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "又称为管理图的是",
+    "options": {
+      "A": "分层法",
+      "B": "调查表法",
+      "C": "排列图法",
+      "D": "因果分析图",
+      "E": "控制图"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "15"
+    },
+    "analysis": {
+      "reason": "控制图用按时间排列的数据和控制界限区分稳定随机波动与特别原因信号。",
+      "transfer": "控制界限来自过程波动，不能与外部合格限值或临床安全阈值混为一谈。"
+    },
+    "topic": "nursing-quality",
+    "sharedOptions": "b1-related-management-b-13-15"
+  },
+  {
+    "id": "b2-up-related-management-b-51",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "系统原理对应的原则为",
+    "options": {
+      "A": "动力原则",
+      "B": "弹性原则",
+      "C": "价值原则",
+      "D": "反馈原则",
+      "E": "整合原则"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "30",
+      "number": "51",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "管理的系统原理重视输入、运行、输出及回流信息，反馈可用于修正系统运行。",
+      "transfer": "把指标反馈连到下一次决策，而非只将它作为事后记录。"
+    },
+    "topic": "nursing-management",
+    "sharedOptions": "b2-up-related-management-b-51-52"
+  },
+  {
+    "id": "b2-up-related-management-b-52",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "人本原理对应的原则为",
+    "options": {
+      "A": "动力原则",
+      "B": "弹性原则",
+      "C": "价值原则",
+      "D": "反馈原则",
+      "E": "整合原则"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "30",
+      "number": "52",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "人本原理强调以人为中心，动力原则关注引起参与和投入的激励。",
+      "transfer": "根据人员实际需要建立适合的支持，不用同一种激励套所有岗位。"
+    },
+    "topic": "nursing-management",
+    "sharedOptions": "b2-up-related-management-b-51-52"
+  },
+  {
+    "id": "b2-up-related-management-b-53",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "计划的第一步是",
+    "options": {
+      "A": "确定目标",
+      "B": "研究对象",
+      "C": "评估形势",
+      "D": "比较方案",
+      "E": "考虑制订计划的前提条件"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "30",
+      "number": "53",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "先了解现状、变化趋势和资源约束，才能设定适合的目标。",
+      "transfer": "计划中的形势评估可使用安全数据、访谈、日常工作量及政策要求。"
+    },
+    "topic": "nursing-planning",
+    "sharedOptions": "b2-up-related-management-b-53-55"
+  }
+]

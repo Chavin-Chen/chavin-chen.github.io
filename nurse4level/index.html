@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#102d48" />
+    <title>护理刷题工作台</title>
+    <link rel="stylesheet" href="../nursing-practice/style.css" />
+    <link rel="stylesheet" href="style.css?v=3" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap mast">
+        <div class="brand">
+          <a class="brand-link" href="./"><b class="cross" aria-hidden="true">✚</b>护理刷题工作台</a>
+        </div>
+        <div class="actions">
+          <a id="switchBank" class="outline header-link" href="./" hidden>切换题库</a>
+          <button id="homeButton" class="outline" hidden>题库首页</button>
+          <button id="catalog" class="outline" hidden>
+            <span aria-hidden="true">☷</span> 目录
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="chooseBank">
+      <div class="picker-heading">
+        <h1>选择题库</h1>
+      </div>
+      <div class="bank-grid" id="bankCards"></div>
+    </main>
+    <main class="wrap" id="home" hidden>
+      <div class="heading">
+        <div>
+          <h1 id="bankTitle"></h1>
+          <p id="coverage" class="muted"></p>
+        </div>
+        <div class="saved" id="saved"></div>
+      </div>
+      <div class="layout" id="practicePanel" hidden>
+        <aside>
+          <section class="progress">
+            <div class="small">练习进度</div>
+            <div class="fraction">
+              <strong id="done">0</strong><span id="total"></span>
+            </div>
+            <progress id="bar" max="100" value="0"></progress>
+            <div class="progressmeta">
+              <span>已作答</span><b id="percent">0%</b>
+            </div>
+          </section>
+          <nav id="modes">
+            <button data-mode="practice">
+              <span class="icon">✎</span>做题模式</button
+            ><button data-mode="study">
+              <span class="icon">▤</span>背题模式</button
+            ><button data-mode="wrong">
+              <span class="icon">▧</span>错题集 <b id="wrongCount">0</b>
+            </button>
+          </nav>
+        </aside>
+        <section class="books-panel" aria-labelledby="booksTitle">
+          <h2 id="booksTitle">题库目录</h2>
+          <p class="muted" id="scopeLabel"></p>
+          <div id="bookCards" class="book-cards"></div>
+          <form id="chapterForm" class="chapter-form" hidden>
+            <label for="chapterPicker">按章节和题型练习</label>
+            <div class="chapter-fields">
+              <select id="chapterPicker" required></select>
+              <button type="submit" class="primary">开始</button>
+            </div>
+          </form>
+          <section id="topicPanel" hidden aria-labelledby="topicTitle">
+            <h2 id="topicTitle">知识专题</h2>
+            <div id="topicCards" class="book-cards"></div>
+          </section>
+        </section>
+      </div>
+      <div id="homeError" role="status"></div>
+    </main>
+    <main id="session" class="wrap" hidden>
+      <article>
+        <h1 class="visually-hidden" id="modeTitle">练习室</h1>
+        <div class="toolbar">
+          <button id="prev">上一题</button>
+          <label id="autoLabel"
+            ><input id="autoNext" type="checkbox" checked />答对自动切题</label
+          >
+          <button id="next" class="primary">下一题</button>
+        </div>
+        <div id="bookline"></div>
+        <div id="question" aria-live="polite">正在载入题目…</div>
+      </article>
+    </main>
+    <dialog id="drawer">
+      <div class="dhead">
+        <h2>题目目录</h2>
+        <button id="close" aria-label="关闭目录">×</button>
+      </div>
+      <form id="search">
+        <input
+          aria-label="搜索题干或选项，或输入总题号"
+          id="term"
+          type="search"
+          placeholder="搜索题干、选项或总题号"
+        /><button class="primary">查找</button>
+      </form>
+      <label class="bookfilter">分组<select id="books"></select></label>
+      <div id="indexInfo"></div>
+      <div id="rows"></div>
+      <div class="controls">
+        <button id="indexPrev">上一页</button
+        ><button id="indexNext">下一页</button>
+      </div>
+    </dialog>
+    <dialog id="topicDrawer" aria-labelledby="activeTopic" class="topic-drawer">
+      <div class="dhead">
+        <h2 id="activeTopic"></h2>
+        <button id="closeTopic" aria-label="关闭知识专题">×</button>
+      </div>
+      <div id="topicContent"></div>
+    </dialog>
+    <script type="module" src="app.js?v=4"></script>
+  </body>
+</html>

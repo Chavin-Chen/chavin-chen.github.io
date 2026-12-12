@@ -1,0 +1,459 @@
+[
+  {
+    "id": "b2-up-related-ipc-b-53",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "根据相关要求，在 2 小时内需要向所在地疾病预防控制机构报告的是",
+    "options": {
+      "A": "5 例以上疑似医院感染暴发",
+      "B": "3 例以上疑似医院感染暴发",
+      "C": "10 例以上医院感染暴发",
+      "D": "10 例以上疑似医院感染暴发",
+      "E": "3 例以上同种同源感染病例"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "25",
+      "number": "53",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "10 例以上医院感染暴发达到 2 小时报告情形。",
+      "transfer": "特殊、重大病原或可能造成严重公共影响的事件也需按相关应急规则核对时限。"
+    },
+    "topic": "ipc-surveillance",
+    "sharedOptions": "b2-up-related-ipc-b-51-53"
+  },
+  {
+    "id": "b2-up-related-ipc-b-54",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "手术刀、穿刺针等灭菌首选",
+    "options": {
+      "A": "压力蒸汽灭菌",
+      "B": "干热灭菌",
+      "C": "含碘类消毒剂",
+      "D": "邻苯二甲醛",
+      "E": "过氧乙酸"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "25",
+      "number": "54",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "适合复用且耐湿热的器械通常首选经验证的压力蒸汽灭菌。",
+      "transfer": "区分复用器械和一次性无菌器械，按制造商说明完成清洁与灭菌。"
+    },
+    "topic": "ipc-reprocessing",
+    "sharedOptions": "b2-up-related-ipc-b-54-57"
+  },
+  {
+    "id": "b2-up-related-ipc-b-55",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "皮肤、伤口消毒首选",
+    "options": {
+      "A": "压力蒸汽灭菌",
+      "B": "干热灭菌",
+      "C": "含碘类消毒剂",
+      "D": "邻苯二甲醛",
+      "E": "过氧乙酸"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "25",
+      "number": "55",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "题库依据常用含碘消毒剂作答，实际应先区分完整皮肤准备、黏膜与伤口清创护理。",
+      "transfer": "确认配方及适用部位，避免把完整皮肤用的含醇制剂用于不适合的组织。"
+    },
+    "topic": "ipc-hand-skin",
+    "uncertainty": "完整皮肤与开放伤口不是同一种适应证，含碘制剂并非所有情形的首选。",
+    "sharedOptions": "b2-up-related-ipc-b-54-57"
+  },
+  {
+    "id": "b2-up-related-ipc-b-56",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "油、粉、膏等灭菌首选",
+    "options": {
+      "A": "压力蒸汽灭菌",
+      "B": "干热灭菌",
+      "C": "含碘类消毒剂",
+      "D": "邻苯二甲醛",
+      "E": "过氧乙酸"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "25",
+      "number": "56",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "对适合耐热但水蒸汽不易穿透的材料，干热可作为经验证的灭菌方式。",
+      "transfer": "医用材料须以产品和装载验证为准，不能直接把油粉膏都按同一循环处理。"
+    },
+    "topic": "ipc-reprocessing",
+    "sharedOptions": "b2-up-related-ipc-b-54-57"
+  },
+  {
+    "id": "b2-up-related-ipc-b-57",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "内镜的灭菌首选",
+    "options": {
+      "A": "压力蒸汽灭菌",
+      "B": "干热灭菌",
+      "C": "含碘类消毒剂",
+      "D": "邻苯二甲醛",
+      "E": "过氧乙酸"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "25",
+      "number": "57",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "进入无菌组织的内镜须灭菌；仅接触完整黏膜者通常需高水平消毒。清洁必须先于终末处理。",
+      "transfer": "关注管腔、接头的实际兼容性和流程记录，不能将高水平消毒和灭菌等同。"
+    },
+    "topic": "ipc-reprocessing",
+    "uncertainty": "内镜所需处理等级、方法随用途、材质和说明书变化，过氧乙酸并非一律首选。",
+    "sharedOptions": "b2-up-related-ipc-b-54-57"
+  },
+  {
+    "id": "b2-up-related-ipc-b-58",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "非洁净手术室和非洁净骨髓移植病房空气中细菌菌落总数标准为",
+    "options": {
+      "A": "空气中细菌菌落总数≤10 CFU/（30 min·直径 9 cm 平皿）",
+      "B": "空气中细菌菌落总数≤5 CFU/（30 min·直径 9 cm 平皿）",
+      "C": "空气中细菌菌落总数≤4 CFU/（15 min·直径 9 cm 平皿）",
+      "D": "空气中细菌菌落总数≤4 CFU/（5 min·直径 9 cm 平皿）",
+      "E": "空气中细菌菌落总数≤2 CFU/（15 min·直径 9 cm 平皿）"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "58",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "按 GB 15982 的Ⅱ类环境口径，平板暴露 15 分钟所得平均菌落数应不超过 4 CFU/皿。",
+      "transfer": "一起核对环境类别、采样方法、单位及暴露时间。"
+    },
+    "topic": "ipc-reprocessing",
+    "sharedOptions": "b2-up-related-ipc-b-58-60"
+  },
+  {
+    "id": "b2-up-related-ipc-b-59",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "洁净手术室和洁净骨髓移植病房空气中细菌菌落总数标准为",
+    "options": {
+      "A": "空气中细菌菌落总数≤10 CFU/（30 min·直径 9 cm 平皿）",
+      "B": "空气中细菌菌落总数≤5 CFU/（30 min·直径 9 cm 平皿）",
+      "C": "空气中细菌菌落总数≤4 CFU/（15 min·直径 9 cm 平皿）",
+      "D": "空气中细菌菌落总数≤4 CFU/（5 min·直径 9 cm 平皿）",
+      "E": "空气中细菌菌落总数≤2 CFU/（15 min·直径 9 cm 平皿）"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "59",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "洁净手术部按 GB 50333 的分级要求；GB 15982 下其他洁净场所的沉降平板要求与题中参考值不同。",
+      "transfer": "核对洁净级别、术区或周边区、静态或动态状态以及采样方法。"
+    },
+    "topic": "ipc-reprocessing",
+    "uncertainty": "两类洁净场所不能套用统一的 5 CFU 限值，现行口径应按适用标准核查。",
+    "sharedOptions": "b2-up-related-ipc-b-58-60"
+  },
+  {
+    "id": "b2-up-related-ipc-b-60",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "儿科病房、换药室、输血科空气中细菌菌落总数标准为",
+    "options": {
+      "A": "空气中细菌菌落总数≤10 CFU/（30 min·直径 9 cm 平皿）",
+      "B": "空气中细菌菌落总数≤5 CFU/（30 min·直径 9 cm 平皿）",
+      "C": "空气中细菌菌落总数≤4 CFU/（15 min·直径 9 cm 平皿）",
+      "D": "空气中细菌菌落总数≤4 CFU/（5 min·直径 9 cm 平皿）",
+      "E": "空气中细菌菌落总数≤2 CFU/（15 min·直径 9 cm 平皿）"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "60",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "GB 15982 下儿科病房、换药室及输血科通常按Ⅲ类环境，平板暴露 5 分钟平均菌落数不超过 4 CFU/皿。",
+      "transfer": "比较Ⅱ类与Ⅲ类时不能只看同样的 4 CFU，采样时间不同。"
+    },
+    "topic": "ipc-reprocessing",
+    "uncertainty": "题中的病房等区域仍应按实际用途符合相应环境类别。",
+    "sharedOptions": "b2-up-related-ipc-b-58-60"
+  },
+  {
+    "id": "b2-up-related-ipc-b-61",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "结核患者采取的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "空气隔离",
+      "D": "飞沫隔离",
+      "E": "消化道隔离"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "61",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "空气隔离结合标准预防，重点是合适的呼吸防护和病室空气管理。",
+      "transfer": "肺外结核要看有无肺部并存感染、开放性病灶或其他暴露风险。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "题目未区分结核类型；追加空气隔离主要用于疑似或确诊有传染性的肺或喉结核。",
+    "sharedOptions": "b2-up-related-ipc-b-61-64"
+  },
+  {
+    "id": "b2-up-related-ipc-b-62",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "细菌性脑膜炎患者采取的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "空气隔离",
+      "D": "飞沫隔离",
+      "E": "消化道隔离"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "62",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "疑似或确诊脑膜炎奈瑟菌、某些流感嗜血杆菌感染时，按指南加用飞沫隔离。",
+      "transfer": "病原未明先结合临床和暴露风险实施经验性隔离，明确后及时调整。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "细菌性脑膜炎不都需飞沫隔离，应按怀疑或确诊病原决定。",
+    "sharedOptions": "b2-up-related-ipc-b-61-64"
+  },
+  {
+    "id": "b2-up-related-ipc-b-63",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "霍乱患者采取的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "空气隔离",
+      "D": "飞沫隔离",
+      "E": "消化道隔离"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "63",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "霍乱主要通过粪口传播，医疗场景重视标准预防、排泄物管理和接触防护。",
+      "transfer": "区分临床防护类别与法定报告、隔离管理要求，不能互相替代。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "“严密隔离”是旧题叫法；应按霍乱的法定管理及接触暴露风险落实措施。",
+    "sharedOptions": "b2-up-related-ipc-b-61-64"
+  },
+  {
+    "id": "b2-up-related-ipc-b-64",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "破伤风患者采取的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "空气隔离",
+      "D": "飞沫隔离",
+      "E": "消化道隔离"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "64",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "旧题把污染创面处理归为接触隔离，实际重点是按标准处理敷料、器械和创面。",
+      "transfer": "减少环境刺激、防范痉挛和气道并发症是照护重点，与人员间传播防控不同。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "破伤风不人传人，通常采用标准预防；具体伤口护理按体液和污染风险防护。",
+    "sharedOptions": "b2-up-related-ipc-b-61-64"
+  },
+  {
+    "id": "b2-up-related-ipc-b-65",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "易由污染的食物或水源导致流行的传染病是",
+    "options": {
+      "A": "甲型肝炎",
+      "B": "乙型肝炎",
+      "C": "流行性出血热",
+      "D": "流行性腮腺炎",
+      "E": "炭疽"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "65",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "甲肝常通过粪口途径传播，污染食品和水源可引起聚集性发病。",
+      "transfer": "食源性事件要结合共同暴露和症状时序，落实报告、手卫生及接触者评估。"
+    },
+    "topic": "ipc-isolation",
+    "sharedOptions": "b2-up-related-ipc-b-65-68"
+  },
+  {
+    "id": "b2-up-related-ipc-b-66",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "病原体可形成耐受性较强的芽孢、相关污染物须按专门流程处置的传染病是",
+    "options": {
+      "A": "甲型肝炎",
+      "B": "乙型肝炎",
+      "C": "流行性出血热",
+      "D": "流行性腮腺炎",
+      "E": "炭疽"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "66",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "炭疽的病原体可形成耐受性较强的芽孢，临床污染物需按专门流程管理。",
+      "transfer": "将污染物收集、人员暴露防护及报告联系起来；由专业人员处置。"
+    },
+    "topic": "ipc-waste",
+    "sharedOptions": "b2-up-related-ipc-b-65-68"
+  },
+  {
+    "id": "b2-up-related-ipc-b-67",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "人群可感染、储存宿主常无明显症状的传染病是",
+    "options": {
+      "A": "甲型肝炎",
+      "B": "乙型肝炎",
+      "C": "流行性出血热",
+      "D": "流行性腮腺炎",
+      "E": "炭疽"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "67",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "流行性出血热与鼠类等自然宿主相关，宿主可无明显症状，人可因接触受污染环境而感染。",
+      "transfer": "将储存宿主、暴露途径和预防措施分别理解，关注职业和居住环境风险。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "“动物感染后一般不发病”仅适合解释部分储存宿主，不能概括所有动物。",
+    "sharedOptions": "b2-up-related-ipc-b-65-68"
+  },
+  {
+    "id": "b2-up-related-ipc-b-68",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "容易通过输血、诊疗器械感染的传染病是",
+    "options": {
+      "A": "甲型肝炎",
+      "B": "乙型肝炎",
+      "C": "流行性出血热",
+      "D": "流行性腮腺炎",
+      "E": "炭疽"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "26",
+      "number": "68",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "乙型肝炎可经血液传播，未妥善处理的器械或不安全注射会增加风险。",
+      "transfer": "落实安全注射及锐器管理，并核对医务人员免疫状态和暴露后评估流程。"
+    },
+    "topic": "ipc-isolation",
+    "sharedOptions": "b2-up-related-ipc-b-65-68"
+  }
+]

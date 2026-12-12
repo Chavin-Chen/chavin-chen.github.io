@@ -1,0 +1,454 @@
+[
+  {
+    "id": "b1-related-ipc-b-2",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "以昆虫为媒介而传播的疾病是",
+    "options": {
+      "A": "乙型脑炎",
+      "B": "戊型肝炎",
+      "C": "艾滋病",
+      "D": "破伤风",
+      "E": "结核病"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "2"
+    },
+    "analysis": {
+      "reason": "乙型脑炎主要由携带病毒的蚊传播。",
+      "transfer": "与麻疹等空气传播病及粪口传播疾病对照，防控重点取决于传播机制。"
+    },
+    "topic": "ipc-isolation",
+    "sharedOptions": "b1-related-ipc-b-1-5"
+  },
+  {
+    "id": "b1-related-ipc-b-3",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "主要通过性接触和血液传播的疾病是",
+    "options": {
+      "A": "乙型脑炎",
+      "B": "戊型肝炎",
+      "C": "艾滋病",
+      "D": "破伤风",
+      "E": "结核病"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "3"
+    },
+    "analysis": {
+      "reason": "HIV 可通过性接触、血液和围产期等途径传播，普通日常接触通常不传播。",
+      "transfer": "职业暴露重点评估受污染锐器、血液与黏膜或破损皮肤的接触风险。"
+    },
+    "topic": "occupational-exposure",
+    "sharedOptions": "b1-related-ipc-b-1-5"
+  },
+  {
+    "id": "b1-related-ipc-b-4",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "以呼吸道传播最常见的疾病是",
+    "options": {
+      "A": "乙型脑炎",
+      "B": "戊型肝炎",
+      "C": "艾滋病",
+      "D": "破伤风",
+      "E": "结核病"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "4"
+    },
+    "analysis": {
+      "reason": "传染性肺或喉结核可通过含病原体的空气颗粒传播。",
+      "transfer": "按空气传播安排风险控制，诊断时区分潜伏感染与活动性疾病。"
+    },
+    "topic": "tuberculosis",
+    "sharedOptions": "b1-related-ipc-b-1-5"
+  },
+  {
+    "id": "b1-related-ipc-b-5",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "可经被污染的土壤传播的疾病是",
+    "options": {
+      "A": "乙型脑炎",
+      "B": "戊型肝炎",
+      "C": "艾滋病",
+      "D": "破伤风",
+      "E": "结核病"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "5"
+    },
+    "analysis": {
+      "reason": "破伤风芽孢可随污染物进入伤口，尤其深部伤口需要评估。",
+      "transfer": "预防看免疫状态及暴露伤口的特点，破伤风并非普通接触就会在人之间传播。"
+    },
+    "topic": "ipc-isolation",
+    "sharedOptions": "b1-related-ipc-b-1-5"
+  },
+  {
+    "id": "b1-related-ipc-b-6",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "属于低度危险物品的是",
+    "options": {
+      "A": "听诊器、血压计",
+      "B": "床栏、肛表",
+      "C": "气管镜、压舌板",
+      "D": "穿刺针、喉镜",
+      "E": "穿刺针、手术刀"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "6"
+    },
+    "analysis": {
+      "reason": "听诊器和血压计袖带通常接触完整皮肤，属低风险类物品。",
+      "transfer": "按用途分类，特殊污染时根据患者和病原风险提高处理要求。"
+    },
+    "topic": "ipc-reprocessing",
+    "sharedOptions": "b1-related-ipc-b-6-8"
+  },
+  {
+    "id": "b1-related-ipc-b-7",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "属于中度危险物品的是",
+    "options": {
+      "A": "听诊器、血压计",
+      "B": "床栏、肛表",
+      "C": "气管镜、压舌板",
+      "D": "穿刺针、喉镜",
+      "E": "穿刺针、手术刀"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "24",
+      "answerPage": "24",
+      "number": "7"
+    },
+    "analysis": {
+      "reason": "气管镜和压舌板主要接触黏膜，属于半关键或中度危险物品。",
+      "transfer": "同属于中度危险也要看能否复用、器械结构及制造商的处理要求。"
+    },
+    "topic": "ipc-reprocessing",
+    "sharedOptions": "b1-related-ipc-b-6-8"
+  },
+  {
+    "id": "b1-related-ipc-b-8",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "属于高度危险物品的是",
+    "options": {
+      "A": "听诊器、血压计",
+      "B": "床栏、肛表",
+      "C": "气管镜、压舌板",
+      "D": "穿刺针、喉镜",
+      "E": "穿刺针、手术刀"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "8"
+    },
+    "analysis": {
+      "reason": "穿刺针和手术刀可能进入无菌组织或血管，要求使用无菌物品。",
+      "transfer": "同时核对一次性标识和锐器处置，不应翻用一次性无菌物品。"
+    },
+    "topic": "ipc-reprocessing",
+    "sharedOptions": "b1-related-ipc-b-6-8"
+  },
+  {
+    "id": "b1-related-ipc-b-9",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "口腔和咽部局部涂抹消毒选用",
+    "options": {
+      "A": "含有效碘 250 mg/L 的碘伏液",
+      "B": "含有效碘 500 mg/L 的碘伏液",
+      "C": "含有效碘 1000 mg/L 的碘伏液",
+      "D": "含有效碘 2500～5000 mg/L 的碘伏液",
+      "E": "含有效碘 5000 mg/L 的碘伏液"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "9"
+    },
+    "analysis": {
+      "reason": "题中按传统浓度配伍作答，临床必须选择已获准用于对应黏膜的产品。",
+      "transfer": "分清局部涂抹、含漱、皮肤消毒和器械处理，避免互相套用。"
+    },
+    "topic": "ipc-hand-skin",
+    "uncertainty": "口咽黏膜不能按通用固定碘浓度选剂，应核对适应证和黏膜用制剂。",
+    "sharedOptions": "b1-related-ipc-b-9-11"
+  },
+  {
+    "id": "b1-related-ipc-b-10",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "对手术及注射部位的皮肤消毒选用",
+    "options": {
+      "A": "含有效碘 250 mg/L 的碘伏液",
+      "B": "含有效碘 500 mg/L 的碘伏液",
+      "C": "含有效碘 1000 mg/L 的碘伏液",
+      "D": "含有效碘 2500～5000 mg/L 的碘伏液",
+      "E": "含有效碘 5000 mg/L 的碘伏液"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "10"
+    },
+    "analysis": {
+      "reason": "完整皮肤可使用适用皮肤消毒剂。具体浓度、作用时间和适用对象按产品与机构要求确认。",
+      "transfer": "手术皮肤准备和常规注射准备都要避免再污染，但制剂和操作要求可不同。"
+    },
+    "topic": "ipc-hand-skin",
+    "uncertainty": "D 的浓度范围包含 E 的具体值，本题靠范围表述区分。",
+    "sharedOptions": "b1-related-ipc-b-9-11"
+  },
+  {
+    "id": "b1-related-ipc-b-11",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "对阴道黏膜及伤口黏膜的消毒选用",
+    "options": {
+      "A": "含有效碘 250 mg/L 的碘伏液",
+      "B": "含有效碘 500 mg/L 的碘伏液",
+      "C": "含有效碘 1000 mg/L 的碘伏液",
+      "D": "含有效碘 2500～5000 mg/L 的碘伏液",
+      "E": "含有效碘 5000 mg/L 的碘伏液"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "11"
+    },
+    "analysis": {
+      "reason": "A 是传统稀释浓度配伍。临床用途不同，应使用获准的黏膜用产品，不能直接使用皮肤或器械用制剂。",
+      "transfer": "区分黏膜外观、感染诊疗和手术准备，因病情和用途调整。"
+    },
+    "topic": "ipc-hand-skin",
+    "uncertainty": "伤口和阴道黏膜的适应证、制剂及浓度均须个别核对。",
+    "sharedOptions": "b1-related-ipc-b-9-11"
+  },
+  {
+    "id": "b1-related-ipc-b-12",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "属于严密隔离的疾病是",
+    "options": {
+      "A": "鼠疫",
+      "B": "麻疹",
+      "C": "气性坏疽",
+      "D": "伤寒",
+      "E": "乙型肝炎"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "12"
+    },
+    "analysis": {
+      "reason": "题设按旧隔离分类给分。疑似肺鼠疫尤其需按现行规范追加相应传播防护、及时报告及评估接触者。",
+      "transfer": "以病原、患者临床类型和传播途径确定防护，不从教材单个名词推导全部措施。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "历史“严密隔离”标签已非通用，鼠疫防护取决于临床类型和暴露方式。",
+    "sharedOptions": "b1-related-ipc-b-12-15"
+  },
+  {
+    "id": "b1-related-ipc-b-13",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "属于血液、体液隔离的疾病是",
+    "options": {
+      "A": "鼠疫",
+      "B": "麻疹",
+      "C": "气性坏疽",
+      "D": "伤寒",
+      "E": "乙型肝炎"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "13"
+    },
+    "analysis": {
+      "reason": "乙肝可通过血液和部分体液传播，医疗护理中血液体液接触应遵循标准预防。",
+      "transfer": "预防包含免疫、避免锐器伤及被污染设备传播。规范防护并不意味着普通接触会传染。"
+    },
+    "topic": "ipc-isolation",
+    "sharedOptions": "b1-related-ipc-b-12-15"
+  },
+  {
+    "id": "b1-related-ipc-b-14",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "属于消化道隔离的疾病是",
+    "options": {
+      "A": "鼠疫",
+      "B": "麻疹",
+      "C": "气性坏疽",
+      "D": "伤寒",
+      "E": "乙型肝炎"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "14"
+    },
+    "analysis": {
+      "reason": "伤寒可经被污染水或食物传播。医疗场所根据排泄物控制情况、护理活动及制度加强预防。",
+      "transfer": "粪口传播的重点是手卫生、安全水与食物及污染物管理。"
+    },
+    "topic": "ipc-isolation",
+    "sharedOptions": "b1-related-ipc-b-12-15"
+  },
+  {
+    "id": "b1-related-ipc-b-15",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "属于呼吸道隔离的疾病是",
+    "options": {
+      "A": "鼠疫",
+      "B": "麻疹",
+      "C": "气性坏疽",
+      "D": "伤寒",
+      "E": "乙型肝炎"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "15"
+    },
+    "analysis": {
+      "reason": "麻疹主要经空气传播，现代应按空气传播预防，不宜仅按普通飞沫管理。",
+      "transfer": "同属呼吸道传播的疾病可对应不同额外措施，按具体病原选择空气或飞沫防护。"
+    },
+    "topic": "ipc-isolation",
+    "sharedOptions": "b1-related-ipc-b-12-15"
+  },
+  {
+    "id": "b2-up-related-ipc-b-51",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "医院感染暴发是指在某医疗机构或其科室短时间内发生何种现象",
+    "options": {
+      "A": "5 例以上疑似医院感染暴发",
+      "B": "3 例以上疑似医院感染暴发",
+      "C": "10 例以上医院感染暴发",
+      "D": "10 例以上疑似医院感染暴发",
+      "E": "3 例以上同种同源感染病例"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "25",
+      "number": "51",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "短时间出现 3 例以上同种同源病例，符合医院感染暴发定义。",
+      "transfer": "疑似暴发可先由临床相似性及可能共同暴露识别，随后并行核查和控制。"
+    },
+    "topic": "ipc-surveillance",
+    "sharedOptions": "b2-up-related-ipc-b-51-53"
+  },
+  {
+    "id": "b2-up-related-ipc-b-52",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "B 型题",
+    "stem": "根据相关要求，在 12 小时内需要向所在地疾病预防控制机构报告的是",
+    "options": {
+      "A": "5 例以上疑似医院感染暴发",
+      "B": "3 例以上疑似医院感染暴发",
+      "C": "10 例以上医院感染暴发",
+      "D": "10 例以上疑似医院感染暴发",
+      "E": "3 例以上同种同源感染病例"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "25",
+      "number": "52",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "5 例以上疑似医院感染暴发属于 12 小时报告情形；3 例以上确认为暴发也达到相应阈值。",
+      "transfer": "按规范同时向所在地县级卫生行政部门和疾控机构报告。"
+    },
+    "topic": "ipc-surveillance",
+    "sharedOptions": "b2-up-related-ipc-b-51-53"
+  }
+]

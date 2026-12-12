@@ -1,0 +1,447 @@
+[
+  {
+    "id": "b2-up-basics-med-a-17",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "可加强心力衰竭患者心肌收缩力的药物是",
+    "options": {
+      "A": "氢氯噻嗪",
+      "B": "地高辛",
+      "C": "呋塞米",
+      "D": "硝酸甘油",
+      "E": "硝普钠"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "17",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "地高辛具有正性肌力作用，这道题考药物作用方向。",
+      "transfer": "利尿药主要改变容量负荷，硝酸甘油和硝普钠主要扩血管。实际选药还要看适应证、风险和监测条件。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-basics-med-a-18",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性心肌梗死最常见的心律失常是",
+    "options": {
+      "A": "窦性心动过速",
+      "B": "室性心律失常",
+      "C": "心房颤动",
+      "D": "房室传导阻滞",
+      "E": "房性期前收缩"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "18",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "本题考心肌缺血梗死后常出现的室性节律异常这一类别。",
+      "transfer": "室性早搏、室速和室颤的危急程度有别。问最常见类别和问哪种立即危及循环时，要分别作答。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-basics-med-a-19",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "风湿性心瓣膜病，病变最常受累的瓣膜是",
+    "options": {
+      "A": "二尖瓣和主动脉瓣",
+      "B": "三尖瓣和肺动脉瓣",
+      "C": "主动脉瓣",
+      "D": "三尖瓣",
+      "E": "二尖瓣"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "19",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "风湿性瓣膜病最常累及二尖瓣，主动脉瓣也可能受累。",
+      "transfer": "题干问最常受累的单个瓣膜，联合受累是另一个问法。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-basics-med-a-20",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "冠心病最常见的病因是",
+    "options": {
+      "A": "重度主动脉瓣病变",
+      "B": "冠状动脉栓塞",
+      "C": "冠状动脉粥样硬化",
+      "D": "肥厚型心肌病",
+      "E": "冠状动脉痉挛"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "20",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "冠状动脉粥样硬化是冠心病常见的病因，也是许多急性冠脉事件的基础。",
+      "transfer": "冠状动脉痉挛可导致特定类型的心肌缺血，用于解释不同发作情境。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-basics-med-a-21",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "判断心脏骤停最可靠、最迅速的依据是",
+    "options": {
+      "A": "心室颤动",
+      "B": "意识丧失及大动脉搏动消失",
+      "C": "呼吸断续或停止",
+      "D": "瞳孔散大",
+      "E": "电机械分离"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "21",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "在护理人员评估成人的语境，意识丧失和大动脉搏动消失是最直接的选项。",
+      "transfer": "实际快速评估还要同步辨认呼吸是否缺失或仅有濒死喘息。不要等到瞳孔散大才判断。"
+    },
+    "topic": "circulation",
+    "source_url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support"
+  },
+  {
+    "id": "b2-up-basics-med-a-22",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "原发性高血压的主要病理生理是",
+    "options": {
+      "A": "心输出量升高",
+      "B": "交感神经兴奋性增加",
+      "C": "肾素分泌过多",
+      "D": "周围血管阻力增加",
+      "E": "血管内皮细胞分泌的内皮素过多"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "22",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "在选项中，周围血管阻力增加最直接描述了常见的血流动力学改变。",
+      "transfer": "交感神经、肾素等可参与调节。题目问整体改变时，与调节因素分开作答。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-basics-med-a-23",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "引起病毒性心肌炎最常见的病毒是",
+    "options": {
+      "A": "流行性感冒病毒",
+      "B": "麻疹病毒",
+      "C": "疱疹病毒",
+      "D": "EB 病毒",
+      "E": "柯萨奇病毒"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2–3",
+      "number": "23",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "病毒性心肌炎可与多种病毒相关，病毒检出分布随人群、地区及检测方法变化，题干不足以指定唯一最常见病原。",
+      "transfer": "若题目限定某种流行环境或明确给出病原学检查，再按病例证据判断。"
+    },
+    "topic": "circulation",
+    "source_url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+    "uncertainty": "常见病原会随人群和检出方法变化"
+  },
+  {
+    "id": "b2-up-basics-med-a-24",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，68 岁。间断性心前区疼痛 1 个月，多在夜间发作，与活动无关，每次发作 15 分钟，发作时心电图 Ⅱ、Ⅲ、aVF 导联 ST 段抬高。最可能的诊断为",
+    "options": {
+      "A": "稳定型心绞痛",
+      "B": "恶化型心绞痛",
+      "C": "急性心肌梗死",
+      "D": "变异型心绞痛",
+      "E": "卧位型心绞痛"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "3",
+      "number": "24",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "夜间静息发作、与活动无关并伴发作时 ST 段抬高，使变异型心绞痛在这组选择中更符合题意。",
+      "transfer": "运动诱发更常提示劳力性心绞痛。急性 ST 段抬高也可能是心肌梗死，临床要结合持续时间、动态心电图和心肌损伤标志物。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-basics-med-a-25",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "十二指肠溃疡的好发部位是",
+    "options": {
+      "A": "球部",
+      "B": "降部",
+      "C": "水平部",
+      "D": "升部",
+      "E": "降部和升部"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "3",
+      "number": "25",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "十二指肠球部是十二指肠溃疡的常见部位。",
+      "transfer": "如果病例问的是明确病灶位置，则靠内镜等检查，疼痛位置不能替代定位。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-up-basics-med-a-26",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "原发性肝癌肝外血行转移最常见的部位是",
+    "options": {
+      "A": "肺",
+      "B": "肾上腺",
+      "C": "骨",
+      "D": "肾",
+      "E": "脑"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "3",
+      "number": "26",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "原发性肝癌肝外血行转移常累及肺。在这组选项里选肺。",
+      "transfer": "先圈出“肝外”和“血行”，避免与肝内播散或局部淋巴结转移混淆。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-up-basics-med-a-27",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "上消化道出血病因诊断的首选方法是",
+    "options": {
+      "A": "X 线钡剂造影检查",
+      "B": "选择性动脉造影",
+      "C": "血清学检查",
+      "D": "内镜检查",
+      "E": "粪便隐血试验"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "3",
+      "number": "27",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "题干问查明出血病因。初步评估和稳定循环后，上消化道内镜可直接观察出血部位和性质，也能按情况止血。",
+      "transfer": "问最先做什么时，若循环不稳定，应先回答紧急评估与初步复苏。"
+    },
+    "topic": "digestive",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+  },
+  {
+    "id": "b2-up-basics-med-a-28",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "自身免疫性胃炎引起恶性贫血的原因是",
+    "options": {
+      "A": "红细胞遭到破坏",
+      "B": "药物副作用",
+      "C": "缺乏叶酸",
+      "D": "影响铁的吸收",
+      "E": "维生素 B₁₂ 吸收不良"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "3",
+      "number": "28",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "自身免疫性胃炎累及胃壁细胞，导致内因子不足，进而影响维生素 B₁₂ 吸收。",
+      "transfer": "问直接缺乏什么答维生素 B₁₂。问吸收障碍上游原因再联系内因子。"
+    },
+    "topic": "anemia",
+    "also": {
+      "source": {
+        "file": "题库1/中级_内科护理学.pdf",
+        "pages": "7",
+        "number": "46",
+        "answerPage": "7"
+      },
+      "answer": "E"
+    }
+  },
+  {
+    "id": "b2-up-basics-med-a-29",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "黄疸是指皮肤、黏膜和巩膜发黄的体征，主要是由于血清中哪项指标升高导致",
+    "options": {
+      "A": "胆红素",
+      "B": "血红蛋白",
+      "C": "血小板",
+      "D": "氨基转移酶",
+      "E": "胆汁酸"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "3",
+      "number": "29",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "胆红素升高可使巩膜和皮肤黏膜发黄。",
+      "transfer": "区分胆红素升高这一表现和原因分类。后续可用胆红素分型、肝胆酶及影像进一步判断。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-up-basics-med-a-30",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "胃壁细胞主要分泌盐酸和内因子，其中内因子可促进",
+    "options": {
+      "A": "维生素 C 的吸收",
+      "B": "维生素 C 的分解",
+      "C": "维生素 B₁₂ 的吸收",
+      "D": "维生素 K 的吸收",
+      "E": "维生素 K 的分解"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "3",
+      "number": "30",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "胃壁细胞分泌的内因子与维生素 B₁₂ 结合，促进其在末端回肠吸收。",
+      "transfer": "分清分泌部位在胃、吸收部位在回肠。两处病变都可能影响维生素 B₁₂ 的供应。"
+    },
+    "topic": "anemia"
+  },
+  {
+    "id": "b2-up-basics-med-a-31",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列选项中不属于肝脏功能的是",
+    "options": {
+      "A": "生成胆汁",
+      "B": "吸收营养",
+      "C": "参与物质代谢",
+      "D": "解毒功能",
+      "E": "激素灭活"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "3",
+      "number": "31",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "营养吸收主要在肠道。肝脏参与营养物质的代谢、储存和处理，也生成胆汁。",
+      "transfer": "题目若改问脂肪吸收，肝脏可通过分泌胆汁间接支持这一过程。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-up-basics-med-a-32",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "在我国急性胰腺炎最常见的病因是",
+    "options": {
+      "A": "胰腺疾病",
+      "B": "胆道系统疾病",
+      "C": "内镜逆行胰胆管造影",
+      "D": "饮食因素",
+      "E": "大量酗酒"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "3",
+      "number": "32",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "本题限定我国常见病因，在选项中优先考虑胆道疾病。",
+      "transfer": "若病例给出血脂异常、近期胆胰操作或饮酒史，再按具体线索重估病因。"
+    },
+    "topic": "hepatobiliary"
+  }
+]

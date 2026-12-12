@@ -1,0 +1,441 @@
+[
+  {
+    "id": "b2-up-basics-ped-b-26",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "女婴，出生体重 980 g，属于",
+    "options": {
+      "A": "极低出生体重儿",
+      "B": "超低出生体重儿",
+      "C": "低出生体重儿",
+      "D": "正常体重儿",
+      "E": "巨大儿"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "26",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "出生体重低于 1 000 g 属超低出生体重。",
+      "transfer": "出生体重与胎龄是两套分类，超低体重儿需要更密集的呼吸和温度、营养监护。"
+    },
+    "topic": "newborn",
+    "sharedOptions": "b2-up-basics-ped-b-26-28"
+  },
+  {
+    "id": "b2-up-basics-ped-b-27",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "男婴，出生体重 2 200 g，属于",
+    "options": {
+      "A": "极低出生体重儿",
+      "B": "超低出生体重儿",
+      "C": "低出生体重儿",
+      "D": "正常体重儿",
+      "E": "巨大儿"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "27",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "出生体重 2 200 g 低于 2 500 g，属于低出生体重。",
+      "transfer": "区分出生体重低、早产及小于胎龄，三者可重叠。"
+    },
+    "topic": "newborn",
+    "sharedOptions": "b2-up-basics-ped-b-26-28"
+  },
+  {
+    "id": "b2-up-basics-ped-b-28",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "男婴，出生体重 4 180 g，属于",
+    "options": {
+      "A": "极低出生体重儿",
+      "B": "超低出生体重儿",
+      "C": "低出生体重儿",
+      "D": "正常体重儿",
+      "E": "巨大儿"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "15",
+      "number": "28",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "按常见国内教学界值，出生体重达 4 000 g 属巨大儿。",
+      "transfer": "“大于胎龄”依据同胎龄体重百分位，不等同固定的巨大儿阈值。"
+    },
+    "topic": "newborn",
+    "sharedOptions": "b2-up-basics-ped-b-26-28"
+  },
+  {
+    "id": "b2-up-basics-ped-b-29",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "麻腮风疫苗采用",
+    "options": {
+      "A": "皮下注射",
+      "B": "皮内注射",
+      "C": "肌内注射",
+      "D": "静脉注射",
+      "E": "口服用药"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "16",
+      "number": "29",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "我国免疫程序中的麻腮风疫苗采用皮下注射。",
+      "transfer": "核对疫苗、给药途径、接种部位和剂次，不能用其他疫苗的途径类推。"
+    },
+    "topic": "child-infection",
+    "sharedOptions": "b2-up-basics-ped-b-29-30"
+  },
+  {
+    "id": "b2-up-basics-ped-b-30",
+    "book": "基础知识",
+    "chapter": "儿科护理学",
+    "type": "B 型题",
+    "stem": "百白破疫苗采用",
+    "options": {
+      "A": "皮下注射",
+      "B": "皮内注射",
+      "C": "肌内注射",
+      "D": "静脉注射",
+      "E": "口服用药"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "16",
+      "number": "30",
+      "answerPage": "16"
+    },
+    "analysis": {
+      "reason": "国家免疫规划百白破疫苗通常采用肌内注射。",
+      "transfer": "核对剂型和年龄适宜部位，并记录批号、剂次与接种后反应。"
+    },
+    "topic": "child-infection",
+    "sharedOptions": "b2-up-basics-ped-b-29-30"
+  },
+  {
+    "id": "b1-basics-behavior-a-1",
+    "book": "基础知识",
+    "chapter": "行为规范",
+    "type": "A1/A2 型题",
+    "stem": "医护人员应弘扬下列哪项，严格自律，不索取和非法收受患者财物，不利用执业之便谋取不正当利益",
+    "options": {
+      "A": "廉洁从医",
+      "B": "爱岗敬业",
+      "C": "高尚医德",
+      "D": "科学发展观",
+      "E": "甘于奉献"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "1"
+    },
+    "analysis": {
+      "reason": "题干用“弘扬”与高尚医德搭配，后半句对应拒绝收受财物及禁止利用执业谋取不当利益。",
+      "transfer": "遇行为规范原文类题时核对问的是规范原则还是对应行动。临床廉洁要求可结合现行廉洁从业准则学习。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b1-basics-behavior-a-2",
+    "book": "基础知识",
+    "chapter": "行为规范",
+    "type": "A1/A2 型题",
+    "stem": "忠诚职业，尽职尽责，正确处理同行同事间关系，互相尊重，互相配合，和谐共事，体现了《医疗机构从业人员行为规范》的",
+    "options": {
+      "A": "乐于奉献，热心公益",
+      "B": "爱岗敬业，团结协作",
+      "C": "廉洁自律，恪守医德",
+      "D": "尊重患者，关爱生命",
+      "E": "严谨求实,精益求精"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "2"
+    },
+    "analysis": {
+      "reason": "尽职尽责和尊重同事、密切配合对应爱岗敬业、团结协作。",
+      "transfer": "在交接班或多学科病例中，清晰说明任务、回报信息与相互尊重都落实这一原则。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b1-basics-behavior-a-3",
+    "book": "基础知识",
+    "chapter": "行为规范",
+    "type": "A1/A2 型题",
+    "stem": "积极参加上级安排的指令性医疗任务和社会公益性的扶贫、义诊、助残、支农、援外等活动，主动开展公众健康教育，体现了《医疗机构从业人员行为规范》的",
+    "options": {
+      "A": "乐于奉献，热心公益",
+      "B": "爱岗敬业,团结协作",
+      "C": "廉洁自律，恪守医德",
+      "D": "尊重患者，关爱生命",
+      "E": "严谨求实，精益求精"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "3"
+    },
+    "analysis": {
+      "reason": "主动参与义诊、援助和公众健康教育等社会公益服务，对应乐于奉献、热心公益。",
+      "transfer": "区分面向患者的服务质量、面向同事的协作，及面向社会的公益行动。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b1-basics-behavior-a-4",
+    "book": "基础知识",
+    "chapter": "行为规范",
+    "type": "A1/A2 型题",
+    "stem": "医务人员的行为规范不包括",
+    "options": {
+      "A": "遵纪守法，依法执业",
+      "B": "优质服务，医患和谐",
+      "C": "以人为本，践行宗旨",
+      "D": "规范文书，规范试验",
+      "E": "严谨求实,精益求精"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "4"
+    },
+    "analysis": {
+      "reason": "题目考明确列出的基本行为规范。依法执业、优质服务、以人为本和严谨求实均在列。",
+      "transfer": "医疗文书和研究活动另有具体要求。做归类题时注意题干问的是哪一层规范。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b1-basics-behavior-a-5",
+    "book": "基础知识",
+    "chapter": "行为规范",
+    "type": "A1/A2 型题",
+    "stem": "患者男，35岁。因车祸致“硬膜外血肿”。术后第1天上午，其妻子要求进入ICU探视。 护士在和其家属沟通时，下列说法较为合适的是",
+    "options": {
+      "A": "“您不能探视，这是医院规定，您必须遵守”",
+      "B": "“医院规定上午不能探视，我也没办法”",
+      "C": "“您如果进来探视，会造成患者感染，真感染了，您自己负责任”",
+      "D": "“上午是治疗时间，探视会增加感染风险，请在下午规定的时间探视”",
+      "E": "“手术很成功，明天就出监护室了，您没必要担心的”"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "25",
+      "answerPage": "25",
+      "number": "5"
+    },
+    "analysis": {
+      "reason": "D 在给定选项中最能同时说明安排、提供可执行的探视时间并避免指责家属。",
+      "transfer": "临床沟通可以先回应家属担心，再给出原因、可用的替代方式和后续联系渠道。"
+    },
+    "topic": "medical-ethics",
+    "uncertainty": "探视安排与感染风险须按机构和患者实际情况判断。"
+  },
+  {
+    "id": "b1-basics-ethics-a-1",
+    "book": "基础知识",
+    "chapter": "医学伦理道德",
+    "type": "A1/A2 型题",
+    "stem": "医学伦理的基本原则不包括",
+    "options": {
+      "A": "尊重原则",
+      "B": "不伤害原则",
+      "C": "公正原则",
+      "D": "有利原则",
+      "E": "照顾原则"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "1"
+    },
+    "analysis": {
+      "reason": "常用四原则为尊重自主、不伤害、有利和公正。“照顾”可体现其中原则，但不是这一框架中并列的一条。",
+      "transfer": "将自主对应知情选择，不伤害对应减少风险，有利对应促进患者利益，公正对应公平对待。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b1-basics-ethics-a-2",
+    "book": "基础知识",
+    "chapter": "医学伦理道德",
+    "type": "A1/A2 型题",
+    "stem": "护士在准备药物给患者进行肌内注射时不慎将针头污染，立即更换注射器，这体现了伦理原则的",
+    "options": {
+      "A": "公平原则",
+      "B": "自主原则",
+      "C": "行善原则",
+      "D": "不伤害原则",
+      "E": "尊重原则"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "2"
+    },
+    "analysis": {
+      "reason": "发现针头污染后更换器械，直接避免将污染带入患者体内，最符合不伤害原则。",
+      "transfer": "临床行为往往同时涉及多项原则。题问最直接作用时，从阻断的具体风险选起。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b1-basics-ethics-a-3",
+    "book": "基础知识",
+    "chapter": "医学伦理道德",
+    "type": "A1/A2 型题",
+    "stem": "一患者因不慎从高处坠落致昏迷，被急救车送至医院急诊，需紧急手术抢救，但患者未办理住院手续，患者家属未能及时赶到，此时医护人员正确的处理是",
+    "options": {
+      "A": "尊重自主权,待患者家属签字同意后再行手术",
+      "B": "尊重知情同意权,待患者家属签字同意后再行手术",
+      "C": "尊重患者的隐私权，待患者家属赶到后再行手术",
+      "D": "依据有利原则，由科主任签字，医院审查批准后，紧急实施手术",
+      "E": "请急救车医护人员代行患者的权利，紧急实施手术挽救患者生命"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "3"
+    },
+    "analysis": {
+      "reason": "生命垂危等紧急情况下，无法取得患者或近亲属意见时，经医疗机构负责人或授权负责人批准，可立即采取相应医疗措施。",
+      "transfer": "区分常规知情同意和法定紧急例外，同时记录紧急性、联系情况与批准过程。"
+    },
+    "topic": "medical-ethics",
+    "uncertainty": "现行法要求医疗机构负责人或授权负责人批准，不能用科主任签字替代。"
+  },
+  {
+    "id": "b1-basics-ethics-a-4",
+    "book": "基础知识",
+    "chapter": "医学伦理道德",
+    "type": "A1/A2 型题",
+    "stem": "患者男，胃大部切除术后，伤口疼痛影响睡眠，但因害怕成瘾，拒绝使用哌替啶等镇痛药物，医护人员同意了其要求，体现了尊重患者的",
+    "options": {
+      "A": "知情同意权",
+      "B": "隐私保密权",
+      "C": "自主权",
+      "D": "人格尊严",
+      "E": "监督服务权"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "4"
+    },
+    "analysis": {
+      "reason": "患者在充分知情且具备决定能力时，可以拒绝某项止痛用药，体现自主决定。",
+      "transfer": "尊重选择后仍要解释疼痛控制目标，了解顾虑并讨论可接受的替代方案。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b1-basics-ethics-a-5",
+    "book": "基础知识",
+    "chapter": "医学伦理道德",
+    "type": "A1/A2 型题",
+    "stem": "患者女，38岁。因急性腹痛入院，诊断为 “异位妊娠、HIV阳性”，某护士在中午吃饭的时候跟其他护士讨论其病情，被其他患者听到。护士的做法",
+    "options": {
+      "A": "侵犯了患者的隐私权",
+      "B": "侵犯了患者的知情权",
+      "C": "侵犯了患者的公平权",
+      "D": "属于正常的同事间患者病情交流",
+      "E": "侵犯了患者的人格权"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_外妇儿科护理学.pdf",
+      "pages": "26",
+      "answerPage": "26",
+      "number": "5"
+    },
+    "analysis": {
+      "reason": "在不适合交流病情的场所讨论诊断，导致他人得知患者健康信息，侵犯隐私。",
+      "transfer": "临床讨论限定于照护所需人员，并选择能保护信息的环境，不应在公共区域谈论可识别病情。"
+    },
+    "topic": "medical-ethics"
+  },
+  {
+    "id": "b1-related-edu-a-1",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "健康教育学是一门以下列哪项为对象的科学和艺术",
+    "options": {
+      "A": "健康相关行为",
+      "B": "健康",
+      "C": "疾病",
+      "D": "患者",
+      "E": "教育"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "1",
+      "number": "1",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "按学科定义，研究对象是健康相关行为。疾病和患者可以是开展教育的背景和人群。",
+      "transfer": "注意区分“研究对象”“服务对象”“核心目标”，三个问法可能围绕同一个健康教育案例。"
+    },
+    "topic": "health-education"
+  }
+]

@@ -1,0 +1,441 @@
+[
+  {
+    "id": "b2-up-related-management-a-21",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "根据卫生部1978年颁布的《综合医院组织编制原则试行草案》，300张床位以下的医院，病床与工作人员之比应为",
+    "options": {
+      "A": "1:1.3～1:1.5",
+      "B": "1:1.6～1:1.7",
+      "C": "1:1.3～1:1.4",
+      "D": "1:1.2～1:1.4",
+      "E": "1:1.4～1:1.5"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "21",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "此数值针对旧草案中 300 张床位以下医院的病床与全体工作人员比例。",
+      "transfer": "区分全体工作人员比例和病区护士与实际开放床位比例，不能互换。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "1∶1.3～1∶1.4 是题干所指定的历史编制口径。"
+  },
+  {
+    "id": "b2-up-related-management-a-22",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于护理人员排班的基本原则是",
+    "options": {
+      "A": "符合医院政策原则",
+      "B": "以护士为中心原则",
+      "C": "确保工作安全原则",
+      "D": "满足护士排班需求原则",
+      "E": "保持各班工作量均衡原则"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "22",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "排班按班次需求配置够用、胜任的人员，减少某一班资源过少或长期超负荷。",
+      "transfer": "均衡以患者需求和工作量为尺度，不等于每班人数必须一样。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "工作安全与工作量均衡都重要，参考答案侧重排班原则中的负荷均衡。"
+  },
+  {
+    "id": "b2-up-related-management-a-23",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "领导的作用包括",
+    "options": {
+      "A": "指挥、协调、激励",
+      "B": "管理、协调、激励",
+      "C": "指挥、协调、奖罚",
+      "D": "管理、决策、激励",
+      "E": "管理、决策、奖罚"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "23",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "领导的典型功能包括指挥方向、协调人员活动与激励目标达成。",
+      "transfer": "在急救班组中对应明确任务、分配协作关系和支持团队表现。"
+    },
+    "topic": "nursing-leadership"
+  },
+  {
+    "id": "b2-up-related-management-a-24",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于领导非权力影响力的是",
+    "options": {
+      "A": "品格因素",
+      "B": "才能因素",
+      "C": "知识因素",
+      "D": "魅力因素",
+      "E": "感情因素"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "24",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "该分类把品格、能力、知识和感情列为非权力影响因素。",
+      "transfer": "区分岗位赋予的正式权力与专业能力、信任带来的个人影响。"
+    },
+    "topic": "nursing-leadership",
+    "uncertainty": "“魅力”在其他领导理论中也可视为个人影响力，题目采用教材的四因素分类。"
+  },
+  {
+    "id": "b2-up-related-management-a-25",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "领导对初步成熟的下属给予说明、指导和检查体现的是",
+    "options": {
+      "A": "高工作，低关系",
+      "B": "低工作，高关系",
+      "C": "高工作，高关系",
+      "D": "低工作，低关系",
+      "E": "中等工作，高关系"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "25",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "按情境领导模型，对起步阶段已有一定能力但仍需大量指导者，同时强化任务指导和关系支持。",
+      "transfer": "任务能力会随工作变化，成熟护士接手陌生专科任务时也可能需要具体指导。"
+    },
+    "topic": "nursing-leadership"
+  },
+  {
+    "id": "b2-up-related-management-a-26",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "授权的第一步是",
+    "options": {
+      "A": "选择授权对象",
+      "B": "与下属沟通",
+      "C": "分析、确定需授权的工作",
+      "D": "调查研究",
+      "E": "听取下属意见"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "26",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "先判断任务是否可以授权、要求什么能力，再选合适的人并沟通范围。",
+      "transfer": "授权中明确成果、权限、督导及异常上报，不能把最终监督责任一并移交。"
+    },
+    "topic": "nursing-leadership"
+  },
+  {
+    "id": "b2-up-related-management-a-27",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "提出需要层次理论的是",
+    "options": {
+      "A": "弗隆姆",
+      "B": "卢因",
+      "C": "赫兹伯格",
+      "D": "马斯洛",
+      "E": "奥伦"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "27",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "需要层次理论由马斯洛提出，经典分类涵盖生理、安全、归属、尊重和自我实现。",
+      "transfer": "用理论帮助访谈员工需要，避免把不同人的需要误当固定顺序。"
+    },
+    "topic": "nursing-leadership"
+  },
+  {
+    "id": "b2-up-related-management-a-28",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于沟通过程步骤的是",
+    "options": {
+      "A": "编码",
+      "B": "译码",
+      "C": "信息源",
+      "D": "接收者",
+      "E": "传递信息"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "28",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "编码、发送和解码属于动作，接收者是承担这些活动的角色之一。",
+      "transfer": "用闭环沟通检查信息是否传达、被复述并由发送者确认。"
+    },
+    "topic": "nursing-communication",
+    "uncertainty": "信息源和接收者都可视为沟通要素；作为“步骤”本题不够清晰。"
+  },
+  {
+    "id": "b2-up-related-management-a-29",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于有效沟通原则的是",
+    "options": {
+      "A": "尽量应用正式沟通",
+      "B": "保持信息权威性",
+      "C": "根据实际情况，灵活应对",
+      "D": "组织结构完整性",
+      "E": "上级领导直接发布命令"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "29",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "参考答案强调建立清晰稳定的信息路径，避免责任缺位或信息断点。",
+      "transfer": "临床紧急信息可快速联络，事后仍要补齐记录与责任交接。"
+    },
+    "topic": "nursing-communication",
+    "uncertainty": "组织结构完整可促进沟通，灵活应对和正式渠道本身也有价值。"
+  },
+  {
+    "id": "b2-up-related-management-a-30",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于有效沟通方法的是",
+    "options": {
+      "A": "营造良好的沟通环境",
+      "B": "多用评价性语言",
+      "C": "少用描述性语言",
+      "D": "增强情绪感染力",
+      "E": "明确表态下结论"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "30",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "适合的环境能减少干扰、保护隐私和促进反馈；过多评价性语言可能限制表达。",
+      "transfer": "择合适时间地点，用具体观察代替人格标签并主动核对理解。"
+    },
+    "topic": "nursing-communication"
+  },
+  {
+    "id": "b2-up-related-management-a-31",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "护理管理者在谈话时应开诚布公，体现谈话技巧的是",
+    "options": {
+      "A": "善于运用倾听技巧",
+      "B": "善于激发下属谈话愿望",
+      "C": "善于启发下属讲真情实话",
+      "D": "善于利用反馈机制",
+      "E": "避免一味说教"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "31",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "教材将诚恳直接的方式与激发谈话意愿相连。",
+      "transfer": "先解释谈话目的、留出叙述时间，再复述关键事实和共同决定。"
+    },
+    "topic": "nursing-communication",
+    "uncertainty": "开诚布公也可能帮助下属讲真话，选项之间有重叠。"
+  },
+  {
+    "id": "b2-up-related-management-a-32",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于有效训导的方法是",
+    "options": {
+      "A": "谈话的技巧",
+      "B": "沟通的技巧",
+      "C": "组织会议的技巧",
+      "D": "控制讨论",
+      "E": "有效沟通的策略"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "32",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "有效训导要把讨论保持在具体行为、影响和改进计划上，避免跑题及情绪升级。",
+      "transfer": "控制讨论不是压制发言；留出说明机会，必要时在私下沟通。"
+    },
+    "topic": "nursing-communication"
+  },
+  {
+    "id": "b2-up-related-management-a-33",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "认为“对于所有组织来说，冲突都是与生俱来的”的是",
+    "options": {
+      "A": "相互作用观点",
+      "B": "现代企业管理制度观点",
+      "C": "人文主义观点",
+      "D": "传统观点",
+      "E": "人际关系观点"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28",
+      "number": "33",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "人际关系观点认为冲突在组织中普遍存在；相互作用观点还强调某些冲突可能有建设性。",
+      "transfer": "区分任务分歧与人身攻击，前者可通过明确共同目标促进改进。"
+    },
+    "topic": "nursing-communication"
+  },
+  {
+    "id": "b2-up-related-management-a-34",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "不能解决问题，有时还会使冲突加剧的冲突处理方法是",
+    "options": {
+      "A": "压制冲突",
+      "B": "转移目标",
+      "C": "推延",
+      "D": "不予理睬",
+      "E": "第三者仲裁"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "28–29",
+      "number": "34",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "忽视矛盾会让根因得不到处理，使误解或不安全行为继续。",
+      "transfer": "优先评估患者安全，再择时澄清事实、影响及可行动的解决办法。"
+    },
+    "topic": "nursing-communication",
+    "uncertainty": "压制和拖延也可能加剧冲突，题目按教材案例选择不予理睬。"
+  },
+  {
+    "id": "b2-up-related-management-a-35",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于处理冲突传统方法的是",
+    "options": {
+      "A": "拖延",
+      "B": "组织目标",
+      "C": "明确职责",
+      "D": "公正原则",
+      "E": "培训人员"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "35",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "拖延是教材列出的传统冲突应对方式，可暂缓但不能就此解决分歧。",
+      "transfer": "短暂降温可有价值，需约定复谈时间与解决路径，避免无限搁置。"
+    },
+    "topic": "nursing-communication"
+  },
+  {
+    "id": "b2-up-related-management-a-36",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "协调的作用有",
+    "options": {
+      "A": "目标导向",
+      "B": "勤于沟通",
+      "C": "利益一致",
+      "D": "整体优化",
+      "E": "调动员工积极性"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "36",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "协调减少任务重复、资源冲突与沟通阻塞，从而可提高成员参与和积极性。",
+      "transfer": "通过统一优先级、交接责任和处理障碍让协作顺畅。"
+    },
+    "topic": "nursing-management"
+  }
+]

@@ -1,0 +1,439 @@
+[
+  {
+    "id": "b2-up-related-management-a-37",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于工作关系协调基础的是",
+    "options": {
+      "A": "目标",
+      "B": "沟通",
+      "C": "利益",
+      "D": "管理",
+      "E": "公平"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "37",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "协调时需理解各方利益和约束，使协作有共同受益与持续动力。",
+      "transfer": "并行明确患者安全这一共同目标和各角色责任，避免只谈局部利益。"
+    },
+    "topic": "nursing-communication"
+  },
+  {
+    "id": "b2-up-related-management-a-38",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "前馈控制的工作重点是",
+    "options": {
+      "A": "出现问题后及时补救",
+      "B": "防止偏差的继续发展",
+      "C": "反复对可能出现的结果进行预测",
+      "D": "防止所使用的资源在质和量上产生偏差",
+      "E": "根据情况对计划进行调整和控制影响因素，确保目标的实现"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "38",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "前馈控制发生在执行前，预先检查投入的人力、物资及流程条件，避免质量和数量偏差。",
+      "transfer": "术前核对和设备准入属于事前防范；实时监测属于现场控制。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b2-up-related-management-a-39",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于有效控制特征的是",
+    "options": {
+      "A": "信息的及时性",
+      "B": "强调例外",
+      "C": "明确的目的性",
+      "D": "标准的合理性",
+      "E": "多重标准"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "39",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "发现偏差之后要有及时准确的信息才能纠正；“多重标准”也应看是否导致冲突或不可比。",
+      "transfer": "设计指标时兼顾及时性、准确性、合理性和可执行性。"
+    },
+    "topic": "nursing-quality",
+    "uncertainty": "信息及时性本来就是有效控制的特征，参考答案与通行表述冲突。"
+  },
+  {
+    "id": "b2-up-related-management-a-40",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "控制的基本过程第一步是",
+    "options": {
+      "A": "制订预算",
+      "B": "衡量绩效",
+      "C": "明确目标",
+      "D": "建立标准",
+      "E": "预测过程"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "40",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "先建立易测量且与目标一致的控制标准，随后才可衡量绩效与判断偏差。",
+      "transfer": "标准要写明分母、时间窗和计算口径，便于同一流程前后比较。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b2-up-related-management-a-41",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "控制的关键是",
+    "options": {
+      "A": "建立标准",
+      "B": "过程控制",
+      "C": "衡量绩效",
+      "D": "纠正偏差",
+      "E": "目标控制"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "41",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "控制的价值在于根据偏差信号采取措施并验证其效果，只发现问题尚未形成闭环。",
+      "transfer": "改进高风险流程时明确改谁的操作、何时复测、如何防止复发。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b2-up-related-management-a-42",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "护理质量控制方法要从护理实际出发，符合护理工作规律，这体现了",
+    "options": {
+      "A": "质量控制应数据化",
+      "B": "实行全程质量控制",
+      "C": "控制方法应具有科学性",
+      "D": "建立完整的护理质量控制系统",
+      "E": "强调系统的控制"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "42",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "控制方法符合护理工作规律、建立在真实数据与规律上，体现科学性。",
+      "transfer": "结合一线可执行性，先小范围验证指标与改善措施的效果。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b2-up-related-management-a-43",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "对于全面质量管理的含义，描述正确的是",
+    "options": {
+      "A": "强烈地关注患者",
+      "B": "持续不断地评估",
+      "C": "改进组织中每项工作的质量",
+      "D": "长久的度量",
+      "E": "向顾客授权"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "43",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "全面质量管理要求组织内各环节协作并持续改进总体质量，覆盖人员和流程。",
+      "transfer": "患者体验和结果可用来检验全流程质量，而不是只看个别科室指标。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b2-up-related-management-a-44",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "制订标准的原则是",
+    "options": {
+      "A": "调查研究",
+      "B": "覆盖面广",
+      "C": "事实为主",
+      "D": "用数据说话",
+      "E": "人员参与制订"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "44",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "质量标准需基于可核验数据，才能稳定比较和评价。",
+      "transfer": "结合事实调查、人员意见及证据，明确指标口径而非只看习惯。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b2-up-related-management-a-45",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "戴明循环的第四阶段是",
+    "options": {
+      "A": "实施阶段",
+      "B": "检查阶段",
+      "C": "管理阶段",
+      "D": "处理阶段",
+      "E": "计划阶段"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "45",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "PDCA 第四步为处理或行动，即巩固有效改变或修订后进入下一轮。",
+      "transfer": "PDSA 的 Study 强调先比较观察与预期，再根据学习结果决定推广、调整或放弃。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b2-up-related-management-a-46",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "基础护理管理的内容不包括",
+    "options": {
+      "A": "给氧",
+      "B": "吸痰",
+      "C": "床单位的准备",
+      "D": "骨折固定",
+      "E": "电除颤"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "46",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "题库按其管理内容分类将电除颤排除于基础护理，给氧、吸痰和床单位管理为较常见的基础环节。",
+      "transfer": "明确各技能操作权限与训练要求，并按情境调用急救流程。"
+    },
+    "topic": "nursing-quality",
+    "uncertainty": "电除颤属于急救技术，骨折固定也可在其他分类中视为急救或专科技术。"
+  },
+  {
+    "id": "b2-up-related-management-a-47",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "制订专科护理技术常规时应遵循",
+    "options": {
+      "A": "普遍性和适用性",
+      "B": "普遍性和特殊性",
+      "C": "科学性和先进性",
+      "D": "可行性和应用性",
+      "E": "科学性和特殊性"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "47",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "专科护理技术常规应以证据和专业进展为据，同时确保可执行和安全。",
+      "transfer": "按人群和设备校核适用性，写明禁忌、观察重点和复核时间。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b2-up-related-management-a-48",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "造成患者轻度残疾、器官组织损伤导致一般功能障碍的是",
+    "options": {
+      "A": "一级医疗事故",
+      "B": "二级医疗事故",
+      "C": "三级医疗事故",
+      "D": "四级医疗事故",
+      "E": "五级医疗事故"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "48",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "按《医疗事故处理条例》，造成轻度残疾或器官组织损伤导致一般功能障碍的，属三级医疗事故。",
+      "transfer": "区分医疗事故分级和医疗质量安全不良事件报告分级，两者体系不同。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b2-up-related-management-a-49",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "因护士在患者及其家属面前说话不注意语气与形象引起的护理缺陷属于",
+    "options": {
+      "A": "护理管理不善造成的缺陷",
+      "B": "违反护理规范、常规所造成的缺陷",
+      "C": "执行医瞩不当所造成的缺陷",
+      "D": "工作不认真、缺乏责任感造成的缺陷",
+      "E": "护士培训工作不到位造成的缺陷"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "29",
+      "number": "49",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "参考答案采用旧教材的缺陷分类，实务中应记录具体言行及其对患者理解和信任的影响。",
+      "transfer": "用事实反馈并检查人员培训和现场条件，再开展改进。"
+    },
+    "topic": "nursing-quality",
+    "uncertainty": "题干只描述具体沟通表现，不足以直接判定人员缺乏责任心。"
+  },
+  {
+    "id": "b2-up-related-management-a-50",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于护理人员质量评价的是",
+    "options": {
+      "A": "工作好坏评价",
+      "B": "成效大小评价",
+      "C": "目标过程评价",
+      "D": "行为结果评价",
+      "E": "进展快慢评价"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "30",
+      "number": "50",
+      "answerPage": "31"
+    },
+    "analysis": {
+      "reason": "护理人员质量评价可根据其工作行为和产生的护理结果进行。",
+      "transfer": "用多种来源综合评价，既看遵循流程，也看结果、风险及工作条件。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b1-related-management-b-1",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "科学管理学之父是",
+    "options": {
+      "A": "韦伯",
+      "B": "法约尔",
+      "C": "麦格雷戈",
+      "D": "泰勒",
+      "E": "霍桑"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "1"
+    },
+    "analysis": {
+      "reason": "泰勒强调通过观察和研究工作过程改善效率，是科学管理传统的代表。",
+      "transfer": "对照从作业层面改善效率的泰勒和从组织全局归纳管理职能的法约尔。"
+    },
+    "topic": "nursing-management",
+    "sharedOptions": "b1-related-management-b-1-2"
+  },
+  {
+    "id": "b1-related-management-b-2",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "B 型题",
+    "stem": "管理过程之父是",
+    "options": {
+      "A": "韦伯",
+      "B": "法约尔",
+      "C": "麦格雷戈",
+      "D": "泰勒",
+      "E": "霍桑"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "35",
+      "answerPage": "35",
+      "number": "2"
+    },
+    "analysis": {
+      "reason": "法约尔总结计划、组织、指挥、协调和控制等管理活动，是管理过程学派代表。",
+      "transfer": "对照管理职能、作业方法、科层权威，分别对应不同经典理论。"
+    },
+    "topic": "nursing-management",
+    "sharedOptions": "b1-related-management-b-1-2"
+  }
+]

@@ -1,0 +1,440 @@
+[
+  {
+    "id": "b1-related-management-a-63",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于常用激发建设性冲突技术的是",
+    "options": {
+      "A": "重新构建组织",
+      "B": "领导者以身作则",
+      "D": "引进外部成员",
+      "E": "奖励持异议者",
+      "C": "任命批评家"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "63"
+    },
+    "analysis": {
+      "reason": "以身作则通常属于示范领导，并非题设列出的专门激发建设性分歧的方法。",
+      "transfer": "运用异议机制时以方案安全和证据为中心，可邀请不同背景成员及明确讨论规则。"
+    },
+    "topic": "nursing-communication"
+  },
+  {
+    "id": "b1-related-management-a-64",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于协调原则的是",
+    "options": {
+      "A": "勤于公关",
+      "B": "增加利益",
+      "C": "个体优化",
+      "D": "坚持原则",
+      "E": "目标导向"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "64"
+    },
+    "analysis": {
+      "reason": "目标导向使各方从共同结果出发讨论任务、资源和分歧，有助恢复协作。",
+      "transfer": "目标应具体到患者、安全或服务结果，必要时再协商责任和完成时点。"
+    },
+    "topic": "nursing-communication"
+  },
+  {
+    "id": "b1-related-management-a-65",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "处理冲突的方法不包括",
+    "options": {
+      "A": "确定公正处理冲突的原则",
+      "B": "明确共同的组织目标",
+      "C": "加强组织内部竞争意识",
+      "D": "设立意见箱",
+      "E": "培训相关人员"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "65"
+    },
+    "analysis": {
+      "reason": "刻意加强内部竞争可能扩大分歧，不能作为普遍适用的冲突处理方法。",
+      "transfer": "先明确共同目标、公平程序和表达渠道，再按分歧风险决定协商、调解或正式升级。"
+    },
+    "topic": "nursing-communication"
+  },
+  {
+    "id": "b1-related-management-a-66",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "“避免把意见分歧公开化”是何种处理冲突的方法",
+    "options": {
+      "A": "协商",
+      "B": "妥协",
+      "C": "和平共处",
+      "D": "不予理睬",
+      "E": "压制冲突"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "66"
+    },
+    "analysis": {
+      "reason": "和平共处着重求同存异，在保留不同意见时仍维护合作。",
+      "transfer": "若分歧涉及患者安全，应通过适当渠道提出和处理，不能为了保持表面和谐而搁置。"
+    },
+    "topic": "nursing-communication",
+    "uncertainty": "只有避免公开难以区分和平共处、回避及压制，应结合双方实际行为。"
+  },
+  {
+    "id": "b1-related-management-a-67",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "管理者公平合理地分配可以减少和解决矛盾，体现了协调原则的是",
+    "options": {
+      "A": "目标导向",
+      "B": "利益一致",
+      "C": "公平合理",
+      "D": "互相尊重",
+      "E": "整体优化"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "67"
+    },
+    "analysis": {
+      "reason": "公平分配可使各方利益更容易协调，符合 B 的解释。若按题干明示的分配规则，C 也合理。",
+      "transfer": "区分分配程序是否公平与各方利益是否有共同点，二者可能同时出现。"
+    },
+    "topic": "nursing-communication",
+    "uncertainty": "题干直接写“公平合理”，C 也有明显依据，参考答案按利益一致性解释。"
+  },
+  {
+    "id": "b1-related-management-a-68",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "冲突的双方都不寻求解决方法，任其发展，期待环境变化来解决分歧，这种冲突处理方法是",
+    "options": {
+      "A": "不予理睬",
+      "B": "压制冲突",
+      "C": "转移目标",
+      "D": "推延",
+      "E": "和平共处"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "68"
+    },
+    "analysis": {
+      "reason": "双方暂不求解并等待环境变化，按教材称为推延。",
+      "transfer": "推延适用于某些低风险情境。涉及患者安全或持续伤害时，应有明确责任人、措施和复评时点。"
+    },
+    "topic": "nursing-communication"
+  },
+  {
+    "id": "b1-related-management-a-69",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于按控制内容的覆盖面划分控制的是",
+    "options": {
+      "A": "日常控制",
+      "B": "定期控制",
+      "C": "直接控制",
+      "D": "全面控制",
+      "E": "间接控制"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "69"
+    },
+    "analysis": {
+      "reason": "全面控制描述覆盖范围，和专项控制、专题控制构成相应维度。",
+      "transfer": "日常和定期描述时间，直接和间接描述实现方式，题目先按维度筛选。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b1-related-management-a-70",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "护理质量控制中的“压疮发生率”属于",
+    "options": {
+      "A": "同期控制的统计指标",
+      "B": "反馈控制的统计指标",
+      "C": "定期控制的统计指标",
+      "D": "前馈控制的统计指标",
+      "E": "日常控制的统计指标"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "32",
+      "answerPage": "32",
+      "number": "70"
+    },
+    "analysis": {
+      "reason": "压疮发生率是护理实施后反映结果的指标，可反馈用来调整预防流程。",
+      "transfer": "区分前馈风险评估、同期执行检查和事后结果监测，三类控制可以并行。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b1-related-management-a-71",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "“有效的控制系统应是合理的、适用的”体现的控制特征是",
+    "options": {
+      "A": "合理性",
+      "B": "灵活性",
+      "C": "适用性",
+      "D": "战略高度",
+      "E": "多重标准"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "32–33",
+      "answerPage": "33",
+      "number": "71"
+    },
+    "analysis": {
+      "reason": "适用性强调控制系统与实际组织、任务及条件相符。",
+      "transfer": "量具和标准应有用、可行并被一线正确理解，不能只以形式完整作为标准。"
+    },
+    "topic": "nursing-quality",
+    "uncertainty": "句子同时使用“合理”和“适用”，选项概念部分交叠。"
+  },
+  {
+    "id": "b1-related-management-a-72",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于控制条件的是",
+    "options": {
+      "A": "有明确可衡量的标准",
+      "B": "与组织文化相匹配",
+      "C": "畅通的信息传递渠道",
+      "D": "控制人员有较高的素质",
+      "E": "以目标和执行者的积极性为基础"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "72"
+    },
+    "analysis": {
+      "reason": "教材的控制条件主要列明标准、信息通道、人员和目标等，B 不在该特定清单。",
+      "transfer": "实际项目既要建立可衡量条件，也要了解团队如何理解反馈和执行改进。"
+    },
+    "topic": "nursing-quality",
+    "uncertainty": "组织文化匹配有助于实施控制，不能概括为没有关系。"
+  },
+  {
+    "id": "b1-related-management-a-73",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于控制基本过程关键的是",
+    "options": {
+      "A": "制定预算",
+      "B": "衡量绩效",
+      "C": "纠正偏差",
+      "D": "建立标准",
+      "E": "预测过程"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "73"
+    },
+    "analysis": {
+      "reason": "制定标准并测量绩效后，纠正偏差才会改变流程或结果，因而是控制的关键环节。",
+      "transfer": "不要只记录偏差或处罚个人，先分析成因、设计改进并再次监测。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b1-related-management-a-74",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "对生产和工作在时间上进行控制的方法是",
+    "options": {
+      "A": "时间控制",
+      "B": "过程控制",
+      "C": "质量控制",
+      "D": "进度控制",
+      "E": "结果控制"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "74"
+    },
+    "analysis": {
+      "reason": "进度控制按时间节点比较计划工作与实际完成情况，为调整资源和时序提供依据。",
+      "transfer": "质量、成本和进度可分别监测。加快进度也要守住患者安全及操作质量。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b1-related-management-a-75",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "在控制过程中，管理者按照标准对资源配置、工作成果等进行监测的阶段是",
+    "options": {
+      "A": "制定预算",
+      "B": "衡量绩效",
+      "C": "明确目标",
+      "D": "进度控制",
+      "E": "监测过程"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "75"
+    },
+    "analysis": {
+      "reason": "按标准收集实际资源、过程或工作结果数据属于衡量绩效，之后才比较偏差并采取行动。",
+      "transfer": "明确观察单位、时间和分母，避免把不同病区或不同风险人群的数据直接比较。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b1-related-management-a-76",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "属于质量控制基础的是",
+    "options": {
+      "A": "明确的目标",
+      "B": "管理者的素质",
+      "C": "良好的组织文化氛围",
+      "D": "及时的信息沟通体系",
+      "E": "各类质量标准"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "76"
+    },
+    "analysis": {
+      "reason": "有清楚的质量标准，才能判断预期要求和实际结果之间的差距。",
+      "transfer": "标准不只是目标数字，还要定义数据、采集方式、频率及触发改进的条件。"
+    },
+    "topic": "nursing-quality"
+  },
+  {
+    "id": "b1-related-management-a-77",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "在控制工作中发现问题、纠正偏差时应寻求发展，体现的控制原则是",
+    "options": {
+      "A": "控制关键点的原则",
+      "B": "追求卓越的原则",
+      "C": "直接控制的原则",
+      "D": "与计划相一致的原则",
+      "E": "寻求发展的原则"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "77"
+    },
+    "analysis": {
+      "reason": "发现偏差后寻求改进而非仅恢复最低要求，是追求卓越原则的出题用法。",
+      "transfer": "通过小规模试验核对改善证据，再决定推广，避免用更严格的指标代替真正改进。"
+    },
+    "topic": "nursing-quality",
+    "uncertainty": "B 与 E 在文字上部分重叠，参考答按教材命名为追求卓越。"
+  },
+  {
+    "id": "b1-related-management-a-78",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于持续质量改进概念主要内容的是",
+    "options": {
+      "A": "强调顾客的需要",
+      "B": "强调全员参与",
+      "C": "强调质量是制造出来的",
+      "D": "改进组织中每项工作的质量",
+      "E": "强调对员工尊重"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "33",
+      "answerPage": "33",
+      "number": "78"
+    },
+    "analysis": {
+      "reason": "参考答案采用特定教材表述。实际持续改进通常以患者需求、团队参与、系统过程和重复评价为基础。",
+      "transfer": "区分整体改进目标与单个项目边界，持续改进不要求同时改变全部流程。"
+    },
+    "topic": "nursing-quality",
+    "uncertainty": "持续质量改进可改善各工作环节，D 不是普遍应排除的内容。"
+  }
+]

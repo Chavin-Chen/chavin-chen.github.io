@@ -1,0 +1,440 @@
+[
+  {
+    "id": "b2-up-basics-surg-a-18",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "原发性腹膜炎最常见的感染来源是",
+    "options": {
+      "A": "女性生殖器官化脓性炎症",
+      "B": "产后感染",
+      "C": "外伤导致腹腔开放",
+      "D": "急性胰腺炎",
+      "E": "病原菌经血运感染"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "18",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "原发性腹膜炎指没有明显需手术处理的腹腔感染源，题库用血行途径与穿孔型继发感染区分。",
+      "transfer": "肝硬化腹水背景下要考虑自发性细菌性腹膜炎，同时警惕继发感染。"
+    },
+    "topic": "acute-abdomen",
+    "uncertainty": "血行播散是可能机制，自发性腹膜炎也常与细菌移位等有关。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-19",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "腹部空腔脏器破裂的最主要临床表现是",
+    "options": {
+      "A": "胃肠道症状",
+      "B": "肠麻痹",
+      "C": "内出血征象",
+      "D": "全身感染症状",
+      "E": "腹膜刺激征"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "19",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "空腔脏器破裂后消化液及细菌进入腹腔，常表现为压痛、反跳痛及肌紧张。",
+      "transfer": "早期体征可不明显；动态复查、影像和循环评估共同决定下一步。"
+    },
+    "topic": "surgery-trauma"
+  },
+  {
+    "id": "b2-up-basics-surg-a-20",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "诊断肝、脾破裂的首选方法是",
+    "options": {
+      "A": "B超检查",
+      "B": "同位素扫描",
+      "C": "X线检查",
+      "D": "诊断性腹腔穿刺和腹腔灌洗",
+      "E": "腹部压痛"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "20",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "床旁超声无需搬动患者，可及时发现与出血相关的游离液体。",
+      "transfer": "重点区分不稳定者的急救筛查与稳定者的创伤分级，不凭一次阴性超声排除损伤。"
+    },
+    "topic": "surgery-trauma",
+    "uncertainty": "超声适于快速筛查腹腔积液，稳定患者确诊和分级通常依增强 CT。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-21",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "胃、十二指肠溃疡发生穿孔时X线检查表现为",
+    "options": {
+      "A": "胸腔积液",
+      "B": "肠腔内出现液平",
+      "C": "肠管扩张充气",
+      "D": "膈下游离气体",
+      "E": "肋膈角消失"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "21",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "消化道穿孔释放腔内气体，直立位 X 线可见膈下游离气体。",
+      "transfer": "平片阴性仍可有穿孔，病情稳定且可及时获取时 CT 更敏感。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b2-up-basics-surg-a-22",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肠扭转的临床特点为",
+    "options": {
+      "A": "多见于5～10岁儿童",
+      "B": "频繁呕吐伴对称性腹胀",
+      "C": "不易发生绞窄",
+      "D": "腹痛常向肩背部放射",
+      "E": "常在饱食后剧烈运动而发病"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "22",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "肠扭转为肠管和系膜旋转，可导致闭袢梗阻和缺血。",
+      "transfer": "持续剧痛、呕吐、腹胀合并灌注异常时紧急评估绞窄。"
+    },
+    "topic": "acute-abdomen",
+    "uncertainty": "饱餐后活动仅是旧教学的部分肠扭转诱因，不能作为通用诊断条件。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-23",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肛裂的主要特点是",
+    "options": {
+      "A": "无痛性便血",
+      "B": "肛门部下坠感",
+      "C": "疼痛性便血",
+      "D": "肛门有脓性分泌物",
+      "E": "经常有稀便"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7–8",
+      "number": "23",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "肛裂典型表现为排便时撕裂样痛伴鲜血，多在纸上或便表。",
+      "transfer": "无痛滴血更常见于内痔；有脓性分泌物则考虑肛周脓肿破溃或肛瘘。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b2-up-basics-surg-a-24",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "门静脉高压时，肝功能检查结果正确的是",
+    "options": {
+      "A": "白蛋白、球蛋白均降低，白球比例不变",
+      "B": "总蛋白、白蛋白均降低，白球比例不变",
+      "C": "白蛋白降低，球蛋白升高，白球比例倒置",
+      "D": "总蛋白、球蛋白均降低，白球比例倒置",
+      "E": "白蛋白、球蛋白、总蛋白均降低，比值不变"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "24",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "肝硬化可因白蛋白合成不足和球蛋白相对升高出现 A/G 倒置。",
+      "transfer": "白蛋白、INR 指向合成功能，脾大、侧支循环和血小板减少提示门脉高压。"
+    },
+    "topic": "hepatobiliary",
+    "uncertainty": "白球比倒置是部分慢性肝病线索，不能由门静脉高压本身直接推出。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-25",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "门静脉的正常压力为",
+    "options": {
+      "A": "5～12 cmH₂O",
+      "B": "13～24 cmH₂O",
+      "C": "25～35 cmH₂O",
+      "D": "36～45 cmH₂O",
+      "E": "45～60 cmH₂O"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "25",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "参考答案以水柱高度给出传统绝对压力范围，临床常借助肝静脉压力梯度评估窦性门脉高压。",
+      "transfer": "分清绝对压力和压力差；肝静脉压力梯度达到 10 mmHg 为临床显著门脉高压的常用标准。"
+    },
+    "topic": "hepatobiliary",
+    "uncertainty": "绝对门静脉压力会受测量和参照点影响，不能和肝静脉压力梯度混用。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-26",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于原发性肝癌的转移途径，下列描述正确的是",
+    "options": {
+      "A": "癌栓经肝动脉系统在肝内转移",
+      "B": "肝外转移最多见于胆囊、胃与胰腺",
+      "C": "很少向邻近脏器直接蔓延，以淋巴转移为主",
+      "D": "淋巴转移主要累及腹腔淋巴干",
+      "E": "容易侵犯门静脉分支，癌栓经门静脉系统转移"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "26",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "肝细胞癌易侵犯门静脉分支，癌栓可导致肝内播散及门静脉阻塞。",
+      "transfer": "影像中关注癌栓与非肿瘤性血栓的区别；分期还需评估远处转移。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-up-basics-surg-a-27",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "胰腺疾病和胆道疾病相互关联的解剖基础是",
+    "options": {
+      "A": "胰管与胆总管二者解剖位置靠近",
+      "B": "胰腺导管和胆总管下端有共同通路、共同开口",
+      "C": "胰腺有副胰管和胆总管相通",
+      "D": "胆总管和胰腺导管均开口于十二指肠内侧壁",
+      "E": "胰腺导管开口于胆总管开口之下"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "27",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "胆总管与主胰管常汇入肝胰壶腹、经大乳头开口，壶腹结石可同时影响胆汁和胰液排出。",
+      "transfer": "解剖存在变异；识别伴胆管炎或持续梗阻的胆源性胰腺炎。"
+    },
+    "topic": "pancreatitis"
+  },
+  {
+    "id": "b2-up-basics-surg-a-28",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "胆道疾病首选的检查方法是",
+    "options": {
+      "A": "B超",
+      "B": "腹部平片",
+      "C": "内镜逆行胰胆管造影",
+      "D": "经皮穿刺肝胆道成像",
+      "E": "经皮穿刺胆道造影"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "28",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "腹部超声能评估胆囊结石、胆囊壁和胆管是否扩张，是常用首检。",
+      "transfer": "怀疑胆总管结石时按风险考虑磁共振胰胆管造影或内镜超声，ERCP 多用于治疗。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-up-basics-surg-a-29",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "引起胰腺“自我消化”的主要消化酶为",
+    "options": {
+      "A": "胰脂肪酶",
+      "B": "胰淀粉酶",
+      "C": "胰蛋白酶",
+      "D": "胰岛素",
+      "E": "胰高血糖素"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "29",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "胰蛋白酶原异常活化可启动其他胰酶活化，传统上以此解释胰腺自身消化。",
+      "transfer": "胰腺炎还有炎症与微循环机制；血清脂肪酶是诊断线索，与胰蛋白酶的触发作用不同。"
+    },
+    "topic": "pancreatitis"
+  },
+  {
+    "id": "b2-up-basics-surg-a-30",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性胰腺炎查体发现脐周皮肤青紫色， 称为",
+    "options": {
+      "A": "卡伦征",
+      "B": "格雷-特纳征",
+      "C": "瘀斑",
+      "D": "紫癜",
+      "E": "皮疹"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "30",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "卡伦征是脐周青紫瘀斑，可因腹腔或腹膜后出血经组织平面扩散出现。",
+      "transfer": "格雷–特纳征在两侧腰腹。两者并非胰腺炎所独有。"
+    },
+    "topic": "pancreatitis"
+  },
+  {
+    "id": "b2-up-basics-surg-a-31",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性阑尾炎时，最有诊断意义的体征是",
+    "options": {
+      "A": "腹肌紧张",
+      "B": "腰大肌试验阳性",
+      "C": "结肠充气试验阳性",
+      "D": "闭孔肌试验阳性",
+      "E": "阑尾点固定性压痛"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "31",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "固定性右下腹阑尾区压痛较有提示价值；腰大肌和闭孔肌试验随阑尾位置不同而变化。",
+      "transfer": "老年、妊娠及异位阑尾可能表现不典型，结合病程、其他体征与影像。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b2-up-basics-surg-a-32",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "深静脉血栓形成后，导致肢体疼痛的主要原因是",
+    "options": {
+      "A": "静脉痉挛，肢体淤血，缺氧",
+      "B": "静脉痉挛,肢体缺血,缺氧",
+      "C": "动脉痉挛，肢体淤血，缺氧",
+      "D": "动脉痉挛,肢体缺血,缺氧",
+      "E": "动静脉痉挛，肢体缺血,缺氧"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "32",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "回流受阻导致静脉高压和水肿；严重静脉淤阻才可能影响动脉供血。",
+      "transfer": "区分深静脉血栓与急性动脉缺血，对明显发绀、剧痛或灌注恶化及时升级评估。"
+    },
+    "topic": "vascular-surgery",
+    "uncertainty": "参考答案偏离常见机制，急性深静脉血栓多因静脉回流受阻与局部炎症引起疼痛。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-33",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "成年人颅内压的正常值为",
+    "options": {
+      "A": "70～200 mmH₂O",
+      "B": "80～210 mmH₂O",
+      "C": "90～190 mmH₂O",
+      "D": "60～180 mmH₂O",
+      "E": "70～150 mmH₂O"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "8",
+      "number": "33",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "70～200 mmH₂O 约合 5～15 mmHg，接近成人常见静息颅内压参考范围。",
+      "transfer": "报告时注明体位、测量方式及单位；常规腰穿开口压与直接监测的情境不同。"
+    },
+    "topic": "neuro-surgery"
+  }
+]

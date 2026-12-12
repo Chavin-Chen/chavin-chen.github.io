@@ -1,0 +1,449 @@
+[
+  {
+    "id": "b1-related-edu-a-2",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "对于健康教育与“卫生宣教”的主要区别，说法正确的是",
+    "options": {
+      "A": "健康教育是简单的信息传播",
+      "B": "卫生宣教融合了多学科的知识",
+      "C": "卫生宣教已初步形成自己的理论和方法",
+      "D": "健康教育具备独立的理论和方法体系",
+      "E": "健康教育是作为一种辅助方法为卫生工作某一事件的中心任务服务"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "1",
+      "number": "2",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "健康教育有理论和方法体系，可以根据需求设计活动并评价结果。",
+      "pitfall": "宣传资料是传播工具，发放资料只是活动的一步。",
+      "transfer": "如果案例只问“发了多少材料”，属于活动过程。要评估改变，还要看知识、技能或行为的指标。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-3",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "健康教育的核心是",
+    "options": {
+      "A": "提供健康的信息",
+      "B": "获取健康的知识",
+      "C": "营造健康的氛围",
+      "D": "树立健康的态度",
+      "E": "养成健康的行为"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "1",
+      "number": "3",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "本题问核心目标，落点是能够实践并维持的健康行为。信息、知识和态度是促成改变的环节。",
+      "transfer": "例如随访时，把“能复述目标”和“按计划实行”放在不同指标下。"
+    },
+    "topic": "health-education",
+    "also": {
+      "source": {
+        "file": "题库2/上册.pdf",
+        "pages": "17",
+        "number": "1",
+        "answerPage": "21"
+      },
+      "answer": "E"
+    }
+  },
+  {
+    "id": "b1-related-edu-a-4",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "健康促进的三项基本策略包括",
+    "options": {
+      "A": "倡导、增权、教育",
+      "B": "教育、增权、协调",
+      "C": "倡导、增权、协调",
+      "D": "参与、增权、协调",
+      "E": "参与、倡导、协调"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "1",
+      "number": "4",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "健康促进的三项基本策略是倡导、使人具备行动条件（增权）、跨部门协调。",
+      "pitfall": "三项策略是行动方式，制定健康公共政策等五项是行动领域。",
+      "transfer": "遇到“发展个人技能”，把它归入行动领域，再判断项目用了哪种策略。"
+    },
+    "topic": "health-education",
+    "source_url": "https://www.who.int/news-room/questions-and-answers/item/health-promotion"
+  },
+  {
+    "id": "b1-related-edu-a-5",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "下列有关增权的描述，不正确的是",
+    "options": {
+      "A": "增权是人们增强对决定他们生命事件掌控力的过程",
+      "B": "人们有能力对决定自身健康的问题作出明智的选择",
+      "C": "服务对象自己对健康做主的权利是由他人给予的",
+      "D": "增权即自主自律健康行为的“自主”",
+      "E": "灌输服务对象很多专业知识并非自主自律健康行为的“自主”"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "1",
+      "number": "5",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "教材强调个体对健康决策的实际掌控能力。教育者可以提供信息、机会和支持，由个体参与并作出选择。",
+      "transfer": "同样是健康教育，提供可选择的资源和共同制订计划，比单向讲解更能体现题目考查的掌控感。"
+    },
+    "topic": "health-education",
+    "source_url": "https://www.who.int/news-room/questions-and-answers/item/health-promotion"
+  },
+  {
+    "id": "b1-related-edu-a-6",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "对“健康促进”领域的描述，不正确的是",
+    "options": {
+      "A": "创造支持环境",
+      "B": "加强社区行动",
+      "C": "发展个人技能",
+      "D": "提高公共福利",
+      "E": "调整卫生服务方向"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "1",
+      "number": "6",
+      "answerPage": "1"
+    },
+    "analysis": {
+      "reason": "健康促进的五个行动领域包括制定健康公共政策，“提高公共福利”不是其中的正式条目。",
+      "transfer": "答题先判断在考“三项策略”还是“五项领域”，再对照具体条目。"
+    },
+    "topic": "health-education",
+    "source_url": "https://www.who.int/news-room/questions-and-answers/item/health-promotion"
+  },
+  {
+    "id": "b1-related-edu-a-7",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "下列有关健康素养的描述，不正确的是",
+    "options": {
+      "A": "健康素养可以作为衡量个体或者群体是否有能力保持健康的指标",
+      "B": "健康素养是健康教育干预效果的评价指标",
+      "C": "健康素养是后天培养训练和实践获得的技巧或能力",
+      "D": "健康素养等同于文化程度",
+      "E": "健康教育是提高健康素养的主要手段"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "2",
+      "answerPage": "2",
+      "number": "7"
+    },
+    "analysis": {
+      "reason": "健康素养涉及获得、理解、评价并使用健康信息与服务的能力。教育程度相关，但不能替代对实际理解和应用能力的评估。",
+      "transfer": "用真实任务看健康素养，例如复述用药方法或辨认何时求助。也要检查机构是否把信息讲清楚。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-8",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "健康共治所采取的路径是",
+    "options": {
+      "A": "整个政府和全社会",
+      "B": "整个政府和卫生部门",
+      "C": "整个政府和有关企业",
+      "D": "卫生部门和社会组织",
+      "E": "企业和社会组织"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "2",
+      "answerPage": "2",
+      "number": "8"
+    },
+    "analysis": {
+      "reason": "健康共治涉及跨政府部门和社会各方，健康影响因素涵盖教育、交通、环境和工作等多个领域。",
+      "transfer": "按问题识别可参与的个人、社区、机构和政策部门。健康治理的责任不能集中在卫生部门一处。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-9",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "喜欢自我表现属于人类行为发展过程的",
+    "options": {
+      "A": "被动发展阶段",
+      "B": "主动发展阶段",
+      "C": "自主发展阶段",
+      "D": "巩固发展阶段",
+      "E": "自我发展阶段"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "2",
+      "answerPage": "2",
+      "number": "9"
+    },
+    "analysis": {
+      "reason": "按题干采用的行为发展阶段划分，自我表现、主动模仿和探索属于主动发展阶段的常见特点。",
+      "transfer": "行为发展受年龄、环境与学习影响。实际健康教育按理解力、同伴影响和家庭情境设计。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-10",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "行为的构成要素包括环境及",
+    "options": {
+      "A": "主体、客体、结果、反馈",
+      "B": "主体、客体、手段、结果",
+      "C": "机体、客体、结果、反馈",
+      "D": "机体、行为、结果、反馈",
+      "E": "主体、行为、结果、反馈"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "2",
+      "answerPage": "2",
+      "number": "10"
+    },
+    "analysis": {
+      "reason": "在此教材模型中，行为包括主体、客体、手段、结果以及所处环境。",
+      "transfer": "拆解一个实际例子，谁采取了行动、针对谁或什么、怎样做、结果怎样、环境如何影响。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-11",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "属于“人类社会行为”的是",
+    "options": {
+      "A": "睡眠",
+      "B": "摄食",
+      "C": "躲避",
+      "D": "学习",
+      "E": "性行为"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "2",
+      "answerPage": "2",
+      "number": "11"
+    },
+    "analysis": {
+      "reason": "学习通过与社会环境和文化交互获得，是选项中最明确的社会行为。睡眠、摄食等也可能受到社会条件影响。",
+      "transfer": "区分行为的生物基础与社会习得层次，处理病例时兼顾二者。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-12",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "对人类行为“可塑性”的阐述，正确的是",
+    "options": {
+      "A": "是改变不良行为的关键",
+      "B": "是开展健康教育的前提",
+      "C": "受遗传、学习的主要影响",
+      "D": "是人类行为区别于动物行为的重要标志",
+      "E": "体现人类行为“适应环境、改造环境”的双重作用"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "2",
+      "answerPage": "2",
+      "number": "12"
+    },
+    "analysis": {
+      "reason": "可塑性指个体行为能随学习、经验和环境调整，是健康教育可影响行为的前提之一。",
+      "transfer": "让对象有练习、反馈和支持的机会，比只重复讲知识更能检验是否发生实际改变。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-13",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "积极应对各种紧张生活事件属于“促进健康行为”中的",
+    "options": {
+      "A": "日常健康行为",
+      "B": "避开有害环境行为",
+      "C": "戒除不良嗜好行为",
+      "D": "预警行为",
+      "E": "合理利用服务资源"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "2",
+      "answerPage": "2",
+      "number": "13"
+    },
+    "analysis": {
+      "reason": "本分类把主动减少压力等不利因素归为避害行为。实际措施可包含情绪调节、求助及环境改善。",
+      "transfer": "辨认选项是按“规避危险”的目标分类，还是按行为发生场景分类。"
+    },
+    "topic": "health-education",
+    "uncertainty": "该题采用特定教材分类，积极应对压力也可作为日常健康管理的一部分。"
+  },
+  {
+    "id": "b1-related-edu-a-14",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "患病后及时就医属于“促进健康行为”中的",
+    "options": {
+      "A": "日常健康行为",
+      "B": "避开有害环境行为",
+      "C": "戒除不良嗜好行为",
+      "D": "预警行为",
+      "E": "合理利用服务资源"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "2",
+      "answerPage": "2",
+      "number": "14"
+    },
+    "analysis": {
+      "reason": "患病后及时就医属于有需要时主动、适当地使用卫生服务。",
+      "transfer": "对应服务资源的实例还包括接种和规范随访。情境中要区分利用服务与其他自我保健行动。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-15",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "驾车时使用安全带属于健康行为中的",
+    "options": {
+      "A": "预警行为",
+      "B": "保健行为",
+      "C": "日常健康行为",
+      "D": "避开有害环境行为",
+      "E": "戒除不良嗜好行为"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "2–3",
+      "answerPage": "3",
+      "number": "15"
+    },
+    "analysis": {
+      "reason": "使用安全带预防潜在伤害，属于针对明确危险场景采取措施的预警行为。",
+      "transfer": "按照行动当时的直接目的分类。规律戴安全带也可成习惯，但本题看的是伤害预防功能。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-16",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "危害健康行为包括",
+    "options": {
+      "A": "特异性危害健康行为、致病性行为模式、不良疾病行为、违法行为",
+      "B": "特异性危害健康行为、致病性行为模式、不良就医行为、违规行为",
+      "C": "特异性危害健康行为、致病性行为模式、不良就医行为、违法行为",
+      "D": "不良生活方式、致病性行为模式、不良疾病行为、违规行为",
+      "E": "不良生活方式、致病性行为模式、不良就医行为、违法行为"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "3",
+      "answerPage": "3",
+      "number": "16"
+    },
+    "analysis": {
+      "reason": "按题目所用课程框架，分类包括不良生活方式、致病性行为模式、不良疾病行为和违规行为。",
+      "transfer": "遇到多个相近选项时逐项核对层级。主动延误诊治属于疾病情境中的不良行为，危险驾驶可归违规行为。"
+    },
+    "topic": "health-education"
+  },
+  {
+    "id": "b1-related-edu-a-17",
+    "book": "相关专业知识",
+    "chapter": "护理健康教育学",
+    "type": "A1/A2 型题",
+    "stem": "当被告知患病时，为尽快恢复健康而主动获得治疗的行为，属于健康行为中的",
+    "options": {
+      "A": "预防行为",
+      "B": "疾病行为",
+      "C": "保健行为",
+      "D": "患者行为",
+      "E": "预警行为"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "3",
+      "answerPage": "3",
+      "number": "17"
+    },
+    "analysis": {
+      "reason": "已明确得知患病后主动接受治疗，属于处在患者角色中的行动。疾病行为还可指从出现症状到寻求确认的反应。",
+      "transfer": "按确诊前、确诊后以及无病时预防来区分题型，用行动目标判断归类。"
+    },
+    "topic": "health-education"
+  }
+]

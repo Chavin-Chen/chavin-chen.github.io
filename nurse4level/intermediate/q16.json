@@ -1,0 +1,441 @@
+[
+  {
+    "id": "b2-up-basics-surg-a-2",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "休克的病理生理基础是",
+    "options": {
+      "A": "血压下降",
+      "B": "心率增快",
+      "C": "中心静脉压下降",
+      "D": "心脏指数下降",
+      "E": "有效循环容量减少"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "6",
+      "number": "2",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "选项 E 可理解为有效循环不足，最接近休克的循环核心。",
+      "transfer": "用血压、末梢灌注、尿量、意识和乳酸综合判断，区分低容量、分布性、心源性及梗阻性。"
+    },
+    "topic": "shock",
+    "uncertainty": "休克的共同机制是组织灌注不足，不同类型未必有总循环血量减少。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-3",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "多器官功能衰竭最先受累的器官是",
+    "options": {
+      "A": "心",
+      "B": "肺",
+      "C": "脑",
+      "D": "肾",
+      "E": "肝"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "6",
+      "number": "3",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "急性炎症和毛细血管漏使肺容易出现氧合障碍，传统考点为肺。",
+      "transfer": "动态观察呼吸、循环、神经状态、尿量与肝肾指标，而非只监测一个器官。"
+    },
+    "topic": "shock",
+    "uncertainty": "肺常较早受累，但多器官功能障碍没有统一受累顺序。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-4",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于全身麻醉术后延迟苏醒及躁动的原因， 正确的是",
+    "options": {
+      "A": "吸入麻醉药过多",
+      "B": "低体温",
+      "C": "镇痛镇静过度",
+      "D": "麻醉药常见副反应",
+      "E": "术前用药量不足"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "6",
+      "number": "4",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "低体温可减慢部分药物清除及神经功能恢复，术后还可有寒战。",
+      "transfer": "延迟苏醒评估应覆盖呼吸、体温、血糖、电解质、残余药物和神经事件。"
+    },
+    "topic": "perioperative",
+    "uncertainty": "麻醉药和镇静药残余也可造成苏醒延迟，题目未给区别条件。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-5",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "心搏、呼吸骤停判断颈动脉有无搏动的时间是",
+    "options": {
+      "A": "<5秒",
+      "B": "<10秒",
+      "C": "<15秒",
+      "D": "<20秒",
+      "E": "<30秒"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "6",
+      "number": "5",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "医护人员对无反应且呼吸异常的成人检查中心动脉搏动至多 10 秒。",
+      "transfer": "无法明确有脉搏即开始按压，避免重复耗时。"
+    },
+    "topic": "emergency-med"
+  },
+  {
+    "id": "b2-up-basics-surg-a-6",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "平均动脉压的正常值是",
+    "options": {
+      "A": "60～100 mmHg",
+      "B": "70～105 mmHg",
+      "C": "80～110 mmHg",
+      "D": "90～115 mmHg",
+      "E": "100～120 mmHg"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "6",
+      "number": "6",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "70～105 mmHg 接近常用成人静息参考范围，可由舒张压加约三分之一脉压粗估。",
+      "transfer": "临床应结合设定灌注目标及器官灌注表现，估算值和有创实测可不同。"
+    },
+    "topic": "circulation",
+    "uncertainty": "平均动脉压正常范围随教材、测量方式和人群有差异。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-7",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "术后引起恶心呕吐的原因不包括",
+    "options": {
+      "A": "术后肠梗阻",
+      "B": "水、电解质紊乱",
+      "C": "患者睡眠不足",
+      "D": "麻醉反应",
+      "E": "颅内压升高"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "6",
+      "number": "7",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "相较其他选项，睡眠不足不是术后恶心呕吐的典型直接原因。",
+      "transfer": "注意区分麻醉药、阿片和手术因素，以及伴腹胀、停排气的肠梗阻。"
+    },
+    "topic": "perioperative"
+  },
+  {
+    "id": "b2-up-basics-surg-a-8",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于患者自控止痛泵(PCA)的优点，下列叙述错误的是",
+    "options": {
+      "A": "镇痛效果好，剂量个体化",
+      "B": "镇痛药用量少",
+      "C": "无任何不良反应",
+      "D": "患者很少产生呼吸抑制",
+      "E": "患者可根据自己的需要调节给药剂量和时间"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "6",
+      "number": "8",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "患者自控镇痛仍可出现嗜睡、恶心、瘙痒及呼吸抑制。",
+      "transfer": "药泵允许患者在处方设定的单次剂量和锁定时间内给药，不能由家属代按或自行改参数。"
+    },
+    "topic": "perioperative"
+  },
+  {
+    "id": "b2-up-basics-surg-a-9",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "人体正常的糖原贮备，在饥饿状态下最多供能的时间为",
+    "options": {
+      "A": "8小时",
+      "B": "12小时",
+      "C": "16小时",
+      "D": "24小时",
+      "E": "48小时"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "9",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "禁食后肝糖原分解帮助维持血糖，随着储备耗减，糖异生和脂肪氧化的比重上升。",
+      "transfer": "分清肝糖原帮助维持血糖、肌糖原主要在肌内消耗。"
+    },
+    "topic": "surgery-nutrition",
+    "uncertainty": "肝糖原利用时间受活动、初始储备与摄入影响，没有统一的 12 小时上限。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-10",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "破伤风患者最初受影响的肌群是",
+    "options": {
+      "A": "颈项肌",
+      "B": "四肢肌群",
+      "C": "面肌",
+      "D": "咀嚼肌",
+      "E": "膈肌"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "10",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "破伤风常先出现咀嚼肌痉挛，表现为牙关紧闭。",
+      "transfer": "后续可能出现颈项强直、吞咽困难和全身痉挛，重点严密观察通气与气道。"
+    },
+    "topic": "surgical-infection"
+  },
+  {
+    "id": "b2-up-basics-surg-a-11",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "属于浅Ⅱ度烧伤的是",
+    "options": {
+      "A": "伤及表皮浅层",
+      "B": "有水疱",
+      "C": "创面无弹性",
+      "D": "3～7天可愈合",
+      "E": "愈合后形成瘢痕"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "11",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "浅Ⅱ度伤及表皮和浅层真皮，常见薄壁水疱、湿润基底和明显疼痛。",
+      "transfer": "按深度、部位和面积复评，早期外观可能随病程改变。"
+    },
+    "topic": "burn-care"
+  },
+  {
+    "id": "b2-up-basics-surg-a-12",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "为了防止超急性排斥反应，器官移植前应做的免疫学监测不包括",
+    "options": {
+      "A": "ABO血型检测",
+      "B": "交叉配合与细胞毒性试验",
+      "C": "人体白细胞抗原的血清学测定",
+      "D": "混合淋巴细胞培养",
+      "E": "血小板抗原检测"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "12",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "ABO、HLA、供者特异抗体和交叉配型与超急性排斥风险相关，常规不做血小板抗原检测。",
+      "transfer": "超急性排斥多涉及受者已有抗供者抗体，区分围手术期其他引起移植器官功能异常的原因。"
+    },
+    "topic": "renal",
+    "uncertainty": "混合淋巴细胞培养也是旧式检测，当前移植配型不把它作为常规必做项。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-13",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肿瘤发生的促癌因素不包括",
+    "options": {
+      "A": "不良生活方式",
+      "B": "遗传倾向性",
+      "C": "内分泌因素",
+      "D": "免疫因素",
+      "E": "营养因素"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "13",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "参考答案只是在该分类中排除 A，不能理解为生活习惯与肿瘤风险无关。",
+      "transfer": "区分致癌暴露、遗传易感与宿主因素，实际风险评估关注多因素叠加。"
+    },
+    "topic": "surgery-oncology",
+    "uncertainty": "不良生活方式可增加癌症风险；题目用旧分类区分致癌暴露与促癌条件。"
+  },
+  {
+    "id": "b2-up-basics-surg-a-14",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "测定基础代谢率的正确时间为",
+    "options": {
+      "A": "清晨洗漱后静卧30分钟",
+      "B": "晚间临睡前先静卧30分钟",
+      "C": "早餐后静卧30分钟",
+      "D": "晚餐后静卧30分钟",
+      "E": "清晨空腹静卧时"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "14",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "基础代谢测定强调清醒、空腹及保持安静静卧，以减少食物热效应和活动影响。",
+      "transfer": "甲亢评估更多依据甲状腺功能化验与症状，基础代谢率不是单独诊断依据。"
+    },
+    "topic": "thyroid"
+  },
+  {
+    "id": "b2-up-basics-surg-a-15",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "乳腺癌淋巴转移最常见的部位为",
+    "options": {
+      "A": "锁骨下淋巴结",
+      "B": "患侧腋窝淋巴结",
+      "C": "患侧腹股沟淋巴结",
+      "D": "胸骨旁淋巴结",
+      "E": "腹壁淋巴结"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "15",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "乳房多数淋巴引流至同侧腋窝淋巴结，乳腺癌常先累及该区域。",
+      "transfer": "内侧部位也可能引流至胸骨旁淋巴结；临床分期结合影像及指征下的前哨淋巴结评估。"
+    },
+    "topic": "breast-surgery"
+  },
+  {
+    "id": "b2-up-basics-surg-a-16",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "腹外疝中最容易发生嵌顿的是",
+    "options": {
+      "A": "难复性疝",
+      "B": "滑动性疝",
+      "C": "股疝",
+      "D": "切口疝",
+      "E": "脐疝"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "16",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "股疝通过较狭窄且边缘坚韧的股环，疝内容物易嵌顿。",
+      "transfer": "腹股沟韧带下方小包块伴突然痛、不能回纳或呕吐需警惕绞窄。"
+    },
+    "topic": "hernia-care"
+  },
+  {
+    "id": "b2-up-basics-surg-a-17",
+    "book": "基础知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "脐疝的好发年龄是",
+    "options": {
+      "A": "青年人",
+      "B": "小儿",
+      "C": "经产妇",
+      "D": "多次腹部手术中年女性",
+      "E": "老年人"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "7",
+      "number": "17",
+      "answerPage": "11"
+    },
+    "analysis": {
+      "reason": "小儿脐环闭合不全可出现脐疝，腹压升高时较明显。",
+      "transfer": "许多小儿脐疝能在生长中自行闭合；疼痛、不回纳或肠梗阻征象须评估。"
+    },
+    "topic": "hernia-care"
+  }
+]

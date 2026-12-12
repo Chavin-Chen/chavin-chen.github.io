@@ -1,0 +1,457 @@
+[
+  {
+    "id": "b2-up-basics-med-a-1",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "桶状胸主要见于",
+    "options": {
+      "A": "肺结核",
+      "B": "自发性气胸",
+      "C": "胸腔积液",
+      "D": "肺气肿",
+      "E": "维生素D缺乏"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1",
+      "number": "1",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "本题辨认胸廓前后径增大的典型体征。肺气肿相关的慢性肺过度充气可出现这一外形。",
+      "pitfall": "胸廓外形用于提供线索，诊断还需结合病史和检查。",
+      "transfer": "同一个知识点在专业知识卷反过来问肺气肿患者的胸廓类型。两题分别练体征到疾病与疾病到体征。"
+    },
+    "topic": "airways",
+    "source_url": "https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd"
+  },
+  {
+    "id": "b2-up-basics-med-a-2",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下呼吸道起于气管，止于",
+    "options": {
+      "A": "支气管",
+      "B": "细支气管",
+      "C": "呼吸性细支气管末端",
+      "D": "肺泡",
+      "E": "气-血屏障"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1",
+      "number": "2",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "“下呼吸道”的边界会随所指的解剖范围变化，题干没有给出区分标准。",
+      "pitfall": "遇到“传导区”与“呼吸区”的题，终末细支气管和呼吸性细支气管要分开。",
+      "transfer": "若题目改问何处开始具备气体交换功能，先区分按结构分段和按功能分区的两条轴。"
+    },
+    "source_url": "https://openstax.org/books/anatomy-and-physiology/pages/22-1-organs-and-structures-of-the-respiratory-system",
+    "uncertainty": "题干未限定下呼吸道的划分口径",
+    "topic": "ventilation"
+  },
+  {
+    "id": "b2-up-basics-med-a-3",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性上呼吸道感染最常见的致病微生物是",
+    "options": {
+      "A": "细菌",
+      "B": "真菌",
+      "C": "病毒",
+      "D": "衣原体",
+      "E": "支原体"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1",
+      "number": "3",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "一般性的急性上呼吸道感染题，病毒是常见病原类别。",
+      "pitfall": "题目问病原类别。若题干限定疾病和检查表现，需要重新判断。",
+      "transfer": "选项顺序变化时，仍然按病原类别判断，记住病毒这一类别即可。"
+    },
+    "topic": "airways",
+    "source_url": "https://www.cdc.gov/common-cold/about/"
+  },
+  {
+    "id": "b2-up-basics-med-a-4",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "与哮喘的发病机制无关的是",
+    "options": {
+      "A": "变态反应",
+      "B": "呼吸道炎症",
+      "C": "神经机制",
+      "D": "内分泌因素",
+      "E": "呼吸道高反应性"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1",
+      "number": "4",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "气道炎症和高反应性是哮喘的关键病理特点，变态反应与神经调节也可能参与。在所列项目中，内分泌因素不是这道题考查的核心机制。",
+      "transfer": "“无关”措辞偏绝对。区分本题的主要机制与可影响个体症状的其他因素。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b2-up-basics-med-a-5",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "通过吸入组胺或乙酰胆碱后，进行呼吸道反应性测定的检查是",
+    "options": {
+      "A": "通气功能测定",
+      "B": "支气管舒张试验",
+      "C": "支气管激发试验",
+      "D": "最大呼气流量测定",
+      "E": "最大呼气流量变异率测定"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1",
+      "number": "5",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "吸入刺激物以后观察气道反应，属于支气管激发试验。",
+      "transfer": "舒张试验观察用支气管扩张药后气流受限有无改善，方向与激发试验相反。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b2-up-basics-med-a-6",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "用5 IU结核菌素做结核菌素试验的主要目的是",
+    "options": {
+      "A": "诊断是否患有肺结核",
+      "B": "判断人体是否受过结核菌感染",
+      "C": "判断结核有无活动性",
+      "D": "增强机体对结核菌的免疫力",
+      "E": "明确肺结核患者是否需要隔离治疗"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1",
+      "number": "6",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "试验反映机体对结核菌素的免疫反应，本题问的是有无感染证据。",
+      "pitfall": "阳性结果不能单独区分潜伏感染和活动性结核。",
+      "transfer": "若题干改问活动性病变，需要再看症状、影像及病原学等证据。"
+    },
+    "source_url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/tuberculin-skin-test.html",
+    "topic": "tuberculosis"
+  },
+  {
+    "id": "b2-up-basics-med-a-7",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺脓肿的主要病原体是",
+    "options": {
+      "A": "细菌",
+      "B": "真菌",
+      "C": "病毒",
+      "D": "支原体",
+      "E": "衣原体"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1",
+      "number": "7",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "肺脓肿常由细菌感染引起，误吸相关病例可以涉及多种细菌。",
+      "transfer": "问病原类别时可选细菌。要确定具体微生物，须结合病因、宿主因素及适当的病原学检查。"
+    },
+    "topic": "airways",
+    "source_url": "https://www.merckmanuals.com/professional/pulmonary-disorders/lung-abscess/lung-abscess"
+  },
+  {
+    "id": "b2-up-basics-med-a-8",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "发现肺癌最常用和首选的检查是",
+    "options": {
+      "A": "纤维支气管镜检查",
+      "B": "痰脱落细胞检查",
+      "C": "胸部影像学检查",
+      "D": "淋巴结活检",
+      "E": "癌胚抗原检测"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1",
+      "number": "8",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "胸部影像能发现并定位可疑病灶，在这组检查中对应发现病变的第一步。",
+      "transfer": "筛查、发现和确诊是三个任务。可疑影像还需结合作为确诊依据的组织或细胞病理材料。"
+    },
+    "topic": "airways",
+    "source_url": "https://www.cancer.gov/about-cancer/diagnosis-staging/ct-scans-fact-sheet"
+  },
+  {
+    "id": "b2-up-basics-med-a-9",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "呼吸性酸中毒合并代谢性酸中毒时，常伴有",
+    "options": {
+      "A": "高钾血症",
+      "B": "低钾血症",
+      "C": "高氯血症",
+      "D": "低氯血症",
+      "E": "低钠血症"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1",
+      "number": "9",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "两类酸中毒并存并不能推出固定的血钾或血氯结果，电解质变化随病因、肾功能和处理阶段而变。",
+      "transfer": "先按 pH、PaCO₂ 和碳酸氢根判断酸碱紊乱，再看实际电解质数据。"
+    },
+    "topic": "blood-gases",
+    "uncertainty": "缺少判定血钾和血氯所需的条件",
+    "also": {
+      "source": {
+        "file": "题库1/中级_内科护理学.pdf",
+        "pages": "3",
+        "number": "12",
+        "answerPage": "3"
+      },
+      "answer": "A"
+    }
+  },
+  {
+    "id": "b2-up-basics-med-a-10",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "Ⅱ型呼吸衰竭的动脉血气分析显示",
+    "options": {
+      "A": "仅有缺氧",
+      "B": "仅有二氧化碳潴留",
+      "C": "仅有二氧化碳降低",
+      "D": "既有缺氧，又有二氧化碳降低",
+      "E": "既有缺氧，又有二氧化碳潴留"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "1–2",
+      "number": "10",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "Ⅱ型呼吸衰竭的辨认重点是低氧血症合并二氧化碳潴留。",
+      "transfer": "病例只给低氧时不能直接定为Ⅱ型。看清血气指标和氧疗背景。"
+    },
+    "topic": "blood-gases"
+  },
+  {
+    "id": "b2-up-basics-med-a-11",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "判断肺结核有传染性最主要的依据是",
+    "options": {
+      "A": "反复咳嗽",
+      "B": "痰结核菌检查阳性",
+      "C": "结核菌素试验阳性",
+      "D": "红细胞沉降率增快",
+      "E": "胸部 X 线检查发现空洞"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "11",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "呼吸道标本发现结核分枝杆菌，较症状、血沉或胸片更直接支持病原排出。",
+      "transfer": "结核菌素试验反映感染证据。判断传播风险，还要结合痰涂片、病灶和是否接受有效治疗等条件。"
+    },
+    "topic": "tuberculosis",
+    "source_url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+  },
+  {
+    "id": "b2-up-basics-med-a-12",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，45 岁。近 1 个月来干咳，伴有低热、盗汗，自觉乏力。拟诊“肺结核”，为进一步明确诊断，最重要的检查是",
+    "options": {
+      "A": "痰培养找菌",
+      "B": "胸部 CT 检查",
+      "C": "痰细胞学检查",
+      "D": "支气管碘油造影",
+      "E": "纤维支气管镜检查"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "12",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "这类病例要获得病原学证据。在选项中，痰培养能检测活的结核分枝杆菌。",
+      "transfer": "若题目改问快速初始病原学检测，核酸检测是另一类选择，不能只记“痰培养”三个字。"
+    },
+    "topic": "tuberculosis",
+    "source_url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+  },
+  {
+    "id": "b2-up-basics-med-a-13",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "心肌的前负荷是指",
+    "options": {
+      "A": "射血后心室剩余血量",
+      "B": "静脉回心血量",
+      "C": "心室舒张末期充盈量",
+      "D": "等容舒张期血量",
+      "E": "循环血容量"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "13",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "前负荷是心室收缩前心肌受到的牵张程度。在这组选项中，以舒张末期充盈量最能表示它。",
+      "transfer": "静脉回心量影响充盈。后负荷则看心室射血所面对的阻力或负担。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-basics-med-a-14",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "心脏的正常起搏点是",
+    "options": {
+      "A": "窦房结",
+      "B": "房室束",
+      "C": "浦肯野纤维",
+      "D": "左右分支",
+      "E": "房室结"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "14",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "窦房结自律性最高，正常情况下启动心脏激动。",
+      "transfer": "房室结可传导并延缓激动，也可能在特定情况下起搏。题目限定的是正常起搏点。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-basics-med-a-15",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "慢性左心衰竭最早出现的症状是",
+    "options": {
+      "A": "倦怠乏力",
+      "B": "劳力性呼吸困难",
+      "C": "夜间阵发性呼吸困难",
+      "D": "端坐呼吸",
+      "E": "咳粉红色泡沫样痰"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "15",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "左心衰竭较早在活动增加时表现为劳力性呼吸困难。",
+      "transfer": "夜间阵发性呼吸困难、端坐呼吸和粉红色泡沫痰提示更明显的肺淤血或肺水肿，按出现情境区分。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-basics-med-a-16",
+    "book": "基础知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "长期卧床的心力衰竭患者若发生下肢静脉血栓脱落，最易引起栓塞的器官是",
+    "options": {
+      "A": "心",
+      "B": "脑",
+      "C": "肺",
+      "D": "肾",
+      "E": "脾"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "2",
+      "number": "16",
+      "answerPage": "6"
+    },
+    "analysis": {
+      "reason": "下肢静脉血栓沿静脉回流经过右心，随后进入肺动脉。",
+      "transfer": "追踪栓子去向时先判断它来自静脉系统还是左心系统。"
+    },
+    "topic": "circulation"
+  }
+]

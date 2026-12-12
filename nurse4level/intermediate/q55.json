@@ -1,0 +1,445 @@
+[
+  {
+    "id": "b1-related-management-a-31",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "以下不属于责任制护理的优点是",
+    "options": {
+      "A": "患者获得整体的、相对连续的护理",
+      "B": "护理工作的独立性增强",
+      "C": "便于小组成员协调合作",
+      "D": "护士的责任感、求知感和成就感增加",
+      "E": "加强与患者、家属及其他医务人员的沟通"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "31"
+    },
+    "analysis": {
+      "reason": "责任制强调特定护士持续负责患者的护理评估、计划与沟通。C 更像小组护理的组织优势。",
+      "transfer": "区分患者由谁负责、有无护理连续性，以及团队内部如何分配任务。"
+    },
+    "topic": "nursing-staffing"
+  },
+  {
+    "id": "b1-related-management-a-32",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "强调以患者为中心的护理方式是",
+    "options": {
+      "A": "小组护理和责任制护理",
+      "B": "功能制护理和责任制护理",
+      "C": "个案护理和小组护理",
+      "D": "综合护理和个案护理",
+      "E": "责任制护理和综合护理"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "28",
+      "answerPage": "28",
+      "number": "32"
+    },
+    "analysis": {
+      "reason": "责任制及综合护理着重把患者需求贯穿评估、计划、执行和评价。",
+      "transfer": "识别护理模式不要只看参与者人数，要看任务按操作划分还是以患者为管理单位。"
+    },
+    "topic": "nursing-staffing"
+  },
+  {
+    "id": "b1-related-management-a-33",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于人员管理基本原则的是",
+    "options": {
+      "A": "以人为本原则",
+      "B": "责权一致原则",
+      "C": "系统管理原则",
+      "D": "经济效能原则",
+      "E": "合理结构原则"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29",
+      "answerPage": "29",
+      "number": "33"
+    },
+    "analysis": {
+      "reason": "系统管理把人员配置、培训、考核、团队功能和互相影响的环节一起考虑。",
+      "transfer": "个别岗位效率提升并不保证整体优化，需检查患者覆盖、交班及团队负荷。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "多项也可用于人员管理，题目按教材的基本原则清单判分。"
+  },
+  {
+    "id": "b1-related-management-a-34",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于护理人员编设原则的是",
+    "options": {
+      "A": "以人为本原则",
+      "B": "优化组合原则",
+      "C": "经济效能原则",
+      "D": "动态调整原则",
+      "E": "合理结构原则"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29",
+      "answerPage": "29",
+      "number": "34"
+    },
+    "analysis": {
+      "reason": "该教材将优化组合、经济效能、动态调整及合理结构归入人员编设原则，“以人为本”是更一般的管理理念。",
+      "transfer": "先识别题目问的是编制设计还是用人管理，归纳时不要混淆层级。"
+    },
+    "topic": "nursing-staffing"
+  },
+  {
+    "id": "b1-related-management-a-35",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "以下不属于影响人力资源配置因素的是",
+    "options": {
+      "A": "工作量和工作质量",
+      "B": "医院政策",
+      "C": "人员素质",
+      "D": "工作条件",
+      "E": "社会因素"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29",
+      "answerPage": "29",
+      "number": "35"
+    },
+    "analysis": {
+      "reason": "工作量、质量要求、人员胜任力、工作环境和社会需求直接影响人力需求。院内政策可能影响可用供给及岗位安排。",
+      "transfer": "人员配置应按患者需要、技能组合、法规和可用资源动态调整。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "医院政策实际也会影响排班、编制和资源配置，参考题按特定清单。"
+  },
+  {
+    "id": "b1-related-management-a-36",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "根据《医疗机构专业技术人员岗位结构比例原则》，三级医院的高级、中级、初级员工的比例应为",
+    "options": {
+      "A": "1:4:7",
+      "B": "1:2:8",
+      "C": "1:3:8",
+      "D": "1:3:6",
+      "E": "1:4:8"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29",
+      "answerPage": "29",
+      "number": "36"
+    },
+    "analysis": {
+      "reason": "题目使用三级医院岗位结构旧比例。实际岗位设置和人员聘用需按地区、单位层级和政策执行。",
+      "transfer": "区分岗位结构比例、护士临床配置、床护比与班次技能组合，不能互相替代。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "该比例属于特定历史文件口径，应核对地区和机构现行岗位政策。"
+  },
+  {
+    "id": "b1-related-management-a-37",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于护理人员排班基本原则的是",
+    "options": {
+      "A": "职务要求明确原则",
+      "B": "人员结构合理原则",
+      "C": "责权利一致原则",
+      "D": "灵活调整原则",
+      "E": "重视护士排班需求原则"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29",
+      "answerPage": "29",
+      "number": "37"
+    },
+    "analysis": {
+      "reason": "合理的人员结构要在各班配置合适数量、资历和技能，以覆盖患者需求和风险。",
+      "transfer": "先识别必须满足的安全条件，再在可行范围内兼顾弹性、休息和护士偏好。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "灵活调整和兼顾个人需求也是排班常见做法，参考题选教材明确列项。"
+  },
+  {
+    "id": "b1-related-management-a-38",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于排班基本原则的是",
+    "options": {
+      "A": "以患者需要为中心",
+      "B": "掌握工作规律",
+      "C": "人员结构合理",
+      "D": "有效运用人力资源",
+      "E": "全力照顾护理人员的特殊需求"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29",
+      "answerPage": "29",
+      "number": "38"
+    },
+    "analysis": {
+      "reason": "安全排班以患者需求和合理覆盖为主，同时兼顾职工需要。“全力照顾”不能作为凌驾于服务安全的规则。",
+      "transfer": "可在满足人员技能和公平约束后使用偏好收集、换班和自排班。"
+    },
+    "topic": "nursing-staffing"
+  },
+  {
+    "id": "b1-related-management-a-39",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列不属于自我排班优点的是",
+    "options": {
+      "A": "提高护理人员积极性",
+      "B": "护士个别需要得到照顾",
+      "C": "团体凝聚力提高",
+      "D": "护士长与护士关系融洽",
+      "E": "护士长节省排班时间"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29",
+      "answerPage": "29",
+      "number": "39"
+    },
+    "analysis": {
+      "reason": "自我排班可提高自主性和参与度，但在覆盖、资历及公平约束下并不能保证每项个人要求都满足。",
+      "transfer": "同时跟踪排班公平、患者照护覆盖、临时换班和团队参与度。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "自我排班确实可能改善个人偏好匹配，B 不能被一概排除。"
+  },
+  {
+    "id": "b1-related-management-a-40",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于院内护士培训方法的是",
+    "options": {
+      "A": "全脱产学习",
+      "B": "定期出国开会",
+      "C": "专题研究",
+      "D": "提高学历",
+      "E": "自学"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29",
+      "answerPage": "29",
+      "number": "40"
+    },
+    "analysis": {
+      "reason": "自学可作为在职学习的一种方式，与带教、模拟和现场训练互补。",
+      "transfer": "按学习目标选择方法，操作技能应加上实践观察与能力确认。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "专题研究也可能是院内培训，取决于定义和医院安排。"
+  },
+  {
+    "id": "b1-related-management-a-41",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "护理人才培养的方法包括",
+    "options": {
+      "A": "科研能力",
+      "B": "实践技能",
+      "C": "创新思维",
+      "D": "基础训练",
+      "E": "科室轮转"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29",
+      "answerPage": "29",
+      "number": "41"
+    },
+    "analysis": {
+      "reason": "基础训练是锻炼通用知识和技能的方法。科研能力、创新思维等更像培养目标。",
+      "transfer": "区分培养目标、方法与考核结果，实际常混用带教、轮转和继续教育。"
+    },
+    "topic": "nursing-staffing",
+    "uncertainty": "科室轮转也可用于培养护理人才，原题未充分限定方法类别。"
+  },
+  {
+    "id": "b1-related-management-a-42",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下列对领导概念的叙述，正确的是",
+    "options": {
+      "A": "由领导者和被领导者构成",
+      "B": "由个体和群体目标构成",
+      "C": "一个社会组织系统",
+      "D": "由主观和客观环境构成",
+      "E": "组织构成"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "29–30",
+      "answerPage": "30",
+      "number": "42"
+    },
+    "analysis": {
+      "reason": "题目从组织系统角度概括领导，涵盖领导者、团队成员、共同目标及相互影响过程。",
+      "transfer": "识别题目要完整定义、组成要素还是力量来源，不将其中一项视为全部。"
+    },
+    "topic": "nursing-leadership",
+    "uncertainty": "领导通常还被定义为影响过程，领导者和跟随者也属于该过程的要素。"
+  },
+  {
+    "id": "b1-related-management-a-43",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "领导的权利包括",
+    "options": {
+      "A": "用人权、管理权、奖罚权",
+      "B": "经济权、管理权、决定权",
+      "C": "奖罚权、用人权、决策权",
+      "D": "奖罚权、决策权、管理权",
+      "E": "用人权、决定权、经济权"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "30",
+      "answerPage": "30",
+      "number": "43"
+    },
+    "analysis": {
+      "reason": "正式领导权力常包含人员任用、奖惩以及在职责内决策，均受岗位授权和规章约束。",
+      "transfer": "区分法定权限、授权范围和个人影响力。实际执行要明确谁决策、谁执行、谁承担责任。"
+    },
+    "topic": "nursing-leadership",
+    "uncertainty": "不同组织对授权范围的划分不同，题中是传统管理权力分类。"
+  },
+  {
+    "id": "b1-related-management-a-44",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "领导权力影响力的特点是",
+    "options": {
+      "A": "下属信服，尊敬",
+      "B": "激励作用大",
+      "C": "比较稳定",
+      "D": "影响力持久",
+      "E": "影响有不可抗拒性"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "30",
+      "answerPage": "30",
+      "number": "44"
+    },
+    "analysis": {
+      "reason": "职位权力来自正式组织授予，常对成员具有约束力。个人品格、专业能力与信任属于另一类影响。",
+      "transfer": "正式授权并不使指令免于审查，涉及患者安全时应按制度提出异议和升级处理。"
+    },
+    "topic": "nursing-leadership",
+    "uncertainty": "“不可抗拒”是旧式夸张表述，正式权力受法律、伦理和程序约束。"
+  },
+  {
+    "id": "b1-related-management-a-45",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "下面不属于领导非权力性影响力的是",
+    "options": {
+      "A": "品格因素",
+      "B": "才能因素",
+      "C": "知识因素",
+      "D": "职位因素",
+      "E": "感情因素"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "30",
+      "answerPage": "30",
+      "number": "45"
+    },
+    "analysis": {
+      "reason": "职位因素属于组织赋予的正式权力。知识、才能、品格和信任关系可产生非权力性影响。",
+      "transfer": "观察团队成员服从是因为岗位权责，还是因为认可专业判断和品格。"
+    },
+    "topic": "nursing-leadership"
+  },
+  {
+    "id": "b1-related-management-a-46",
+    "book": "相关专业知识",
+    "chapter": "护理管理学",
+    "type": "A1/A2 型题",
+    "stem": "对于授权实质的描述，正确的是",
+    "options": {
+      "A": "平等授权，让下属发挥才干",
+      "B": "视能授权，密切关系",
+      "C": "合理合法，团结力量",
+      "D": "监督控制,谨防错误",
+      "E": "让别人做原本属于自己的事"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "30",
+      "answerPage": "30",
+      "number": "46"
+    },
+    "analysis": {
+      "reason": "E 表述了把部分任务交给他人完成。有效授权要结合人员能力、授权范围及反馈。",
+      "transfer": "区分授权与推卸责任。护理授权还需符合制度、岗位职责和患者风险。"
+    },
+    "topic": "nursing-leadership",
+    "uncertainty": "授权不只是把工作交出去，还须明确相应权限、范围和监督责任。"
+  }
+]

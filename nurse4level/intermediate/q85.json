@@ -1,0 +1,439 @@
+[
+  {
+    "id": "b2-up-professional-surg-a-23",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "胃、十二指肠溃疡引起大出血的原因是",
+    "options": {
+      "A": "胃、十二指肠壁微血管不断渗血",
+      "B": "溃疡侵及胰腺引起大出血",
+      "C": "溃疡基底的动脉被侵蚀破裂",
+      "D": "胃窦部黏膜炎性糜烂渗血",
+      "E": "胃酸作用使渗血不易凝固"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "47",
+      "number": "23",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "溃疡侵蚀基底动脉可导致短时间内大量出血。",
+      "transfer": "按循环状态与出血风险决定复苏和内镜止血，难以控制时评估介入或外科。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-up-professional-surg-a-24",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "胃、十二指肠溃疡手术治疗最常用的方式为",
+    "options": {
+      "A": "胃大部切除术",
+      "B": "全胃切除术",
+      "C": "迷走神经切断术",
+      "D": "胃造瘘术",
+      "E": "胃、十二指肠溃疡选择性切除术"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "47",
+      "number": "24",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "多数溃疡以抑酸、根除幽门螺杆菌和减少致病药物为主，手术根据穿孔、出血或梗阻等并发症选择。",
+      "transfer": "不同并发症可分别应用内镜、介入、局部修补或切除，评估病灶、病情与恶性风险。"
+    },
+    "topic": "digestive",
+    "uncertainty": "胃大部切除是旧教材的常见术式，现代不作为所有溃疡患者的常规选择。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-25",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性持续性腹痛，阵发性加剧伴休克，考虑诊断为",
+    "options": {
+      "A": "输尿管结石",
+      "B": "单纯性机械性肠梗阻",
+      "C": "急性阑尾炎",
+      "D": "绞窄性肠梗阻",
+      "E": "胆道蛔虫病"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "47",
+      "number": "25",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "持续性腹痛伴阵发性加剧及休克提示肠管灌注受损，需警惕绞窄性梗阻。",
+      "transfer": "单纯梗阻多呈阵发性绞痛，疼痛转为持续或出现腹膜刺激征时须紧急复评。"
+    },
+    "topic": "acute-abdomen"
+  },
+  {
+    "id": "b2-up-professional-surg-a-26",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "距肛门5cm的癌肿需要进行的手术是",
+    "options": {
+      "A": "直肠前切除术",
+      "B": "经腹直肠癌切除、人工肛门、远端封闭手术",
+      "C": "经腹会阴联合直肠癌根治术",
+      "D": "拉下式直肠癌切除术",
+      "E": "经直肠镜肿瘤切除术"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "47",
+      "number": "26",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "旧题按固定距离选经腹会阴联合切除。现行评估包括括约肌或提肛肌受累、切缘、功能及治疗反应。",
+      "transfer": "结合盆腔 MRI、直肠指检与多学科分期选择保肛、根治切除或其他策略。"
+    },
+    "topic": "surgery-oncology",
+    "uncertainty": "仅凭距肛门 5 cm 无法决定必须切除肛门。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-27",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "直肠周围脓肿一旦形成，最有效的治疗措施是",
+    "options": {
+      "A": "应用抗生素",
+      "B": "高锰酸钾液坐浴",
+      "C": "切开引流排脓",
+      "D": "药物外敷",
+      "E": "理疗"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "47",
+      "number": "27",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "形成的肛周脓肿主要靠切开引流清除感染灶。",
+      "transfer": "合并全身感染、蜂窝织炎或免疫抑制时评估加用抗菌药，复查是否形成肛瘘。"
+    },
+    "topic": "surgical-infection"
+  },
+  {
+    "id": "b2-up-professional-surg-a-28",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "门静脉高压的主要临床表现是",
+    "options": {
+      "A": "腹胀、食欲减退",
+      "B": "食管静脉曲张伴出血",
+      "C": "肝大",
+      "D": "血白细胞和血小板计数减少",
+      "E": "肝功能损害"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "47",
+      "number": "28",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "胃食管曲张静脉破裂出血是门静脉高压的重要临床表现与急症。",
+      "transfer": "腹水和脾大也可提示门脉高压；呕血或黑便伴循环异常需先评估灌注。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-up-professional-surg-a-29",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "门静脉高压合并食管－胃底静脉曲张手术治疗的最主要目的是",
+    "options": {
+      "A": "提高抵抗力",
+      "B": "防止肝癌发生",
+      "C": "减少腹水",
+      "D": "预防上消化道出血",
+      "E": "防止肝衰竭"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "47",
+      "number": "29",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "针对曲张静脉的干预旨在控制或预防上消化道出血和复发。",
+      "transfer": "初次预防、急性出血及二级预防路径不同，应结合药物、内镜和门体分流适应证。"
+    },
+    "topic": "hepatic-encephalopathy"
+  },
+  {
+    "id": "b2-up-professional-surg-a-30",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "阿米巴性肝脓肿治疗的正确措施是",
+    "options": {
+      "A": "减少穿刺次数，以防逆行感染",
+      "B": "手术后宜采取开放式引流以确保引流效果",
+      "C": "合理使用抗生素，避免二重感染",
+      "D": "以预防感染为主，抗阿米巴药物治疗为辅",
+      "E": "抗阿米巴药物治疗及加强支持治疗，提高机体抵抗力"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "30",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "阿米巴性肝脓肿的治疗以针对病原的药物及支持治疗为主，部分患者才需引流。",
+      "transfer": "与化脓性肝脓肿对照，二者的抗感染范围及引流指征不同。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-up-professional-surg-a-31",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "发生急性梗阻性化脓性胆管炎最常见的原因是",
+    "options": {
+      "A": "肿大胆囊压迫胆总管",
+      "B": "胆总管结石",
+      "C": "胆总管狭窄",
+      "D": "肝脓肿并出血，阻塞胆管",
+      "E": "胆总管肿瘤并梗阻"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "31",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "胆总管结石是胆道梗阻合并感染的常见原因；梗阻使胆道压力升高，感染可迅速加重。",
+      "transfer": "发热、黄疸、右上腹痛提示胆管炎，低血压或意识改变提示需紧急复苏及胆道引流评估。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-up-professional-surg-a-32",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性胆囊炎最严重的并发症是",
+    "options": {
+      "A": "细菌性肝脓肿",
+      "B": "胆囊积液",
+      "C": "胆囊坏疽穿孔引起胆汁性腹膜炎",
+      "D": "并发急性胰腺炎",
+      "E": "胆囊十二指肠内瘘"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "32",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "胆囊缺血坏疽后穿孔可致胆汁性腹膜炎和全身感染。",
+      "transfer": "局限炎症出现广泛腹膜刺激或循环异常时，要重新评估是否发生穿孔。"
+    },
+    "topic": "hepatobiliary"
+  },
+  {
+    "id": "b2-up-professional-surg-a-33",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性胰腺炎时，血清淀粉酶升高的规律是",
+    "options": {
+      "A": "发病后2小时开始升高，12小时达高峰",
+      "B": "发病后1～2小时开始升高，24小时达高峰",
+      "C": "发病后24小时开始升高，48小时达高峰",
+      "D": "发病后48小时开始升高，72小时达高峰",
+      "E": "发病后12小时开始升高，72小时达高峰"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "33",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "淀粉酶可在发病后数小时升高，通常在早期达到峰值，但不靠固定时间确诊。",
+      "transfer": "脂肪酶一般更适合诊断；酶值高低不能用于单独判断严重度。"
+    },
+    "topic": "pancreatitis",
+    "uncertainty": "旧题给出固定升高时点，实际淀粉酶变化受发病时间和测定影响。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-34",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "目前胰腺癌患者预后较差的主要原因是",
+    "options": {
+      "A": "早期症状不明显，发现和确诊晚",
+      "B": "肿瘤细胞周围浸润",
+      "C": "胰、十二指肠切除手术时间长、对患者创伤大",
+      "D": "患者消化不良、营养状况差",
+      "E": "黄疸对肝功能影响较大"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "34",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "胰腺癌早期症状常缺乏特异性，许多患者确诊时已难以切除。",
+      "transfer": "新发进行性黄疸、体重下降或持续上腹背痛需进一步评估，待影像分期再讨论治疗。"
+    },
+    "topic": "pancreatitis"
+  },
+  {
+    "id": "b2-up-professional-surg-a-35",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "出血性急腹症的腹痛特点是",
+    "options": {
+      "A": "起病慢，腹痛由轻转重，呈持续性",
+      "B": "腹痛突然发生或突然加重，呈持续性剧痛",
+      "C": "腹痛中间有间歇性隐痛，常呈渐进性阵发性加重",
+      "D": "腹痛较轻，呈持续性，腹膜刺激征轻",
+      "E": "起病急，腹痛剧烈，常伴轻度休克"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "35",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "实质脏器出血时腹膜刺激可能较轻，腹部体征与失血严重性可以不相称。",
+      "transfer": "结合外伤史、灌注、床旁超声及适用时的 CT 评估，警惕低血压前的代偿期。"
+    },
+    "topic": "acute-abdomen",
+    "uncertainty": "出血性急腹症可有轻痛也可有剧痛，不能用疼痛强度排除出血。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-36",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "血栓闭塞性脉管炎患者，腿部出现溃疡或坏疽时应采取的护理措施",
+    "options": {
+      "A": "适当运动",
+      "B": "热疗",
+      "C": "Buerger运动",
+      "D": "制动",
+      "E": "冷疗"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "36",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "出现溃疡或坏疽表明组织已严重缺血，应避免热疗、冷疗和诱发缺血的运动。",
+      "transfer": "区分稳定间歇性跛行的运动训练与慢性肢体威胁性缺血的保肢处理。"
+    },
+    "topic": "vascular-surgery",
+    "uncertainty": "制动是旧题护理选项，缺血创面更需减压保护及尽快评估血运。"
+  },
+  {
+    "id": "b2-up-professional-surg-a-37",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "颅内压增高的主要表现为",
+    "options": {
+      "A": "头痛、抽搐、偏瘫",
+      "B": "头痛、呕吐、感觉障碍",
+      "C": "头痛、恶心、食欲减退",
+      "D": "头痛、抽搐、血压增高",
+      "E": "头痛、呕吐、视盘水肿"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "37",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "头痛、呕吐和视盘水肿是颅内压增高的经典组合。",
+      "transfer": "急性颅压升高可来不及出现视盘水肿，神志恶化或瞳孔变化须立即评估。"
+    },
+    "topic": "neuro-surgery"
+  },
+  {
+    "id": "b2-up-professional-surg-a-38",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "颅内压升高的“二慢一高”是",
+    "options": {
+      "A": "血压升高，脉搏慢，呼吸慢",
+      "B": "颅内压升高，脉搏慢，心率慢",
+      "C": "体温升高，脉搏慢，呼吸慢",
+      "D": "血压升高，反应慢，呼吸慢",
+      "E": "体温升高，反应慢，呼吸慢"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "48",
+      "number": "38",
+      "answerPage": "58"
+    },
+    "analysis": {
+      "reason": "血压升高、心动过缓和呼吸减慢或不规则是库欣反应的典型表现。",
+      "transfer": "常提示严重颅内压升高，不能等待三项都出现才处理。"
+    },
+    "topic": "neuro-surgery"
+  }
+]

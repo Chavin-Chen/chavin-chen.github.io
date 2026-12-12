@@ -1,0 +1,444 @@
+[
+  {
+    "id": "b2-practice-community-a-59",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "胸外心脏按压的正确按压部位是",
+    "options": {
+      "A": "胸骨左缘第4肋间",
+      "B": "胸骨中下1/3交界处",
+      "C": "胸骨上中1/3交界处",
+      "D": "胸骨下1/2",
+      "E": "胸骨左缘第4肋间腋中线上"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "56",
+      "number": "59",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "成人胸外按压手掌根位于胸部中央、胸骨下半部，并注意避免按在剑突或肋缘。",
+      "transfer": "结合合适的深度、频率、完全回弹和尽量少中断，尽早联用 AED。"
+    },
+    "topic": "emergency-med"
+  },
+  {
+    "id": "b2-practice-community-a-60",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "某社区遇到大型灾害性事故，社区立即组织人力物力，保证迅速及时的抢救，预检分诊救护中标志着1小时内需要接受治疗护理的伤员用",
+    "options": {
+      "A": "红色",
+      "B": "黄色",
+      "C": "绿色",
+      "D": "蓝色",
+      "E": "黑色"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "56–57",
+      "number": "60",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "灾害分诊先识别有可立即处理的生命威胁者，通常用红色标记。",
+      "transfer": "分诊是动态过程，应随呼吸、灌注、意识或资源变化重复评估。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "红色表示立即优先，固定的 1 小时时限视现场制度与资源而变。"
+  },
+  {
+    "id": "b2-practice-community-a-61",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿男，3岁。不慎将一粒花生米误入气管，出现三凹征，其呼吸困难为",
+    "options": {
+      "A": "吸气性呼吸困难",
+      "B": "呼气性呼吸困难",
+      "C": "混合性呼吸困难",
+      "D": "浅表性呼吸困难",
+      "E": "节律性呼吸困难"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "61",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "上气道阻塞可出现吸气费力、吸气性喉鸣和胸骨上窝、锁骨上窝及肋间凹陷。",
+      "transfer": "突发进食后呛咳时区分有效咳嗽与严重梗阻，并按患儿年龄和反应选用急救流程。"
+    },
+    "topic": "emergency-med"
+  },
+  {
+    "id": "b2-practice-community-a-62",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，前臂撕脱伤，血流缓慢,应首选",
+    "options": {
+      "A": "加压包扎法",
+      "B": "指压止血法",
+      "C": "止血带止血法",
+      "D": "屈肢加垫止血法",
+      "E": "填塞止血法"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "62",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "血流缓慢的外伤以覆盖伤口并直接压迫为优先，加压包扎可维持压力。",
+      "transfer": "压迫后复查出血及肢端灌注。严重四肢出血无法以直接压力控制时尽快按创伤急救流程升级。"
+    },
+    "topic": "shock"
+  },
+  {
+    "id": "b2-practice-community-a-63",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "发生脑出血的首发症状多为",
+    "options": {
+      "A": "昏迷",
+      "B": "头痛、头晕、呕吐",
+      "C": "血压增高",
+      "D": "瞳孔先缩小，后扩大",
+      "E": "偏瘫、偏盲、偏身感觉障碍"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "63",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "脑出血常见头痛、呕吐，亦可出现突发偏瘫、言语障碍或意识改变。",
+      "transfer": "社区发现任何急性卒中线索均应快速送诊，用头部影像确定病型。"
+    },
+    "topic": "stroke-care",
+    "uncertainty": "首发表现因出血位置和量而异，局灶性缺损可先出现。"
+  },
+  {
+    "id": "b2-practice-community-a-64",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区灾害的预检分诊原则要求完成对一个患者的现场预检分诊时间为",
+    "options": {
+      "A": "1分钟内",
+      "B": "2分钟内",
+      "C": "3分钟内",
+      "D": "4分钟内",
+      "E": "5分钟内"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "64",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "初筛只快速判断呼吸、灌注、意识及可立即处理的生命威胁，尽快分配救护资源。",
+      "transfer": "先完成初筛及标记，再复检。记录重新分级的时间与原因。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "1 分钟是快速初筛的训练口径，实际按分诊体系执行。"
+  },
+  {
+    "id": "b2-practice-community-a-65",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区患者，男性，突然发生肺结核大咯血， 此时对该患者应采取的体位是",
+    "options": {
+      "A": "患侧卧位",
+      "B": "健侧卧位",
+      "C": "坐位",
+      "D": "俯卧位",
+      "E": "仰卧位"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "65",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "明确出血侧时取患侧向下，可减少血液流入健侧肺。大咯血首要威胁常是气道被血液阻塞。",
+      "transfer": "同时呼叫支援、评估氧合并准备气道保护。出血侧不明时及时按现场急救方案调整。"
+    },
+    "topic": "hemoptysis"
+  },
+  {
+    "id": "b2-practice-community-a-66",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "先兆中暑的临床表现不包括",
+    "options": {
+      "A": "大汗",
+      "B": "恶心",
+      "C": "口渴",
+      "D": "体温在38℃以上",
+      "E": "注意力不集中"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "66",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "先兆中暑可有出汗、口渴、恶心、乏力和注意力下降，体温可正常或轻度升高。",
+      "transfer": "脱离热源、观察意识和恢复情况。有意识障碍时考虑热射病并紧急降温救治。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "38℃ 并非区分所有热相关疾病的可靠单一标准。"
+  },
+  {
+    "id": "b2-practice-community-a-67",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于口服毒物患者应用催吐清除毒物的描述,正确的是",
+    "options": {
+      "A": "患者宜采取俯卧位",
+      "B": "空腹服毒者禁忌",
+      "C": "可让患者先喝适量热水",
+      "D": "不宜反复催吐",
+      "E": "刺激咽后壁或舌根催吐"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "67",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "本题用 E 指认旧教材所述催吐操作。实际先评估气道、物质和剂量，胃肠道去污需经专业评估。",
+      "transfer": "保留容器和摄入时间，尽快联系急救或毒物中心，避免机械刺激咽部及自行灌水催吐。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "现行中毒急救不推荐自行催吐，尤其意识异常时有误吸危险。"
+  },
+  {
+    "id": "b2-practice-community-a-68",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺性脑病患者出现昏迷，一侧瞳孔扩大，急救措施首选",
+    "options": {
+      "A": "加大抗生素用量",
+      "B": "氢氯噻嗪静脉注射",
+      "C": "螺内酯静脉注射",
+      "D": "20%甘露醇静脉注射",
+      "E": "5%NaHCO₃ 静脉注射"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "68",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "旧题以高渗药降低颅压。处理同时需要气道、氧合和通气支持，迅速评估神经急症并作影像。",
+      "transfer": "区分二氧化碳潴留、低氧和结构性脑损害。降颅压治疗由急救团队依据指征决定。"
+    },
+    "topic": "ventilation",
+    "uncertainty": "昏迷伴单侧瞳孔扩大应紧急排查脑疝等原因，不能仅按肺性脑病处理。"
+  },
+  {
+    "id": "b2-practice-community-a-69",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "突发事件救护中，预检分诊中发现伤员已死亡或损伤非常严重，应标识",
+    "options": {
+      "A": "红色",
+      "B": "黄色",
+      "C": "绿色",
+      "D": "蓝色",
+      "E": "黑色"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "69",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "题库以黑色表示死亡或特定体系中的无生存机会。可救治的危重伤员通常为红色，部分体系另设预期类别。",
+      "transfer": "按同一现场规程标记，并记录生命体征、干预后的变化和复评时间。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "“损伤非常严重”本身不应一律判为黑色。"
+  },
+  {
+    "id": "b2-practice-community-a-70",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "纠正一氧化碳中毒缺氧的最有效措施是",
+    "options": {
+      "A": "低流量吸氧",
+      "B": "输血",
+      "C": "静脉给阿托品",
+      "D": "静脉给普鲁卡因",
+      "E": "高压氧舱"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "70",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "高压氧能加快一氧化碳清除，重症及特定情况可由专科考虑，并非所有患者的现场首项。",
+      "transfer": "把暴露史、意识障碍、心肌损伤和妊娠等因素纳入分层，常规指脉氧可误导。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "先脱离暴露并尽快给予高浓度氧，高压氧需根据严重度及适应证决定。"
+  },
+  {
+    "id": "b2-practice-community-a-71",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性一氧化碳中毒引起的迟发脑病，指患者神志清醒后，经过一段看似正常的假愈期后发生的神经系统疾病，假愈期多为",
+    "options": {
+      "A": "24～48小时",
+      "B": "3～5天",
+      "C": "5～7天",
+      "D": "1～2周",
+      "E": "2～3周"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "71",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "急性中毒恢复后可能再出现认知、精神行为或步态变化，间隔期称假愈期。",
+      "transfer": "出院时交代警示症状和复诊安排，一旦出现退步及时做神经评估。"
+    },
+    "topic": "emergency-med",
+    "uncertainty": "迟发症状的间隔可短至数天或延至数周，2～3 周是题库常见值。"
+  },
+  {
+    "id": "b2-practice-community-a-72",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "社区内发现一例人感染高致病性禽流感疑似患者，应在多长时间内通过网络向上一级卫生机构及卫健委上报",
+    "options": {
+      "A": "1小时内",
+      "B": "2小时内",
+      "C": "3小时内",
+      "D": "4小时内",
+      "E": "5小时内"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "72",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "人感染禽流感现纳入人感染新亚型流感分类。是否按突发、新发或暴发情形快速报告，查现行规范和专病方案。",
+      "transfer": "区分网络直报、电话先报与疾控确认，同时及时落实预检、隔离和暴露信息采集。"
+    },
+    "topic": "infection",
+    "uncertainty": "2 小时为题库口径，现行分类和个案、突发事件的报告时限须分别核对。"
+  },
+  {
+    "id": "b2-practice-community-a-73",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列呼吸功能评定中，属于对患者通气功能测定的指标是",
+    "options": {
+      "A": "潮气量",
+      "B": "深吸气量",
+      "C": "功能残气量",
+      "D": "补吸气量",
+      "E": "用力肺活量"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57",
+      "number": "73",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "用力肺活量是在最大吸气后尽力呼出的总容量，常与第一秒量联合判断气流受限。",
+      "transfer": "教学可分静态肺容积与用力通气测量。阻塞性疾病解释时重点看 FEV₁/FVC 和测量质量。"
+    },
+    "topic": "ventilation"
+  },
+  {
+    "id": "b2-practice-community-a-74",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "倾斜床站立训练的优点之一是调节血管紧张性，其目的是",
+    "options": {
+      "A": "利于患者呼吸",
+      "B": "防止直立性低血压",
+      "C": "预防压疮",
+      "D": "预防静脉血栓",
+      "E": "增加腹压利于排便"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "57–58",
+      "number": "74",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "逐渐增加倾斜角度有助于训练对直立时静脉回流下降的代偿，降低体位性低血压风险。",
+      "transfer": "测量变换体位前后的血压和症状，出现头晕、苍白或灌注下降时及时降低角度。"
+    },
+    "topic": "community-rehab"
+  }
+]

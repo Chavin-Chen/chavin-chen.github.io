@@ -1,0 +1,438 @@
+[
+  {
+    "id": "b2-up-professional-med-a-79",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性心肌梗死最早和最突出的症状是",
+    "options": {
+      "A": "胸痛",
+      "B": "休克",
+      "C": "心律失常",
+      "D": "胃肠道症状",
+      "E": "充血性心力衰竭"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "79",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "典型急性心肌梗死可首先出现持续性胸骨后压榨痛，常伴出汗或恶心。",
+      "transfer": "老年人、糖尿病等患者可无典型胸痛，新发气促或晕厥应结合心电图和肌钙蛋白。"
+    },
+    "topic": "coronary"
+  },
+  {
+    "id": "b2-up-professional-med-a-80",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列选项最可能提示右心功能不全的是",
+    "options": {
+      "A": "水冲脉",
+      "B": "左心室增大",
+      "C": "肺型P波",
+      "D": "肝颈静脉回流征阳性",
+      "E": "舒张期奔马律"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "80",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "肝颈静脉回流征阳性提示右心无法充分容纳增加的静脉回流，可见于静脉压升高。",
+      "transfer": "和颈静脉怒张、下肢水肿、肝大一起看，并与左心衰的肺淤血体征对照。"
+    },
+    "topic": "acute-hf"
+  },
+  {
+    "id": "b2-up-professional-med-a-81",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "心绞痛发作的典型部位在",
+    "options": {
+      "A": "心尖部",
+      "B": "心前区",
+      "C": "剑突附近",
+      "D": "胸骨体中上段之后",
+      "E": "胸骨体中下段之后"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "81",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "心绞痛典型为胸骨后较弥漫的压迫或紧缩不适，可放射至手臂或下颌。",
+      "transfer": "胸骨后不适的位置与放射只能提示，发作诱因、持续时间及急性改变也很重要。"
+    },
+    "topic": "coronary"
+  },
+  {
+    "id": "b2-up-professional-med-a-82",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "夜间阵发性呼吸困难常见于",
+    "options": {
+      "A": "右心功能不全",
+      "B": "左心功能不全导致肺淤血",
+      "C": "肺炎",
+      "D": "成人呼吸窘迫综合征",
+      "E": "房间隔缺损"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "82",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "夜间卧位时回心血量增加，肺淤血可加重，患者因气促从睡眠中醒来。",
+      "transfer": "与平卧即加重的端坐呼吸比较，注意两者都可能提示左心充盈压升高。"
+    },
+    "topic": "acute-hf"
+  },
+  {
+    "id": "b2-up-professional-med-a-83",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列选项中不属于心力衰竭基本用药的是",
+    "options": {
+      "A": "利尿剂",
+      "B": "洋地黄制剂",
+      "C": "血管扩张剂",
+      "D": "钙通道阻滞剂",
+      "E": "血管紧张素转换酶抑制剂"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "83",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "钙通道阻滞剂不属于射血分数降低型心衰的基础药物，部分品种的负性肌力还可能加重病情。",
+      "transfer": "区分改善预后的基础治疗、缓解淤血的利尿剂和个别情形下使用的地高辛。"
+    },
+    "topic": "acute-hf"
+  },
+  {
+    "id": "b2-up-professional-med-a-84",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对心力衰竭患者加强心肌收缩力的治疗药物为",
+    "options": {
+      "A": "氢氯噻嗪",
+      "B": "呋塞米",
+      "C": "硝酸甘油",
+      "D": "硝普钠",
+      "E": "地高辛"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "84",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "地高辛有正性肌力作用，并可减慢房室传导，在选项中符合。",
+      "transfer": "其适用范围有限，评估肾功能、电解质、心率和药物相互作用，警惕中毒。"
+    },
+    "topic": "acute-hf"
+  },
+  {
+    "id": "b2-up-professional-med-a-85",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "晕厥常发生于",
+    "options": {
+      "A": "二尖瓣狭窄",
+      "B": "主动脉瓣狭窄",
+      "C": "二尖瓣关闭不全",
+      "D": "主动脉瓣关闭不全",
+      "E": "三尖瓣关闭不全"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "85",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "严重主动脉瓣狭窄时固定的流出道阻力限制运动时心排量增加，可引起劳力性晕厥。",
+      "transfer": "劳力性气促、胸痛、晕厥合并收缩期杂音时，应做超声评估瓣膜。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b2-up-professional-med-a-86",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，22岁。因低热半个月，呼吸困难1 天入院。查体：端坐位,颈静脉怒张，心率 130次/min，心音低钝。X线检查：肺野清晰，心影弧度消失。诊断最可能是",
+    "options": {
+      "A": "扩张型心肌病",
+      "B": "感染性心内膜炎",
+      "C": "渗出性心包炎",
+      "D": "病毒性心肌炎",
+      "E": "法洛四联症"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "86",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "低热、呼吸困难、颈静脉怒张、低钝心音和心影增大提示心包积液。",
+      "transfer": "用超声评估积液量和压塞，循环不稳时不能等待典型三联征全部出现。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-professional-med-a-87",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "鉴别快速性心律失常是否为阵发性室上性心动过速，可按摩颈动脉窦。出现以下哪种情况可诊断为阵发性室上性心动过速",
+    "options": {
+      "A": "心率突然变慢",
+      "B": "心率无改变",
+      "C": "血压突然下降",
+      "D": "心率减慢、血压下降",
+      "E": "血压无改变"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "87",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "规则窄 QRS 心动过速突然终止可提示房室结参与的折返，需要心电图确定；单纯变慢不能确诊。",
+      "transfer": "先评估血流动力学，稳定患者在监护下按流程选择合适的迷走动作，病情不稳按急救流程处理。"
+    },
+    "topic": "circulation",
+    "uncertainty": "迷走刺激后血压下降不是诊断标准，也不应用颈动脉窦按摩自行鉴别。"
+  },
+  {
+    "id": "b2-up-professional-med-a-88",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "纤维蛋白性心包炎最典型的体征是",
+    "options": {
+      "A": "呼吸困难",
+      "B": "心脏压塞",
+      "C": "心包摩擦音",
+      "D": "心音低钝",
+      "E": "奇脉"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "88",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "炎症使心包表面粗糙，两层相对运动可产生刮擦样摩擦音。",
+      "transfer": "心包摩擦音可能时隐时现，结合体位性胸痛、心电图及超声综合判断。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-professional-med-a-89",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "有利于室性心动过速与室上性心动过速鉴别的是",
+    "options": {
+      "A": "心室率160次/min",
+      "B": "心电图QRS波宽大畸形",
+      "C": "过去发现过室性期前收缩",
+      "D": "心脏增大",
+      "E": "心电图有心室夺获及室性融合波"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "89",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "单看 QRS 时限可提出鉴别方向，房室分离、夺获和融合波的特异性更强。",
+      "transfer": "宽 QRS 心动过速病因未明时，应按高风险心律失常急评并连续监护。"
+    },
+    "topic": "circulation",
+    "uncertainty": "宽大 QRS 也可见于室上速伴差异传导，心室夺获和融合波更支持室速。"
+  },
+  {
+    "id": "b2-up-professional-med-a-90",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "原发性高血压的病因为",
+    "options": {
+      "A": "进食盐量过多",
+      "B": "精神过于紧张",
+      "C": "肾脏疾病",
+      "D": "钙离子代谢紊乱",
+      "E": "至今原因未明，是一种多因素的疾病"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "90",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "原发性高血压由遗传与环境等多因素共同作用，通常找不到单一继发病因。",
+      "transfer": "突发、年轻起病或难治时要寻找肾脏、内分泌及药物相关的继发原因。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-professional-med-a-91",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对于病毒性心肌炎患者的用药，说法正确的是",
+    "options": {
+      "A": "患者对洋地黄的耐受性差，应慎用洋地黄类药物",
+      "B": "主张患者在发病早期应用激素",
+      "C": "为减慢心肌代谢，避免使用肌苷、辅酶 Q10",
+      "D": "大剂量服用维生素C",
+      "E": "使用广谱抗生素"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "38",
+      "number": "91",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "心肌炎可伴传导异常和室性心律失常，应用地高辛需评估适应证、传导、肾功能及电解质。",
+      "transfer": "免疫治疗和其他用药取决于病因及心功能，不能将激素或抗菌药常规用于所有病例。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-up-professional-med-a-92",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下关于X线钡剂灌肠检查，正确的是",
+    "options": {
+      "A": "检查前2天开始半流质多渣饮食",
+      "B": "检查前1天晚上服用泻剂",
+      "C": "检查当天早晨无须禁食，流质饮食即可",
+      "D": "钡剂一般于灌肠第2天可排出,在此期间粪便呈黄白色",
+      "E": "检查后应观察患者排便情况，有便秘者可多饮水，禁用泻剂"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "39",
+      "number": "92",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "钡灌肠前按检查机构要求采用饮食和清肠方案，术后短期可见浅色粪便。",
+      "transfer": "检查后关注腹痛、腹胀和排便，饮水及是否需泻剂按医嘱与患者情况决定。"
+    },
+    "topic": "digestive",
+    "uncertainty": "检查前一晚可用泻剂，但检查准备和排钡时间依机构流程，也可能有多个合理选项。"
+  },
+  {
+    "id": "b2-up-professional-med-a-93",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "晚期肝硬化最常见的死亡原因是",
+    "options": {
+      "A": "上消化道出血",
+      "B": "感染",
+      "C": "肝性脑病",
+      "D": "原发性肝癌",
+      "E": "肝肾综合征"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "39",
+      "number": "93",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "失代偿肝硬化的脑病是预后不良信号，消化道出血、感染和肾功能恶化同样可直接威胁生命。",
+      "transfer": "出现意识障碍时，同时寻找出血、感染、便秘、药物和电解质等诱因。"
+    },
+    "topic": "hepatic-encephalopathy",
+    "uncertainty": "肝性脑病可致死，死亡原因随病因、并发症和人群而异。"
+  },
+  {
+    "id": "b2-up-professional-med-a-94",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "质子泵抑制剂用于上消化道出血的主要机制是",
+    "options": {
+      "A": "使局部血管收缩",
+      "B": "促进凝血因子的作用",
+      "C": "促进血小板的生成",
+      "D": "促进胃酸分泌，降低胃液pH",
+      "E": "抑制胃酸分泌，提高胃液pH"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "39",
+      "number": "94",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "质子泵抑制剂升高胃内 pH，有利于血小板聚集及已形成血凝块稳定。",
+      "transfer": "溃疡出血应同时评估复苏与止血内镜，疑曲张静脉出血时使用相应的专门路径。"
+    },
+    "topic": "digestive"
+  }
+]

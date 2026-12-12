@@ -1,0 +1,438 @@
+[
+  {
+    "id": "b1-professional-med-a-64",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "重症肌无力最常用的治疗方法是",
+    "options": {
+      "A": "抗胆碱酯酶药物",
+      "B": "血浆置换法",
+      "C": "淋巴细胞置换法",
+      "D": "免疫抑制剂",
+      "E": "胸腺肿瘤切除"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "10",
+      "number": "64",
+      "answerPage": "10"
+    },
+    "analysis": {
+      "reason": "胆碱酯酶抑制剂如吡啶斯的明延长乙酰胆碱作用，常用于缓解神经肌肉接头传递受损所致症状。",
+      "transfer": "区分症状缓解、免疫治疗与危象救治。呼吸或吞咽肌明显无力时，处理重点随风险改变。"
+    },
+    "topic": "neurology"
+  },
+  {
+    "id": "b1-professional-med-a-65",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "帕金森病患者的特征性表现不包括",
+    "options": {
+      "A": "搓丸样动作",
+      "B": "小写症",
+      "C": "三偏综合征",
+      "D": "慌张步态",
+      "E": "齿轮样肌强直"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "10",
+      "number": "65",
+      "answerPage": "10"
+    },
+    "analysis": {
+      "reason": "搓丸样静止性震颤、小写症、步幅变小和齿轮样强直可见于帕金森病。三偏综合征指偏瘫、偏身感觉障碍和偏盲，支撑局灶性中枢病变的定位。",
+      "transfer": "看到震颤要看静止还是动作中明显，并找运动迟缓等线索；突发偏侧功能缺损转向脑卒中定位。"
+    },
+    "topic": "neurology"
+  },
+  {
+    "id": "b2-up-professional-med-a-1",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于普通感冒，描述正确的是",
+    "options": {
+      "A": "潜伏期长",
+      "B": "成人多由流感嗜血杆菌、革兰氏阴性杆菌引起",
+      "C": "初期有咽干、打喷嚏、鼻塞、流涕等症状",
+      "D": "常伴有高热、畏寒",
+      "E": "如无并发症，一般2周左右痊愈"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32",
+      "number": "1",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "普通感冒早期以喷嚏、鼻塞、流涕及咽部不适为主，多由病毒引起。",
+      "transfer": "高热、明显全身症状或呼吸困难应评估其他呼吸道病因或并发症。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b2-up-professional-med-a-2",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列关于急性气管－支气管炎的临床特点， 描述正确的是",
+    "options": {
+      "A": "常无急性上呼吸道症状",
+      "B": "开始即咳吐黏液脓性痰",
+      "C": "胸骨后有不适",
+      "D": "胸部X线检查可见斑片状致密影",
+      "E": "咳嗽3天左右消失"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32",
+      "number": "2",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "急性气管支气管炎常以急性咳嗽为主，可伴胸骨后不适，咳嗽可持续数周。",
+      "transfer": "持续高热、低氧或局灶体征时应评估肺炎，脓性痰单独不能证明细菌感染。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b2-up-professional-med-a-3",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺气肿的主要症状为",
+    "options": {
+      "A": "突然出现呼吸困难",
+      "B": "夜间阵发性呼吸困难",
+      "C": "逐渐加重的呼吸困难,尤以活动后显著",
+      "D": "呼气性呼吸困难",
+      "E": "吸气性呼吸困难"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32",
+      "number": "3",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "肺气肿引起肺弹性回缩下降和过度充气，使活动时呼吸困难逐渐加重。",
+      "transfer": "突然气促应另查气胸、急性加重或肺栓塞等原因。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b2-up-professional-med-a-4",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "中老年慢性阻塞性肺疾病患者，痰量较多且体弱者，应避免使用",
+    "options": {
+      "A": "祛痰药",
+      "B": "抗生素",
+      "C": "解痉药",
+      "D": "平喘药",
+      "E": "强烈镇咳剂"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32",
+      "number": "4",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "痰多且咳痰能力差时，强力抑制咳嗽会妨碍分泌物排出。",
+      "transfer": "首先评估痰液清除、通气和药物风险；镇咳与促进排痰的适应证不同。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b2-up-professional-med-a-5",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "β2受体激动剂缓解哮喘发作的主要机制是",
+    "options": {
+      "A": "抑制变态反应过程",
+      "B": "舒张支气管",
+      "C": "抑制细胞因子生成",
+      "D": "抑制炎症因子释放",
+      "E": "调节LT生物活性"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32",
+      "number": "5",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "β₂ 受体激动使支气管平滑肌松弛，缓解急性气流受限。",
+      "transfer": "快速支气管舒张和长期抗炎控制目的不同，现代哮喘方案重视含吸入激素治疗。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b2-up-professional-med-a-6",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "支气管扩张最有意义的体征是",
+    "options": {
+      "A": "消瘦",
+      "B": "贫血貌",
+      "C": "杵状指",
+      "D": "局限性哮鸣音",
+      "E": "局限性湿啰音"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32",
+      "number": "6",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "固定部位反复听到湿啰音提示局部分泌物潴留，与支气管扩张有关。",
+      "transfer": "结合慢性咳脓痰、反复感染或咯血，必要时以薄层胸部 CT 确认。"
+    },
+    "topic": "airways"
+  },
+  {
+    "id": "b2-up-professional-med-a-7",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺炎链球菌肺炎患者的热型常呈",
+    "options": {
+      "A": "稽留热",
+      "B": "弛张热",
+      "C": "间歇热",
+      "D": "波状热",
+      "E": "不规则热"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32",
+      "number": "7",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "肺炎链球菌肺炎相对典型时可见持续高热，日波动不大。",
+      "transfer": "热型不能确定病原，联合症状、影像、氧合和必要病原学评估。"
+    },
+    "topic": "infection",
+    "uncertainty": "稽留热是经典表现，现代病例热型可因年龄、治疗等而改变。"
+  },
+  {
+    "id": "b2-up-professional-med-a-8",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "肺结核好发于",
+    "options": {
+      "A": "肺尖",
+      "B": "左肺下叶",
+      "C": "左肺上叶",
+      "D": "右肺下叶",
+      "E": "右肺中叶"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32",
+      "number": "8",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "成人继发性肺结核常累及上叶尖后段或下叶背段，选项中肺尖最典型。",
+      "transfer": "原发性肺结核的分布可不同，诊断需结合病原学和影像而非仅凭部位。"
+    },
+    "topic": "tuberculosis"
+  },
+  {
+    "id": "b2-up-professional-med-a-9",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "支气管肺癌早期最常见的症状是",
+    "options": {
+      "A": "经常发热",
+      "B": "刺激性干咳",
+      "C": "反复咯血",
+      "D": "呼吸困难",
+      "E": "明显消瘦"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32",
+      "number": "9",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "支气管病变刺激气道可致持续干咳，肺癌早期也可能无症状。",
+      "transfer": "新发持续咳嗽、咳血或反复同部位肺炎时，结合风险和影像进一步评估。"
+    },
+    "topic": "surgery-oncology"
+  },
+  {
+    "id": "b2-up-professional-med-a-10",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "自发性气胸典型的临床症状是",
+    "options": {
+      "A": "咳嗽、咳痰、咯血",
+      "B": "胸痛、干咳、咯血",
+      "C": "咳痰、咯血、呼吸困难",
+      "D": "胸痛、干咳、呼吸困难",
+      "E": "伴有哮鸣音的呼气性呼吸困难"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "32–33",
+      "number": "10",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "自发性气胸可表现为突然单侧胸痛、干咳和气促。",
+      "transfer": "若合并血流动力学不稳或进行性严重缺氧，首先警惕张力性气胸。"
+    },
+    "topic": "thoracic-surgery"
+  },
+  {
+    "id": "b2-up-professional-med-a-11",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "Ⅱ型呼吸衰竭应给予吸氧的浓度是",
+    "options": {
+      "A": "<15%",
+      "B": "<35%",
+      "C": "35%~45%",
+      "D": "45%~50%",
+      "E": ">50%"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "11",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "有高碳酸血症性呼吸衰竭风险时常从控制性氧疗开始，并复查血气，必要时评估通气支持。",
+      "transfer": "区分吸入氧浓度、指脉氧饱和度和动脉血气；低氧不能因为担心二氧化碳潴留而放任。"
+    },
+    "topic": "blood-gases",
+    "uncertainty": "低浓度是旧题概括，临床按目标血氧和血气滴定，而非只用低于 35% 作为处方。"
+  },
+  {
+    "id": "b2-up-professional-med-a-12",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，65 岁。反复咳嗽、咳痰 15 年，伴活动后气短，有吸烟史 40 余年。查体双肺叩诊过清音，呼吸音减弱，呼气延长，两肺散在少量湿啰音。肺功能 FEV₁/FVC 为 60%，FEV₁ 为 55%。最可能的诊断是",
+    "options": {
+      "A": "慢性支气管炎",
+      "B": "慢性阻塞性肺疾病",
+      "C": "支气管哮喘",
+      "D": "支气管扩张症",
+      "E": "特发性肺间质纤维化"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "12",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "长期吸烟、慢性咳痰气促与持续气流受限相符，FEV₁/FVC 0.60 提供较强线索。",
+      "transfer": "用舒张后肺功能确认诊断，再评估症状负担及急性加重频率。"
+    },
+    "topic": "airways",
+    "uncertainty": "题干未注明肺功能是否为支气管舒张后，提示慢阻肺仍需规范确认。"
+  },
+  {
+    "id": "b2-up-professional-med-a-13",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "慢性左心衰竭患者最早出现的症状是",
+    "options": {
+      "A": "端坐呼吸",
+      "B": "夜间阵发性呼吸困难",
+      "C": "水肿",
+      "D": "劳力性呼吸困难",
+      "E": "头晕、乏力"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "13",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "左心衰时运动增加回心血量和肺静脉压力，较早出现劳力性呼吸困难。",
+      "transfer": "病情进展后可出现端坐呼吸和夜间阵发性呼吸困难。"
+    },
+    "topic": "acute-hf"
+  },
+  {
+    "id": "b2-up-professional-med-a-14",
+    "book": "专业知识",
+    "chapter": "内科护理学",
+    "type": "A1/A2 型题",
+    "stem": "慢性心功能不全患者长期服用噻嗪类利尿剂，应注意的不良反应是",
+    "options": {
+      "A": "低镁血症",
+      "B": "低钠血症",
+      "C": "脱水症",
+      "D": "氮质血症",
+      "E": "低钾血症"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "33",
+      "number": "14",
+      "answerPage": "45"
+    },
+    "analysis": {
+      "reason": "噻嗪类可增加远端钠输送并促进尿钾排泄，低钾是典型风险。",
+      "transfer": "监测电解质、肾功能和容量变化；心衰合用其他药时也可能有高钾风险。"
+    },
+    "topic": "acute-hf",
+    "uncertainty": "低钠也属于噻嗪类利尿剂可见的不良反应，不能只监测钾。"
+  }
+]

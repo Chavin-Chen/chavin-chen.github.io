@@ -1,0 +1,440 @@
+[
+  {
+    "id": "b2-practice-ped-a-70",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "为预防21-三体综合征患儿发生感染，以下措施正确的是",
+    "options": {
+      "A": "每天测量体温1次",
+      "B": "每天室内通风2次，每次20～30分钟",
+      "C": "卧床休息，减少活动",
+      "D": "体温>37.8℃时，每4小时测体温1次",
+      "E": "定时拍背"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "70",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "体温升高后增加监测可跟踪感染进程，同时核对呼吸、精神和摄入。手卫生、按程序接种才属于降低感染风险的措施。",
+      "transfer": "为照护者分别列出日常预防与发热后何时求诊，减少把定时测量当成预防的误解。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "D 属于发热后的监测，题干问预防，选项与提问不完全吻合。"
+  },
+  {
+    "id": "b2-practice-ped-a-71",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下属于新生儿筛查的疾病是",
+    "options": {
+      "A": "新生儿肺炎",
+      "B": "新生儿黄疸",
+      "C": "唐氏综合征",
+      "D": "先天性心脏病",
+      "E": "苯丙酮尿症"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "71",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "苯丙酮尿症可经新生儿足跟血检测提示，早诊和饮食管理能减少神经损伤。",
+      "transfer": "辨别足跟血遗传代谢筛查和经皮血氧、心脏听诊等先心筛查的对象与方法。"
+    },
+    "topic": "child-endocrine",
+    "uncertainty": "参考选项 E 属于遗传代谢病筛查，先天性心脏病在部分项目中也有专项筛查。"
+  },
+  {
+    "id": "b2-practice-ped-a-72",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "正常小儿每日苯丙氨基酸的需要量是",
+    "options": {
+      "A": "100～400mg",
+      "B": "150～450mg",
+      "C": "200～500mg",
+      "D": "250～550mg",
+      "E": "300～600mg"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "72",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "苯丙氨酸是必需氨基酸。PKU 饮食须把其摄入控制在个体耐受范围，同时支持正常生长。",
+      "transfer": "评估饮食时结合血苯丙氨酸和生长曲线，避免把按日教材数值当成个体处方。"
+    },
+    "topic": "child-endocrine",
+    "uncertainty": "200～500 mg 是旧题范围，需求随年龄、体重及临床情况变化。"
+  },
+  {
+    "id": "b2-practice-ped-a-73",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性血行播散性肺结核多见于婴幼儿初次感染后",
+    "options": {
+      "A": "1～2个月",
+      "B": "2～4个月",
+      "C": "3～6个月",
+      "D": "6～9个月",
+      "E": "9～12个月"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "73",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "婴幼儿免疫功能尚未成熟，初次结核感染后数月内发生血行播散的风险较高。",
+      "transfer": "幼儿有密切接触史就应尽快评估和随访，不能等到题设时间窗才处理。"
+    },
+    "topic": "tuberculosis",
+    "uncertainty": "初次感染至播散的间隔有个体差异。"
+  },
+  {
+    "id": "b2-practice-ped-a-74",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "急性血行播散性肺结核X线检查可见粟粒状阴影的特点为",
+    "options": {
+      "A": "大小一致、密度一致、分布不均匀",
+      "B": "大小不一致、密度一致、分布不均匀",
+      "C": "大小一致、密度一致、分布均匀",
+      "D": "大小一致、密度不一致、分布不均匀",
+      "E": "大小一致、密度不一致、分布均匀"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "74",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "急性粟粒性肺结核经血流播散，两肺可见细小且大小、密度相近的弥漫性结节。",
+      "transfer": "影像线索须与接触史、全身表现和病原检查相互印证，早期或免疫受损时表现可不典型。"
+    },
+    "topic": "tuberculosis"
+  },
+  {
+    "id": "b2-practice-ped-a-75",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对结核分枝杆菌正确的杀灭方法是",
+    "options": {
+      "A": "冰冻2个月",
+      "B": "湿热68℃,20分钟",
+      "C": "干热80℃,20分钟",
+      "D": "5%苯酚溶液浸泡12小时",
+      "E": "5%含氯石灰溶液浸泡24小时"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "75",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "湿热通常比相同温度的干热灭活效率更高，普通冰冻不能作为可靠的杀菌方法。",
+      "transfer": "环境防护重在空气传播控制，器械处理按物品风险和验证过的温度、时间及流程执行。"
+    },
+    "topic": "tuberculosis",
+    "uncertainty": "选项是旧题中的湿热条件，临床消毒要执行经验证的规程。"
+  },
+  {
+    "id": "b2-practice-ped-a-76",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "确诊结核病的重要手段是",
+    "options": {
+      "A": "基因诊断",
+      "B": "红细胞沉降率",
+      "C": "胸部X线检查",
+      "D": "结核菌检查",
+      "E": "免疫学检查"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "76",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "标本找到结核分枝杆菌能提供确诊依据，合适的分子检测同样可提供病原证据。血沉和影像用于辅助判断。",
+      "transfer": "儿童往往难取痰且菌量少，阴性结果需结合接触史和临床综合判断。"
+    },
+    "topic": "tuberculosis"
+  },
+  {
+    "id": "b2-practice-ped-a-77",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "蛲虫病自身重复感染的主要途径是",
+    "options": {
+      "A": "经口传播",
+      "B": "手-口传播",
+      "C": "肛门-手-口传播",
+      "D": "接触传播",
+      "E": "血液传播"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "77",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "雌蛲虫夜间在肛周产卵，瘙痒搔抓后虫卵沾在手上，再经手入口发生自身重复感染。",
+      "transfer": "饭前便后洗手、剪短指甲和规律清洗织物对应传播链的不同环节。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-practice-ped-a-78",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "百日咳痉咳期特征性临床表现是",
+    "options": {
+      "A": "发热",
+      "B": "痉挛性咳嗽",
+      "C": "颜面水肿",
+      "D": "球结膜下出血",
+      "E": "舌系带溃疡"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "78",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "痉咳期的标志是阵发密集咳嗽，可伴吸气性回声或咳后呕吐。小婴儿可能主要表现为呼吸暂停。",
+      "transfer": "遇到咳嗽不明显却反复发绀的婴儿，仍应考虑百日咳并优先评估通气。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-practice-ped-a-79",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "流行性腮腺炎最主要的治疗原则是",
+    "options": {
+      "A": "隔离休息",
+      "B": "流质饮食",
+      "C": "遵医嘱给予抗病毒治疗",
+      "D": "遵医嘱给予抗生素治疗",
+      "E": "遵医嘱给予对症治疗"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "79",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "流行性腮腺炎为病毒感染，主要采取补液、止痛、休息等对症支持，同时落实相应隔离。",
+      "transfer": "出现睾丸疼痛、明显腹痛或神经症状时复评并发症。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-practice-ped-a-80",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "流行性腮腺炎患儿可进食的食物是",
+    "options": {
+      "A": "话梅",
+      "B": "饼干",
+      "C": "锅巴",
+      "D": "雪糕",
+      "E": "辣椒"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45",
+      "number": "80",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "在给出的选项中，凉软食物对腮腺刺激相对较小，酸、辣或粗硬食物可能促发疼痛。",
+      "transfer": "优先保证补水与适龄软食，具体食物按吞咽能力、乳糖耐受及营养需求选择。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-practice-ped-a-81",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿女，6个月。痉挛性咳嗽1周，诊断为 “百日咳”。该患儿的首要护理问题是",
+    "options": {
+      "A": "咳嗽",
+      "B": "有传染的危险",
+      "C": "营养不足",
+      "D": "有窒息的危险",
+      "E": "潜在并发症：肺炎"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "45–46",
+      "number": "81",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "百日咳小婴儿在连续痉咳中可能出现呼吸暂停、发绀，首要风险在气道与氧合。",
+      "transfer": "床旁先识别发作时胸廓运动、肤色和呼吸恢复情况，再处理隔离、营养等其他问题。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-practice-ped-a-82",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿，6岁。高热3天后全身出现淡红色充血性斑丘疹，疹间皮肤正常，精神食欲差， 伴有畏光流涕，咳嗽明显。患儿最可能的诊断是",
+    "options": {
+      "A": "麻疹",
+      "B": "风疹",
+      "C": "水痘",
+      "D": "百日咳",
+      "E": "猩红热"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "46",
+      "number": "82",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "发热伴咳嗽、流涕和眼部刺激，随后出现斑丘疹，符合麻疹的典型时序。",
+      "transfer": "鉴别风疹、水痘、猩红热时同时对照前驱症状、发热与出疹关系及皮损形态。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-practice-ped-a-83",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患儿男，9岁。因高热、精神萎靡就诊，经查诊断为急性中毒型细菌性痢疾。不正确的护理措施是",
+    "options": {
+      "A": "密切观察生命体征",
+      "B": "卧床休息监测体温",
+      "C": "易消化流质饮食",
+      "D": "便后及时清洗，防止肛周皮肤潮红",
+      "E": "隔离至2次粪便培养阴性止"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "46",
+      "number": "83",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "本题将固定以两次培养阴性作为结束条件判为不妥。中毒型痢疾急性期更应密切监测休克、意识与体液状态。",
+      "transfer": "托幼返园和病房隔离分别核对规范，严重患儿的饮食也要根据循环和吞咽状态调整。"
+    },
+    "topic": "child-infection",
+    "uncertainty": "解除隔离条件按当地公卫和机构要求，部分情景仍可能需要复查粪便。"
+  },
+  {
+    "id": "b2-practice-ped-a-84",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "猩红热患儿恢复期症状是",
+    "options": {
+      "A": "针尖大小的丘疹",
+      "B": "帕氏线",
+      "C": "杨梅舌",
+      "D": "皮肤脱屑",
+      "E": "口周苍白圈"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "46",
+      "number": "84",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "猩红热出疹期常见砂纸样皮疹、帕氏线和杨梅舌，疹退后可出现脱屑。",
+      "transfer": "按发热、出疹与脱屑的时间记录病情，比仅记录一个皮疹名称更便于判断阶段。"
+    },
+    "topic": "child-infection"
+  },
+  {
+    "id": "b2-practice-ped-a-85",
+    "book": "专业实践能力",
+    "chapter": "儿科护理学",
+    "type": "A1/A2 型题",
+    "stem": "引起血清和尿淀粉酶增高的是",
+    "options": {
+      "A": "麻疹",
+      "B": "水痘",
+      "C": "猩红热",
+      "D": "百日咳",
+      "E": "流行性腮腺炎"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "46",
+      "number": "85",
+      "answerPage": "51"
+    },
+    "analysis": {
+      "reason": "腮腺受炎症损害可释放唾液型淀粉酶，引起血清及尿淀粉酶增高。",
+      "transfer": "若有明显上腹痛和呕吐，应结合脂肪酶等判断胰腺受累，避免把淀粉酶升高直接等同胰腺炎。"
+    },
+    "topic": "child-infection"
+  }
+]

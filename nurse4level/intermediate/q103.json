@@ -1,0 +1,444 @@
+[
+  {
+    "id": "b2-up-professional-ob-a-87",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于子宫性闭经的叙述，正确的是",
+    "options": {
+      "A": "雌激素试验阳性",
+      "B": "孕激素试验阳性",
+      "C": "基础体温呈单相型",
+      "D": "阴道脱落细胞检查无周期性变化",
+      "E": "子宫无功能性内膜"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "65",
+      "number": "87",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "宫腔瘢痕、内膜损毁等可使有卵巢周期的患者仍无月经。",
+      "transfer": "结合妊娠排除、内分泌评估及指征下的宫腔影像或宫腔镜，区分内膜和流出道问题。"
+    },
+    "topic": "gyn-care"
+  },
+  {
+    "id": "b2-up-professional-ob-a-88",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "某患者被诊断为膀胱阴道瘘，瘘管开口于阴道壁左侧，患者术后的最佳卧位是",
+    "options": {
+      "A": "仰卧位",
+      "B": "俯卧位",
+      "C": "侧卧位",
+      "D": "右侧卧位",
+      "E": "左侧卧位"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "65–66",
+      "number": "88",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "修补后需要避免牵拉、保持引流通畅和按方案观察漏尿与出血。",
+      "transfer": "与手术医嘱核对患者体位、活动和导尿计划，不只凭瘘口左右确定。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "对侧卧位是旧题护理安排，实际体位由手术部位和团队要求决定。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-89",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女,49 岁。G₃P₁。主诉腰骶部酸痛，有下坠感。妇科检查：患者平卧向下屏气用力，发现宫颈外口在处女膜缘，可回纳。诊断其子宫脱垂为",
+    "options": {
+      "A": "I度轻型",
+      "B": "I度重型",
+      "C": "Ⅱ度轻型",
+      "D": "Ⅱ度重型",
+      "E": "Ⅲ度"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "89",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "传统分度以宫颈到处女膜缘且未超出为Ⅰ度重型。",
+      "transfer": "规范记录可用 POP-Q 量化各阴道壁及顶端相对处女膜的位置，便于治疗前后比较。"
+    },
+    "topic": "gyn-care"
+  },
+  {
+    "id": "b2-up-professional-ob-a-90",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "膀胱阴道瘘患者，瘘孔位于膀胱后底部。 关于尿瘘修补术后的护理，错误的是",
+    "options": {
+      "A": "患者取俯卧位",
+      "B": "保留导尿管10～14天",
+      "C": "每天饮水至少3000 mL",
+      "D": "拔导尿管前训练膀胱功能",
+      "E": "术后1年内禁止性生活"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "90",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "修补术后重点是保证持续引流和伤口愈合，恢复性生活以术式、复查和医嘱为准。",
+      "transfer": "观察漏尿、尿量、感染和管路通畅，不以统一大量饮水代替护理评估。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "禁性生活 1 年并非常规，固定饮水量、体位和导尿时长也应个体化。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-91",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，30岁。准备下周期月经后放置宫内节育器，平素月经规则，5/28天，此次于月经周期第17日时性交，阴茎套破裂，要求事后避孕。最适宜的方法是",
+    "options": {
+      "A": "宫内节育器",
+      "B": "雌孕激素疗法",
+      "C": "大剂量雌激素",
+      "D": "53号避孕药",
+      "E": "注射避孕药"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "91",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "符合时限且无禁忌时，含铜宫内节育器可用于紧急避孕，并提供持续避孕。",
+      "transfer": "核对无保护性交时间、怀孕可能性及感染风险，口服紧急避孕也是部分患者可选方案。"
+    },
+    "topic": "reproductive-evaluation"
+  },
+  {
+    "id": "b2-up-professional-ob-a-92",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "发生带器妊娠最常见的原因是",
+    "options": {
+      "A": "子宫穿孔",
+      "B": "节育器未放置到子宫底",
+      "C": "节育器脱落",
+      "D": "节育器型号偏大",
+      "E": "节育器嵌顿"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "92",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "评估妊娠时确认着床位置及节育器是否在位，脱落、移位或正确在位时仍可发生避孕失败。",
+      "transfer": "异位妊娠排除和对继续妊娠风险的告知优先于分析失效原因。"
+    },
+    "topic": "reproductive-evaluation",
+    "uncertainty": "嵌顿可影响节育器位置，但没有依据认定为带器妊娠最常见原因。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-93",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，白带增多，呈泡沫状，灰黄色，质稀薄，有腥臭味，外阴瘙痒伴灼热感9天。 检查：阴道黏膜充血（++），有散在红色斑点。为此患者做阴道灌洗选择的溶液应为",
+    "options": {
+      "A": "0.5%醋酸",
+      "B": "4%碳酸氢钠",
+      "C": "1:2000苯扎溴铵",
+      "D": "1:5000高锰酸钾",
+      "E": "1:1000呋喃西林"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "93",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "应通过适宜检测确认病原，并按指南进行抗滴虫治疗及性伴管理。",
+      "transfer": "阴道冲洗可刺激黏膜，持续症状需复核依从性、再感染及其他阴道炎原因。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "泡沫状分泌物可提示滴虫病，醋酸冲洗不属于现行推荐治疗。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-94",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，36岁。主诉外阴瘙痒，白带增多。妇科检查：黄绿色泡沫状白带，阴道壁充血。护士为该患者选用的阴道冲洗溶液为",
+    "options": {
+      "A": "1%乳酸",
+      "B": "5%碳酸氢钠",
+      "C": "1:5000苯扎溴铵",
+      "D": "1:1000高锰酸钾",
+      "E": "生理盐水"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "94",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "黄绿色泡沫分泌物和阴道充血可提示滴虫病，但需要检测支持。",
+      "transfer": "检测阳性后重视规范用药、性伴处理与复测，而非依赖改变阴道酸度。"
+    },
+    "topic": "gyn-care",
+    "uncertainty": "乳酸冲洗不能治疗滴虫感染，参考选项仅供旧题判分。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-95",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "会阴湿热敷的温度应控制在",
+    "options": {
+      "A": "20～25℃",
+      "B": "25～30℃",
+      "C": "30～35℃",
+      "D": "35～40℃",
+      "E": "41～46℃"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "95",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "若需要局部护理，应按机构流程核对温度、接触时间和患者皮肤感觉。",
+      "transfer": "产后会阴疼痛或肿胀先检查水肿、血肿与感染，再根据原因选择护理。"
+    },
+    "topic": "ob-postpartum",
+    "uncertainty": "旧题的 41～46 ℃ 不能用作统一热敷温度，上限可能增加烫伤风险。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-96",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于会阴擦洗的操作，错误的是",
+    "options": {
+      "A": "妇科腹部手术后保留导尿管者应擦洗",
+      "B": "会阴、阴道手术前后应擦洗",
+      "C": "擦洗第1遍顺序是由内向外、自上而下",
+      "D": "擦洗第2遍是以伤口为中心",
+      "E": "正常分娩产妇每日擦洗2次，大便后也应擦洗"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "96",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "关键是从清洁向污染区域推进，避免将肛周污染带至尿道或伤口。",
+      "transfer": "区分日常外阴清洁、留置导尿护理和无菌伤口操作，并观察感染征象。"
+    },
+    "topic": "ob-postpartum",
+    "uncertainty": "擦洗顺序和清洁频次随操作规范与伤口情况变化，题目用的是传统手法。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-97",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "葡萄胎最常见的症状是",
+    "options": {
+      "A": "停经后阴道不规则出血",
+      "B": "子宫异常增大",
+      "C": "卵巢黄素化囊肿",
+      "D": "早孕反应严重",
+      "E": "腹痛"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "97",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "葡萄胎可表现为停经后不规则流血，其他表现包括子宫偏大或早孕反应重。",
+      "transfer": "现代病例常在典型表现前由超声发现，确诊结合病理，术后持续追踪 hCG。"
+    },
+    "topic": "gyn-oncology"
+  },
+  {
+    "id": "b2-up-professional-ob-a-98",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，27岁。诊断为葡萄胎，首选的治疗方法是",
+    "options": {
+      "A": "全子宫切除术",
+      "B": "次全子宫切除术",
+      "C": "全子宫切除术+双附件切除术",
+      "D": "放疗",
+      "E": "化疗"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "98",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "对希望保留生育能力且适合手术者，通常首选吸引清除；部分无生育需求者可考虑子宫切除。",
+      "transfer": "对照另一题的清宫选项，判断方法取决于生育意愿与病情；手术后仍需监测 hCG。"
+    },
+    "topic": "gyn-oncology",
+    "uncertainty": "本题没有负压吸引选项，27 岁患者不能仅凭葡萄胎诊断即首选全子宫切除。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-99",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "有助于早期确定滋养细胞疾病性质的检查是",
+    "options": {
+      "A": "hCG",
+      "B": "超声检查",
+      "C": "盆腔动脉造影",
+      "D": "妇科检查",
+      "E": "MRI"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "99",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "超声显示妊娠组织和盆腔异常，需结合病理以及连续 hCG 判断病种、进展或复发。",
+      "transfer": "区分初筛影像、确诊依据和随访指标各自的目的。"
+    },
+    "topic": "gyn-oncology",
+    "uncertainty": "超声有助早期识别与定位，但不能单独判定滋养细胞病的性质。"
+  },
+  {
+    "id": "b2-up-professional-ob-a-100",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "化疗效果好的妇科肿瘤是",
+    "options": {
+      "A": "宫颈癌",
+      "B": "子宫内膜癌",
+      "C": "外阴癌",
+      "D": "绒毛膜癌",
+      "E": "卵巢癌"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "66",
+      "number": "100",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "妊娠相关绒毛膜癌多对系统性化疗敏感，按风险分层选择治疗。",
+      "transfer": "监测 hCG 评估反应，并区分绒毛膜癌与对化疗反应不同的滋养细胞肿瘤。"
+    },
+    "topic": "gyn-oncology"
+  },
+  {
+    "id": "b2-up-professional-ob-a-101",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "使用长春新碱时应嘱咐患者可能发生的不良反应为",
+    "options": {
+      "A": "严重溃疡",
+      "B": "呼吸困难",
+      "C": "脉搏增快",
+      "D": "少尿",
+      "E": "指(趾)端麻木"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "67",
+      "number": "101",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "长春新碱常见剂量限制性神经毒性，可出现指趾麻木、感觉异常或肌力下降。",
+      "transfer": "周围和自主神经均可受累，应询问手足功能、步态和便秘，并及时报告进展。"
+    },
+    "topic": "surgery-oncology"
+  },
+  {
+    "id": "b2-up-professional-ob-a-102",
+    "book": "专业知识",
+    "chapter": "妇产科护理学",
+    "type": "A1/A2 型题",
+    "stem": "大剂量化疗可能会造成肝功能损害，下列健康教育不正确的是",
+    "options": {
+      "A": "早期以总胆红素升高为主",
+      "B": "严重时可能会出现黄疸",
+      "C": "一般停药后可自然恢复",
+      "D": "恢复时间较长",
+      "E": "恢复期间内不可再行化疗"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "67",
+      "number": "102",
+      "answerPage": "71"
+    },
+    "analysis": {
+      "reason": "可出现肝细胞性、胆汁淤积性或混合型损伤，不能把总胆红素升高视为通用最早征象。",
+      "transfer": "比较治疗前后肝酶、胆红素和凝血，给药调整由团队结合病因和严重度决定。"
+    },
+    "topic": "surgery-oncology",
+    "uncertainty": "化疗肝损害的化验模式因药物而异，题中其余关于恢复的描述也不能一概外推。"
+  }
+]

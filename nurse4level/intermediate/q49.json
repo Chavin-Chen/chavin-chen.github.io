@@ -1,0 +1,438 @@
+[
+  {
+    "id": "b2-up-related-ipc-a-20",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，68岁。因感染霍乱死亡。死者衣物处理首选",
+    "options": {
+      "A": "戊二醛浸泡后弃之",
+      "B": "紫外线消毒2小时后弃之",
+      "C": "环氧乙烷熏蒸后弃之",
+      "D": "焚烧",
+      "E": "深埋"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "20",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "霍乱患者污染的不可复用物品按感染性废物分类；可复用织物按污染织物流程处置。",
+      "transfer": "关键是隔离收集、防渗漏、标识和交接，临床人员不自行处置。"
+    },
+    "topic": "ipc-waste",
+    "uncertainty": "现行织物和废物处置须按类别及规定交由专业流程，旧题的“首选焚烧”不通用。"
+  },
+  {
+    "id": "b2-up-related-ipc-a-21",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "预真空压力蒸汽灭菌器开始灭菌的蒸汽压力和温度分别为",
+    "options": {
+      "A": "105.8kPa,120℃",
+      "B": "105.8kPa,132℃",
+      "C": "205.8kPa,116℃",
+      "D": "205.8kPa,120℃",
+      "E": "205.8kPa,132℃"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "21",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "对可耐湿热器械，预真空程序利用排除空气改善蒸汽接触。选项是旧教材的一组典型参数。",
+      "transfer": "应核对循环类型、监测结果、负载与产品说明书，不能仅凭显示温度放行。"
+    },
+    "topic": "ipc-reprocessing",
+    "uncertainty": "蒸汽程序参数取决于经验证的设备、器械和装载，并非统一设定。"
+  },
+  {
+    "id": "b2-up-related-ipc-a-22",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "预防医院感染最重要的措施是",
+    "options": {
+      "A": "无菌技术",
+      "B": "预防性使用抗生素",
+      "C": "洗手",
+      "D": "消毒",
+      "E": "隔离"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "22",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "手卫生可阻断医护手在患者、设备和环境间携带病原的途径，是标准预防的基础。",
+      "transfer": "按指征选择手消毒或流动水洗手，戴手套不能替代手卫生。"
+    },
+    "topic": "ipc-hand-skin"
+  },
+  {
+    "id": "b2-up-related-ipc-a-23",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者手术切口皮肤消毒正确的是",
+    "options": {
+      "A": "手术野及其外5cm，由内向外擦拭",
+      "B": "手术野及其外7cm，由外向内擦拭",
+      "C": "手术野及其外10cm，由外向内擦拭",
+      "D": "手术野及其外15cm，由内向外擦拭",
+      "E": "手术野及其外20cm，由外向内擦拭"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "23",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "清洁手术部位通常从拟切口向周围消毒，覆盖手术需要及可能延长切口的范围。",
+      "transfer": "范围和方法应按部位、产品说明及机构规程；污染区域要分开处理。"
+    },
+    "topic": "ipc-hand-skin"
+  },
+  {
+    "id": "b2-up-related-ipc-a-24",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "医务人员若连续进行下一台手术，手消毒方法是",
+    "options": {
+      "A": "只需用有效消毒剂搓擦2分钟",
+      "B": "只需用肥皂和流动水洗手",
+      "C": "只需用抗菌皂液刷洗3分钟",
+      "D": "用消毒液浸泡再用无菌水冲洗",
+      "E": "需重新按外科手术消毒法进行"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "24",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "结束一台手术后进入下一台，应按外科手消毒规程重新处理。",
+      "transfer": "区别普通临床手卫生和外科手消毒；破损或污染手套立即按术中流程处理。"
+    },
+    "topic": "ipc-hand-skin"
+  },
+  {
+    "id": "b2-up-related-ipc-a-25",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "新生儿脐带消毒正确的方法是",
+    "options": {
+      "A": "用碘酊和75%乙醇处理",
+      "B": "用1%硝酸银处理",
+      "C": "用3%过氧化氢液处理",
+      "D": "用无水乙醇处理",
+      "E": "用1%过氧乙酸处理"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "25",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "题库采用历史消毒做法。实际重点是手卫生、脐带残端保持干燥及观察感染。",
+      "transfer": "脐周红肿扩展、脓性分泌物或伴发热、喂养差时应及时评估。"
+    },
+    "topic": "newborn",
+    "uncertainty": "正常新生儿脐部多数以清洁、干燥护理为主，不常规用题中的组合。"
+  },
+  {
+    "id": "b2-up-related-ipc-a-26",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "有关医院洗手指征，错误的是",
+    "options": {
+      "A": "直接接触患者前后",
+      "B": "进行无菌技术操作前后",
+      "C": "接触患者的血液、体液、分泌物、排泄物前后",
+      "D": "穿脱隔离衣前后",
+      "E": "从同一患者身体的清洁部位移动到污染部位时"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "26",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "对同一患者，特别要防止从污染部位转到清洁部位时造成交叉污染。",
+      "transfer": "操作宜先清洁后污染，必要时在转换前做手卫生并更换手套。"
+    },
+    "topic": "ipc-hand-skin"
+  },
+  {
+    "id": "b2-up-related-ipc-a-27",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "洁净骨髓移植病房的空气消毒只可采用",
+    "options": {
+      "A": "空气洁净技术",
+      "B": "安装空气净化消毒装置的集中空调通风系统",
+      "C": "紫外线照射消毒",
+      "D": "静电吸附式空气消毒器消毒",
+      "E": "循环风紫外线空气消毒器消毒"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "27",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "洁净骨髓移植病房采用经验证的洁净空气系统，保护高风险免疫低下患者。",
+      "transfer": "区分保护性环境的正压、过滤与空气隔离病房的负压方向，其他措施随风险确定。"
+    },
+    "topic": "ipc-isolation"
+  },
+  {
+    "id": "b2-up-related-ipc-a-28",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "属于洁净场所的是",
+    "options": {
+      "A": "洁净骨髓移植病房",
+      "B": "供应室无菌区",
+      "C": "重症监护病房",
+      "D": "注射室",
+      "E": "婴儿室"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "28",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "洁净骨髓移植病房按洁净场所建设和运行；普通重症监护病房不自动属于洁净场所。",
+      "transfer": "环境分类看技术标准、空气卫生和布局条件，不由病区名称单独决定。"
+    },
+    "topic": "ipc-reprocessing"
+  },
+  {
+    "id": "b2-up-related-ipc-a-29",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "有关医院环境的清洁与消毒，错误的是",
+    "options": {
+      "A": "一般环境以清洁为主，如有血渍、体液、 粪便等物污染可加用消毒方法",
+      "B": "环境应定期清扫，随时保持清洁、干燥",
+      "C": "清洁的程序应遵循从污到洁的原则",
+      "D": "采用湿布拖把清洁，避免灰尘飞扬",
+      "E": "患者房间家具清洁做到一人一桌一巾"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23",
+      "number": "29",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "表面清洁应先洁后污，并采用适当湿式方法，避免把污染带至清洁区。",
+      "transfer": "高频接触表面优先按风险给出清洁频次，工具分区使用和复用处理。"
+    },
+    "topic": "ipc-reprocessing"
+  },
+  {
+    "id": "b2-up-related-ipc-a-30",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "医院环境的清洁消毒方法是",
+    "options": {
+      "A": "定期使用低温甲醛熏蒸法消毒",
+      "B": "定期采用层流通风",
+      "C": "定期使用静电吸附式空气消毒器消毒",
+      "D": "定期使用循环风紫外线空气消毒器消毒",
+      "E": "随时保持清洁卫生，遇污染时即刻消毒"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "23–24",
+      "number": "30",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "日常维持清洁，出现可见污染应及时清除并按风险消毒。",
+      "transfer": "区分日常、强化与终末清洁消毒，不能用定期空气处理代替表面管理。"
+    },
+    "topic": "ipc-reprocessing"
+  },
+  {
+    "id": "b2-up-related-ipc-a-31",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "终末消毒是指",
+    "options": {
+      "A": "患者出院、转院或死亡后，对病室环境的消毒",
+      "B": "对医院周围环境的彻底消毒",
+      "C": "对医院空气进行全面的消毒",
+      "D": "杀灭或抑制活体组织上微生物的生长繁殖，以防组织感染",
+      "E": "对所有场所的彻底清洁消毒"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "24",
+      "number": "31",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "终末清洁消毒在患者离开后对相关病区环境和接触物品实施，降低下一位患者的暴露。",
+      "transfer": "终末处理不等同给全部室外环境消毒，应聚焦具体床单位、设备及相应传播途径。"
+    },
+    "topic": "ipc-reprocessing"
+  },
+  {
+    "id": "b2-up-related-ipc-a-32",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "多重耐药菌患者采取的隔离措施是",
+    "options": {
+      "A": "标准预防+空气隔离",
+      "B": "标准预防+飞沫隔离",
+      "C": "标准预防+接触隔离",
+      "D": "标准预防+严密隔离",
+      "E": "标准预防+保护性隔离"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "24",
+      "number": "32",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "在标准预防之上，多重耐药菌通常需追加接触隔离，并按机构方案管理定植或感染。",
+      "transfer": "安排专用或充分消毒的设备，做好手卫生、床单位清洁与转科信息交接。"
+    },
+    "topic": "ipc-isolation"
+  },
+  {
+    "id": "b2-up-related-ipc-a-33",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "麻疹患者应采用的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "血液隔离",
+      "D": "空气隔离",
+      "E": "保护性隔离"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "24",
+      "number": "33",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "疑似或确诊麻疹应在标准预防上追加空气隔离。",
+      "transfer": "尽早隔离和报告，按免疫状态管理接触者，患者转运按流程减小暴露。"
+    },
+    "topic": "ipc-isolation"
+  },
+  {
+    "id": "b2-up-related-ipc-a-34",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "骨髓移植患者应采用的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "血液隔离",
+      "D": "体液隔离",
+      "E": "保护性隔离"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "24",
+      "number": "34",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "造血干细胞移植高风险患者可采用保护性环境降低环境病原暴露。",
+      "transfer": "保护患者与阻断患者自身向外传播是两类目的，可以同时有不同要求。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "保护性环境的适用范围取决于移植类型和免疫状态，并非所有受者完全相同。"
+  },
+  {
+    "id": "b2-up-related-ipc-a-35",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "为防止被使用后的污染利器刺伤，处理用过的尖锐物品和设备，错误的做法是",
+    "options": {
+      "A": "不可用手去除针头",
+      "B": "使用其他技术或机械设备去除针头",
+      "C": "注射后针头必须复帽，以免造成刺伤",
+      "D": "用后的针头不可重复使用",
+      "E": "针头和尖锐物品应弃于耐刺的硬壳防水容器内"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/上册.pdf",
+      "pages": "24",
+      "number": "35",
+      "answerPage": "26"
+    },
+    "analysis": {
+      "reason": "双手回套针帽易导致针刺伤，使用后应尽快放入合规锐器盒。",
+      "transfer": "优先采用安全器械和近点处置，出现暴露后立即清洗、报告并评估。"
+    },
+    "topic": "occupational-exposure"
+  }
+]

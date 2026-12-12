@@ -1,0 +1,441 @@
+[
+  {
+    "id": "b2-practice-community-a-27",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "为了预防高血压，社区护士帮助社区人群建立健康生活方式。下列措施中不正确的是",
+    "options": {
+      "A": "控制食盐的摄入量",
+      "B": "加强体育锻炼，控制体重",
+      "C": "避免进食含钙高的食品",
+      "D": "戒烟、限酒",
+      "E": "减少膳食脂肪的摄入量，适当补充蛋白质"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "27",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "控制盐摄入、规律运动、适宜体重和戒烟有利于降低高血压风险。无需普遍避免含钙食物。",
+      "transfer": "把饮食干预落实为减少高钠加工食物、增加合理食物种类，同时结合共病调整。"
+    },
+    "topic": "circulation"
+  },
+  {
+    "id": "b2-practice-community-a-28",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于社区人群预防冠心病一级预防的是",
+    "options": {
+      "A": "康复护理",
+      "B": "病情急变的抢救",
+      "C": "建立健康生活方式",
+      "D": "社区人群的监测和发病筛选",
+      "E": "并发症的预防和治疗"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "28",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "一级预防面向未发病人群，建立健康行为、减少暴露。筛查、治疗和康复对应其他阶段。",
+      "transfer": "看到社区对象时先问是否已发病，再决定是降低风险、早期发现，还是减少并发症。"
+    },
+    "topic": "coronary"
+  },
+  {
+    "id": "b2-practice-community-a-29",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "有关心绞痛临床症状的叙述，正确的是",
+    "options": {
+      "A": "发作表现为持续时间较长的胸痛",
+      "B": "多为压榨性、闷胀性或窒息性疼痛",
+      "C": "常放射到右肩部和剑突下",
+      "D": "舌下含服硝酸甘油不能缓解",
+      "E": "发作时休息不能缓解"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "29",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "心绞痛常为胸骨后压榨、闷胀或紧缩感，可向肩臂、颈、下颌放射。稳定型发作常与劳力有关。",
+      "transfer": "新发、渐重、休息时发生或持续不缓解的胸部不适，应尽快按急症评估。"
+    },
+    "topic": "coronary"
+  },
+  {
+    "id": "b2-practice-community-a-30",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，61岁。既往高血压病史10余年。 晨起发现右侧肢体无力，伴有言语不清，且无力症状逐渐加重，无意识障碍。考虑该患者的诊断为",
+    "options": {
+      "A": "短暂性脑缺血发作",
+      "B": "急性脑出血",
+      "C": "脑血栓形成",
+      "D": "癫痫发作",
+      "E": "蛛网膜下腔出血"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "30",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "局灶性无力和言语不清符合卒中。进行性加重与既往高血压病史并不足以确定病型。",
+      "transfer": "记录最后正常时间，尽快完成卒中急诊评估及影像。不能以意识清楚排除出血。"
+    },
+    "topic": "stroke-care",
+    "uncertainty": "症状支持急性卒中，但单凭病史不能判定脑梗死或脑出血。"
+  },
+  {
+    "id": "b2-practice-community-a-31",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列关于脑出血的描述，正确的是",
+    "options": {
+      "A": "是急性脑血管病中发病率最高的",
+      "B": "最常见的病因为脑动脉粥样硬化",
+      "C": "以丘脑出血最为常见",
+      "D": "常于安静或休息状态下发病",
+      "E": "头颅MRI是确诊脑出血的首选检查方法"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "31",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "自发性脑出血与高血压相关，基底节是常见部位之一。急诊通常先无对比头 CT，也可用合适的快速 MRI。",
+      "transfer": "对突发神经功能缺损，先用快速影像区分出血与缺血，再选择针对性处置。"
+    },
+    "topic": "stroke-care",
+    "uncertainty": "缺血性卒中通常更常见，A 与流行病学不符，本题选项无明确正确项。"
+  },
+  {
+    "id": "b2-practice-community-a-32",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，23岁。患1型糖尿病2年，居家注射速效胰岛素治疗。患者一旦出现极度饥饿、软弱、手抖、出汗、头晕等。下列最合适的处理方法是",
+    "options": {
+      "A": "让患者卧床休息至症状消失",
+      "B": "让患者平卧并协助活动四肢",
+      "C": "立即打电话询问社区医生",
+      "D": "立即送至附近医院",
+      "E": "立即给一些口服糖块"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "32",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "速效胰岛素后出现饥饿、手抖和出汗提示低血糖。可立即测血糖，及时给予可吸收糖并复测。",
+      "transfer": "意识受损时避免经口喂食，按预案使用胰高血糖素和急救服务。恢复后寻找漏餐、用药或活动诱因。"
+    },
+    "topic": "diabetes",
+    "uncertainty": "经口补糖只适用于清醒且能安全吞咽者。"
+  },
+  {
+    "id": "b2-practice-community-a-33",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "糖尿病患者最易合并的感染是",
+    "options": {
+      "A": "肺结核",
+      "B": "胆道感染",
+      "C": "皮肤化脓性感染",
+      "D": "膀胱炎",
+      "E": "肾盂肾炎"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "33",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "高血糖、血供及免疫功能受损会增加皮肤软组织感染风险。尿路等部位同样需评估。",
+      "transfer": "皮肤破损或糖尿病足要查看感染、缺血和周围神经病变，按严重程度转诊。"
+    },
+    "topic": "diabetes",
+    "uncertainty": "最常见感染类型随人群、病程和观察场景而异。"
+  },
+  {
+    "id": "b2-practice-community-a-34",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，75岁。慢性阻塞性肺疾病病史20 余年。平素体弱，3天前受凉后再次出现咳嗽、咳白色黏液痰，痰量多，伴气急。此时患者应避免使用",
+    "options": {
+      "A": "溴己新",
+      "B": "氨茶碱",
+      "C": "可待因",
+      "D": "盐酸氨溴索",
+      "E": "沙丁胺醇气雾剂"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54",
+      "number": "34",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "可待因抑制咳嗽和呼吸，痰多且排痰能力弱时有痰潴留与通气进一步受损风险。",
+      "transfer": "先区分干咳和痰潴留。慢阻肺患者气急或痰性状变化时评估是否急性加重。"
+    },
+    "topic": "ventilation"
+  },
+  {
+    "id": "b2-practice-community-a-35",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列属于胃溃疡上腹痛的特点是",
+    "options": {
+      "A": "进食一疼痛一缓解",
+      "B": "进食一缓解—疼痛",
+      "C": "疼痛—进食—缓解",
+      "D": "疼痛—进食—疼痛",
+      "E": "缓解一疼痛一进食"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "54–55",
+      "number": "35",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "胃溃疡可呈进食后出现上腹痛、随后缓解的节律，十二指肠溃疡可在空腹或夜间痛。",
+      "transfer": "疼痛规律用于识别线索，确诊仍靠合适检查。黑便、呕血或突发剧痛需急评。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-practice-community-a-36",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者男，48岁。患有消化性溃疡，社区护士为其进行健康指导。描述正确的是",
+    "options": {
+      "A": "少量吸烟对消化性溃疡无影响",
+      "B": "少量喝酒可促进溃疡愈合",
+      "C": "饮用浓茶、浓咖啡可增加食欲",
+      "D": "可根据喜好安排饮食",
+      "E": "去除紧张、焦虑等精神情绪"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "55",
+      "number": "36",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "减少紧张和焦虑有助于改善症状和维持治疗依从性。吸烟和饮酒可能妨碍恢复。",
+      "transfer": "健康指导同时覆盖幽门螺杆菌管理、用药核对和出血警示，饮食按症状和耐受调整。"
+    },
+    "topic": "digestive"
+  },
+  {
+    "id": "b2-practice-community-a-37",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "属于右侧大脑卒中特有健康问题的是",
+    "options": {
+      "A": "不能画图、穿衣服",
+      "B": "听讲、说话能力下降",
+      "C": "睡眠障碍",
+      "D": "间歇性忧伤",
+      "E": "排泄障碍"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "55",
+      "number": "37",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "右半球病变常影响空间注意和构图，可出现左侧忽略和穿衣、绘图困难。语言障碍更常见于优势半球病变。",
+      "transfer": "为忽略患者做床旁视觉扫描和活动评估。康复训练同时防止忽略侧撞伤和跌倒。"
+    },
+    "topic": "stroke-care"
+  },
+  {
+    "id": "b2-practice-community-a-38",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于三级预防，正确的是",
+    "options": {
+      "A": "一级预防主要对象是患者群",
+      "B": "三级预防主要对象是正常人群",
+      "C": "三级预防主要是“早发现、早诊断、早治疗”",
+      "D": "二级预防主要是对症治疗",
+      "E": "二级预防是发病期所进行的阻止病程进展、防止蔓延或减缓发展的主要措施"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "55",
+      "number": "38",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "二级预防着重早发现、早诊断和早治疗，减少进一步发展。一级在病前减风险，三级在患病后减少残疾。",
+      "transfer": "同一慢病中，健康教育、筛查和康复可各属不同级别，关键看介入时点及目的。"
+    },
+    "topic": "community-care"
+  },
+  {
+    "id": "b2-practice-community-a-39",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "第一次提出应防止精神病患者伤人、自伤， 采用看护式护理的先驱者是",
+    "options": {
+      "A": "南丁格尔",
+      "B": "琳达·理查兹",
+      "C": "克雷不林",
+      "D": "希波克拉底",
+      "E": "南希·布鲁诺"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "55",
+      "number": "39",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "教材将对患者的保护性观察与早期护理实践关联。现代安全照护重在评估、沟通和最小限制。",
+      "transfer": "精神危机先判断自伤和他伤风险，优先去激化、陪伴及团队支援。"
+    },
+    "topic": "community-mental",
+    "uncertainty": "“第一次提出”在本题未给出明确史料，人物归属按参考答案。"
+  },
+  {
+    "id": "b2-practice-community-a-40",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "对自杀自伤患者行约束带进行保护性约束时，一般一次约束持续时间宜为",
+    "options": {
+      "A": "10～20分钟",
+      "B": "20～30分钟",
+      "C": "30～60分钟",
+      "D": "1～2小时",
+      "E": "2～4小时"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "55",
+      "number": "40",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "保护性约束只在紧迫安全风险且更少限制的方法不够时，由有权限团队按规范实施。",
+      "transfer": "监测气道、呼吸、循环、体位及末梢状态，风险缓解即按流程解除并记录。"
+    },
+    "topic": "community-mental",
+    "uncertainty": "30～60 分钟是旧题时间，约束应尽量缩短并持续复评。"
+  },
+  {
+    "id": "b2-practice-community-a-41",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者表现为对外界刺激缺乏相应情感反应，对自己的遭遇漠不关心，整日呆坐，该症状为",
+    "options": {
+      "A": "昏迷",
+      "B": "痴呆",
+      "C": "木僵",
+      "D": "情感淡漠",
+      "E": "情感低落"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "55",
+      "number": "41",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "情感淡漠表现为对环境和个人处境缺乏相应情感反应。情绪低落更常伴持续悲伤、无望等主观体验。",
+      "transfer": "从主观心境、表情活动与对刺激反应三方面观察，结合意识和认知状态鉴别。"
+    },
+    "topic": "community-mental"
+  },
+  {
+    "id": "b2-practice-community-a-42",
+    "book": "专业实践能力",
+    "chapter": "社区护理学",
+    "type": "A1/A2 型题",
+    "stem": "向患者表明理解他所叙述的感觉，属于与精神疾病患者沟通技巧中的",
+    "options": {
+      "A": "接受",
+      "B": "肯定",
+      "C": "澄清",
+      "D": "重构",
+      "E": "代述"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库2/下册.pdf",
+      "pages": "55",
+      "number": "42",
+      "answerPage": "62"
+    },
+    "analysis": {
+      "reason": "不带评价地确认患者表达的感受，有助于形成安全的沟通关系。题库将表明理解归为肯定。",
+      "transfer": "用自己的话确认理解，如“你刚才听到这件事时很不安”，再询问是否准确。"
+    },
+    "topic": "health-communication",
+    "uncertainty": "不同护理教材对“肯定”和“接受”的术语界线有差异。"
+  }
+]

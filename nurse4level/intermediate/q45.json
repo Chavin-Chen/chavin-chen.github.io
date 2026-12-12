@@ -1,0 +1,444 @@
+[
+  {
+    "id": "b1-related-ipc-a-46",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "手术前准备时用20000mg/L葡萄糖酸氯己定溶液擦拭洗净全身皮肤的手术对象是",
+    "options": {
+      "A": "老年患者",
+      "B": "婴幼儿患者",
+      "C": "昏迷患者",
+      "D": "器官移植手术患者",
+      "E": "真菌感染患者"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "46"
+    },
+    "analysis": {
+      "reason": "高感染风险手术可采用符合手术部位、皮肤状态和医嘱要求的准备方案。全身清洁和切口皮肤消毒分别核对。",
+      "transfer": "注意过敏史、黏膜或皮肤破损和制剂使用限制，不能从某题推到所有移植患者。"
+    },
+    "topic": "ipc-hand-skin",
+    "uncertainty": "器官移植术前皮肤准备需个体化，不能套用固定全身制剂浓度。"
+  },
+  {
+    "id": "b1-related-ipc-a-47",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "用于新生儿脐带消毒的碘伏，有效碘含量是",
+    "options": {
+      "A": "500mg/L",
+      "B": "1000mg/L",
+      "C": "2 000mg/L",
+      "D": "2500mg/L",
+      "E": "5 000mg/L"
+    },
+    "answer": "",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "47"
+    },
+    "analysis": {
+      "reason": "该数值是传统产品应用题。常规新生儿脐带护理强调清洁、干燥并观察感染征象，特殊人群是否使用特定制剂另作评估。",
+      "transfer": "留意脐周红肿、脓液或伴全身异常。新生儿不能直接套用成人皮肤用消毒剂。"
+    },
+    "topic": "ipc-hand-skin",
+    "uncertainty": "脐带不应一律用该浓度碘伏，处理须按新生儿环境与规范。"
+  },
+  {
+    "id": "b1-related-ipc-a-48",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "常用于口腔和咽部含漱的消毒液是",
+    "options": {
+      "A": "有效碘200mg/L的碘伏液",
+      "B": "3%过氧化氢液",
+      "C": "75%乙醇溶液",
+      "D": "0.1%氯己定溶液",
+      "E": "0.3%硼酸溶液"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "48"
+    },
+    "analysis": {
+      "reason": "过氧化氢曾用于部分口腔处理。常规口腔清洁或特定黏膜消毒要根据患者状态选择合适制剂，评估刺激与误吸。",
+      "transfer": "区分日常口腔卫生、治疗和围操作消毒。不能把皮肤或器械用产品直接用于黏膜。"
+    },
+    "topic": "ipc-hand-skin",
+    "uncertainty": "3%过氧化氢不作为通用含漱方案，黏膜用途须核对产品和适应证。"
+  },
+  {
+    "id": "b1-related-ipc-a-49",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列空气中细菌菌落总数≤5CFU/（30min· 直径9cm平皿）的是",
+    "options": {
+      "A": "重症监护病房",
+      "B": "妇产科检查室",
+      "C": "层流洁净病房",
+      "D": "医院职工餐厅",
+      "E": "传染病房"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "49"
+    },
+    "analysis": {
+      "reason": "题目按旧式环境类别和沉降采样单位区分层流洁净病房与普通病区。",
+      "transfer": "比较指标必须同时核对环境类别、平皿面积、采样时间、状态和计量方法。"
+    },
+    "topic": "ipc-reprocessing",
+    "uncertainty": "洁净场所的限值还取决于洁净级别和适用标准。"
+  },
+  {
+    "id": "b1-related-ipc-a-50",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "下列空气中细菌菌落总数≤4CFU/（15min 直径9cm平皿）的是",
+    "options": {
+      "A": "重症监护病房",
+      "B": "妇产科检查室",
+      "C": "层流洁净病房",
+      "D": "消毒供应中心",
+      "E": "传染病房"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "50"
+    },
+    "analysis": {
+      "reason": "按题设环境类别的沉降采样口径，在给定选项中 ICU 最符合该指标。",
+      "transfer": "注意分钟数与场所类别共同构成判定条件，不能跳过采样口径比较菌落数。"
+    },
+    "topic": "ipc-reprocessing"
+  },
+  {
+    "id": "b1-related-ipc-a-51",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "注射室空气中的细菌菌落总数是",
+    "options": {
+      "A": "空气中细菌菌落总数≤10CFU/（30min 直径9cm平皿）",
+      "B": "空气中细菌菌落总数≤5CFU/（30min· 直径9cm平皿）",
+      "C": "空气中细菌菌落总数≤4CFU/（15min· 直径9cm平皿）",
+      "D": "空气中细菌菌落总数≤4CFU/(5min·直径9cm平皿）",
+      "E": "空气中细菌菌落总数≤4CFU/（15min 直径9cm平皿）"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "51"
+    },
+    "analysis": {
+      "reason": "注射室归相应普通诊疗环境，参考答案采用规定平皿和较短暴露时间的沉降监测。",
+      "transfer": "同一菌落数在不同采样时间下意义不同，先看适用标准而非只比数字。"
+    },
+    "topic": "ipc-reprocessing",
+    "uncertainty": "标准值依场所和采样条件，题目含两个近似重复选项。"
+  },
+  {
+    "id": "b1-related-ipc-a-52",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "适用于有人状态下的室内空气消毒的是",
+    "options": {
+      "A": "紫外线灯照射消毒",
+      "B": "臭氧熏蒸消毒",
+      "C": "过氧化氢超低容量喷雾法消毒",
+      "D": "静电吸附式空气消毒器",
+      "E": "过氧乙酸超低容量喷雾法消毒"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "52"
+    },
+    "analysis": {
+      "reason": "能在有人状态使用的是为该场景验证的设备。题设静电吸附式设备属于此类候选。",
+      "transfer": "有人与无人消毒的边界看设备原理、批准用途和使用限制。直射灯管、臭氧或化学喷雾不能直接套给有人场景。"
+    },
+    "topic": "ipc-reprocessing"
+  },
+  {
+    "id": "b1-related-ipc-a-53",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "有关医院环境的清洁与消毒，错误的是",
+    "options": {
+      "A": "一般环境以清洁为主，如有血渍、体液、 粪便等物污染可加用消毒方法",
+      "B": "患者房间家具清洁做到一人一桌一巾",
+      "C": "清扫患者房间应先感染患者房间，后一般患者房间",
+      "D": "采用湿布拖把清洁，避免灰尘飞扬",
+      "E": "清扫和拖地时使用的水和拖把应注意更换和清洗"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "53"
+    },
+    "analysis": {
+      "reason": "清洁应从较清洁区域到污染较重区域，减少将污染带入普通患者环境。",
+      "transfer": "高频接触表面和明显体液污染需重点处理，物品分区使用以避免交叉污染。"
+    },
+    "topic": "ipc-reprocessing"
+  },
+  {
+    "id": "b1-related-ipc-a-54",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "采用超低容量喷雾法进行室内空气消毒时，可采用的化学消毒剂为",
+    "options": {
+      "A": "1%过氧乙酸溶液",
+      "B": "3%过氧化氢",
+      "C": "臭氧",
+      "D": "200mg/L二氧化氯",
+      "E": "2%戊二醛溶液"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "54"
+    },
+    "analysis": {
+      "reason": "题目给的是传统无人环境消毒的制剂辨认。现代应先判断是否真的需要该类流程并按机构验证方案执行。",
+      "transfer": "常规环境清洁、通风和特定终末处理是不同任务。不能把表面药液直接代入空气喷雾。"
+    },
+    "topic": "ipc-reprocessing",
+    "uncertainty": "空气化学喷雾不应常规使用，所列制剂必须按批准场景及安全要求操作。"
+  },
+  {
+    "id": "b1-related-ipc-a-55",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于接触隔离的疾病是",
+    "options": {
+      "A": "破伤风",
+      "B": "感染性腹泻",
+      "C": "皮肤白喉",
+      "D": "新生儿带状疱疹",
+      "E": "多重耐药的金黄色葡萄球菌感染"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "55"
+    },
+    "analysis": {
+      "reason": "参考分组沿用历史隔离类别。现代按实际传播途径、分泌物控制情况和患者场景追加防护。",
+      "transfer": "肠道传播常依接触污染物发生，手卫生、环境管理、厕所和器械安排同样重要。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "旧题把消化道隔离单列，现某些感染性腹泻需接触预防，而破伤风通常不在人际间传播。"
+  },
+  {
+    "id": "b1-related-ipc-a-56",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "隔离室适用于",
+    "options": {
+      "A": "使用广谱抗生素的患者",
+      "B": "个人卫生状态差的患者",
+      "C": "高度水肿的患者",
+      "D": "Ⅲ度营养不良的患者",
+      "E": "婴幼儿和老年人"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "56"
+    },
+    "analysis": {
+      "reason": "旧题以患者能否控制分泌物和遵守预防措施考虑房间安排。现代单间或同类安置还需看传染性、途径和病区风险。",
+      "transfer": "隔离按照风险和照护需求决定，保障患者隐私、必要照护与解释。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "个人卫生状况本身不是隔离指征，应评估传播风险和患者需要。"
+  },
+  {
+    "id": "b1-related-ipc-a-57",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "不属于消化道隔离的是",
+    "options": {
+      "A": "霍乱",
+      "B": "伤寒",
+      "C": "甲型肝炎",
+      "D": "脊髓灰质炎",
+      "E": "麻疹"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "57"
+    },
+    "analysis": {
+      "reason": "麻疹以空气传播为主，不应按消化道传播管理；其余选项含典型粪口传播疾病。",
+      "transfer": "按病原和具体场景选择额外防护。重视空气传播的环境和个人防护要求。"
+    },
+    "topic": "ipc-isolation"
+  },
+  {
+    "id": "b1-related-ipc-a-58",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "禽流感采取的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "呼吸道隔离",
+      "D": "血液、体液隔离",
+      "E": "消化道隔离"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "58"
+    },
+    "analysis": {
+      "reason": "疑似人感染高致病性禽流感应尽快识别、报告并依据现行指南安排隔离。必要时加强呼吸防护。",
+      "transfer": "考虑接触、飞沫或空气暴露以及产生气溶胶的操作，不能只记一种固定标签。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "“严密隔离”是旧分类，新型禽流感需按病原及操作风险采用现行组合防护。"
+  },
+  {
+    "id": "b1-related-ipc-a-59",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "脊髓灰质炎采取的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "呼吸道隔离",
+      "D": "血液、体液隔离",
+      "E": "消化道隔离"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "59"
+    },
+    "analysis": {
+      "reason": "脊髓灰质炎主要经粪口传播，参考分类为消化道隔离。现代在医疗场所按指南实施相应接触防护。",
+      "transfer": "从排泄物、手和环境污染链设计预防，同时核对免疫情况和报告要求。"
+    },
+    "topic": "ipc-isolation"
+  },
+  {
+    "id": "b1-related-ipc-a-60",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "钩端螺旋体病采取的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "呼吸道隔离",
+      "D": "血液、体液隔离",
+      "E": "消化道隔离"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "60"
+    },
+    "analysis": {
+      "reason": "选项 D 是旧分类，现代应根据实际暴露场景和机构程序选择标准及必要的防护。",
+      "transfer": "重点排查动物、污染水及黏膜或破损皮肤暴露，不能把它理解为以普通血液传播为主。"
+    },
+    "topic": "ipc-isolation",
+    "uncertainty": "钩端螺旋体病主要经污染水土或动物尿液暴露，人际传播少见。"
+  },
+  {
+    "id": "b1-related-ipc-a-61",
+    "book": "相关专业知识",
+    "chapter": "医院感染护理学",
+    "type": "A1/A2 型题",
+    "stem": "流行性脑脊髓膜炎采取的隔离是",
+    "options": {
+      "A": "严密隔离",
+      "B": "接触隔离",
+      "C": "呼吸道隔离",
+      "D": "血液、体液隔离",
+      "E": "消化道隔离"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_相关专业知识.pdf",
+      "pages": "20",
+      "answerPage": "20",
+      "number": "61"
+    },
+    "analysis": {
+      "reason": "脑膜炎球菌可经飞沫和近距离接触传播，临床应按现行规范使用飞沫预防等措施。",
+      "transfer": "不同“呼吸道传播”病原对防护要求不同。脑膜炎球菌与麻疹不能直接套用相同隔离类别。"
+    },
+    "topic": "ipc-isolation"
+  }
+]

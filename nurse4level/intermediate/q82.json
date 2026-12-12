@@ -1,0 +1,442 @@
+[
+  {
+    "id": "b1-professional-surg-a-40",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "张力性气胸最确切的诊断依据是",
+    "options": {
+      "A": "患者极度呼吸困难",
+      "B": "胸腔穿刺抽出高压气体",
+      "C": "伤侧叩诊鼓音",
+      "D": "伤侧听诊呼吸音消失",
+      "E": "患者气管向健侧偏移"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "40"
+    },
+    "analysis": {
+      "reason": "胸膜腔高压可使通气和循环迅速恶化。抽出高压气体符合题设机制，但紧急决策主要依据临床与循环状态。",
+      "transfer": "看突发呼吸困难、单侧呼吸音显著减弱与灌注不良，不能只等出现气管偏移等较晚体征。"
+    },
+    "topic": "thoracic-surgery",
+    "uncertainty": "高度疑似张力性气胸且不稳定时应紧急处理，不能等待诊断性穿刺确认。"
+  },
+  {
+    "id": "b1-professional-surg-a-41",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "关于急性脓胸的X线显示，正确的是",
+    "options": {
+      "A": "少量积液显示肋膈角变锐",
+      "B": "中等量以上积液显示内低外高的弧形致密影",
+      "C": "大量积液患侧呈大片疏松阴影",
+      "D": "伴有支气管瘘、食管瘘，必出现气液平面",
+      "E": "局限性脓胸于相应部位呈大片弥漫性阴影"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "41"
+    },
+    "analysis": {
+      "reason": "直立胸片上的游离胸腔液体可形成外侧高、内侧低的弧形致密影。脓胸包裹或体位改变时影像可不同。",
+      "transfer": "超声或 CT 有助辨认分隔和定位。仅凭液体形态不能定性为脓液。"
+    },
+    "topic": "thoracic-surgery"
+  },
+  {
+    "id": "b1-professional-surg-a-42",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "有关急性脓胸的治疗方法，不恰当的是",
+    "options": {
+      "A": "开放引流",
+      "B": "全身支持疗法",
+      "C": "选用有效抗生素",
+      "D": "胸腔穿刺抽脓液",
+      "E": "闭式胸腔引流术"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "42"
+    },
+    "analysis": {
+      "reason": "急性脓胸一般按病情抗菌和引流，确需置管时多实施闭式引流。开放引流是部分复杂或难治病例的选择。",
+      "transfer": "区分诊断性抽液和持续引流，复查临床反应与积液是否分隔，必要时升级治疗。"
+    },
+    "topic": "thoracic-surgery"
+  },
+  {
+    "id": "b1-professional-surg-a-43",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "对于开放性肺结核患者隔离措施，正确的是",
+    "options": {
+      "A": "接触患者前后可以不洗手",
+      "B": "嘱患者咳嗽或打喷嚏时，以卫生纸掩住口鼻",
+      "C": "接触传染期患者，可以不戴口罩",
+      "D": "患者的痰液收集在广口瓶中，然后倒入污物桶",
+      "E": "探视者可以近距离与患者交谈"
+    },
+    "answer": "B",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "18",
+      "answerPage": "18",
+      "number": "43"
+    },
+    "analysis": {
+      "reason": "咳嗽礼仪有助控制呼吸道分泌物扩散，疑似或确诊传染性肺结核还应实行空气传播防护。",
+      "transfer": "对照患者端源头控制、医护呼吸防护和通风；手卫生不能省略。"
+    },
+    "topic": "tuberculosis"
+  },
+  {
+    "id": "b1-professional-surg-a-44",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "各型肺癌中预后最差的是",
+    "options": {
+      "A": "小细胞肺癌",
+      "B": "鳞癌",
+      "C": "腺癌",
+      "D": "大细胞癌",
+      "E": "鳞癌和腺癌"
+    },
+    "answer": "",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "18–19",
+      "answerPage": "19",
+      "number": "44"
+    },
+    "analysis": {
+      "reason": "小细胞肺癌通常进展较快、较早发生转移。题中对照不同病理类型的经典生物学特点。",
+      "transfer": "实际分层要看疾病范围、病理和个体复发风险。早期识别及治疗方案可改变结局。"
+    },
+    "topic": "thoracic-surgery",
+    "uncertainty": "肺癌预后受分期、分子亚型及治疗反应影响，不能仅凭组织类型预测。"
+  },
+  {
+    "id": "b1-professional-surg-a-45",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "食管癌患者手术前胃肠道准备正确的是",
+    "options": {
+      "A": "术前3日遵医嘱给予患者分次口服抗生素溶液",
+      "B": "术前3日改半流质饮食",
+      "C": "术前12小时禁食",
+      "D": "对进食后反流者，术前1日晚遵医嘱予以生理盐水100ml加抗生素经鼻胃管冲洗食管及胃",
+      "E": "手术日晨常规置胃管，要将胃管置于胃中"
+    },
+    "answer": "",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "45"
+    },
+    "analysis": {
+      "reason": "病例若有反流与食物潴留，要特别评估误吸和营养风险。是否禁食、置管或做其他准备由手术和麻醉团队决定。",
+      "transfer": "区分一般术前禁食和有胃排空或食管梗阻风险的个体化方案，勿自行套用冲洗操作。"
+    },
+    "topic": "thoracic-surgery",
+    "uncertainty": "固定的术前抗生素冲洗流程并非常规，食管手术准备需按误吸风险和术式决定。"
+  },
+  {
+    "id": "b1-professional-surg-a-46",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "以下心脏疾病出现周围血管征的是",
+    "options": {
+      "A": "二尖瓣狭窄",
+      "B": "二尖瓣关闭不全",
+      "C": "主动脉瓣狭窄",
+      "D": "主动脉瓣关闭不全",
+      "E": "冠心病"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "46"
+    },
+    "analysis": {
+      "reason": "主动脉关闭不全时舒张期血液返流，可使脉压增宽，并出现水冲脉等周围血管体征。",
+      "transfer": "体征提示反流的血流动力学改变，超声评估瓣膜形态、反流程度及心室负荷。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b1-professional-surg-a-47",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "属于左向右分流型先天性心脏病的是",
+    "options": {
+      "A": "大动脉转位",
+      "B": "主动脉缩窄",
+      "C": "动脉导管未闭",
+      "D": "法洛四联症",
+      "E": "肺动脉狭窄"
+    },
+    "answer": "C",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "47"
+    },
+    "analysis": {
+      "reason": "出生后若主动脉压力高于肺动脉，未闭动脉导管可使血从体循环分流到肺循环。",
+      "transfer": "分流方向取决于压力差。病程进展至严重肺血管病变时，方向可能改变。"
+    },
+    "topic": "heart-valves"
+  },
+  {
+    "id": "b1-professional-surg-a-48",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "库欣（Cushing）反应的表现为",
+    "options": {
+      "A": "血压升高，脉搏慢，呼吸慢",
+      "B": "颅内压升高，脉搏慢，心率慢",
+      "C": "体温升高，脉搏慢，呼吸慢",
+      "D": "血压升高，反应慢，呼吸慢",
+      "E": "体温升高，反应慢，呼吸慢"
+    },
+    "answer": "A",
+    "original_answer": "A",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "48"
+    },
+    "analysis": {
+      "reason": "严重颅内压增高可引起血压升高、心动过缓及异常呼吸，称为 Cushing 反应。",
+      "transfer": "这常是晚期危险信号，不能等三项齐全再评估。及早观察意识、瞳孔和其他神经变化。"
+    },
+    "topic": "neuro-surgery"
+  },
+  {
+    "id": "b1-professional-surg-a-49",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "枕骨大孔疝与小脑幕切迹疝临床表现的主要区别是",
+    "options": {
+      "A": "意识障碍",
+      "B": "瞳孔散大",
+      "C": "呼吸骤停",
+      "D": "锥体束征阳性",
+      "E": "恶心、呕吐"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "49"
+    },
+    "analysis": {
+      "reason": "小脑扁桃体经枕骨大孔下移时可直接累及呼吸循环中枢。小脑幕切迹疝相对更典型的是瞳孔改变及偏瘫等线索。",
+      "transfer": "结合出现的先后、神经查体和影像定位，任一类型的意识或呼吸恶化都需快速处理。"
+    },
+    "topic": "neuro-surgery",
+    "uncertainty": "两种脑疝均可在严重时发生呼吸骤停，关键区别是枕骨大孔疝可早期压迫延髓。"
+  },
+  {
+    "id": "b1-professional-surg-a-50",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "判断颅脑损伤患者有无颅底骨折，最有价值的临床表现是",
+    "options": {
+      "A": "眼睑淤血",
+      "B": "球结膜下出血",
+      "C": "呕吐",
+      "D": "脑脊液漏",
+      "E": "严重头痛"
+    },
+    "answer": "D",
+    "original_answer": "D",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "50"
+    },
+    "analysis": {
+      "reason": "颅底骨折合并硬膜撕裂可出现脑脊液鼻漏或耳漏，较常见的头痛、呕吐更有定位价值。",
+      "transfer": "眶周瘀斑、耳后瘀斑、鼓室积血与清亮漏液均需警惕，诊断还要结合影像。"
+    },
+    "topic": "neuro-surgery"
+  },
+  {
+    "id": "b1-professional-surg-a-51",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "硬脑膜外血肿典型的意识障碍表现为",
+    "options": {
+      "A": "伤后昏迷进行性加重",
+      "B": "伤后无原发性昏迷",
+      "C": "伤后清醒，血肿形成后出现继发性昏迷",
+      "D": "伤后清醒一昏迷一再清醒",
+      "E": "伤后昏迷一清醒一再昏迷"
+    },
+    "answer": "E",
+    "original_answer": "E",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "19",
+      "answerPage": "19",
+      "number": "51"
+    },
+    "analysis": {
+      "reason": "硬膜外血肿的经典变化是原发意识障碍后短暂清醒，再因血肿扩大和颅压增高而恶化。",
+      "transfer": "清醒间期只见于部分患者。应根据受伤机制、意识趋势及影像评估，避免等待经典表现。"
+    },
+    "topic": "neuro-surgery"
+  },
+  {
+    "id": "b1-professional-surg-a-52",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "颅内动静脉畸形最常见的首发症状是",
+    "options": {
+      "A": "癫痫",
+      "B": "意识障碍、头痛、呕吐",
+      "C": "运动障碍",
+      "D": "语言障碍",
+      "E": "感觉障碍"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "20",
+      "answerPage": "20",
+      "number": "52"
+    },
+    "analysis": {
+      "reason": "脑动静脉畸形首次被发现可因颅内出血，表现为突发头痛、呕吐和意识障碍。",
+      "transfer": "对非出血起病还要留意癫痫和局灶神经改变，影像用于明确畸形及评估风险。"
+    },
+    "topic": "neuro-surgery",
+    "uncertainty": "首发表现随部位和人群而异；B 是出血后的症状组合，部分患者以癫痫首发。"
+  },
+  {
+    "id": "b1-professional-surg-a-53",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "患者女，35岁。一年来体重进行性增加， 呈向心性肥胖，血皮质醇增高，垂体磁共振显像有微腺瘤，首选的治疗方法是",
+    "options": {
+      "A": "垂体放射治疗",
+      "B": "经蝶窦切除垂体微腺瘤",
+      "C": "肾上腺切除",
+      "D": "影响神经递质药物治疗",
+      "E": "肾上腺皮质激素合成阻滞药物治疗"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "20",
+      "answerPage": "20",
+      "number": "53"
+    },
+    "analysis": {
+      "reason": "确诊垂体来源的库欣病且手术适宜时，经蝶手术通常为一线治疗。",
+      "transfer": "将高皮质醇确认、ACTH 依赖性判断和来源定位分开。垂体偶发瘤不能自动当作病因。"
+    },
+    "topic": "endocrine-surgery",
+    "uncertainty": "需先证实垂体 ACTH 来源，微腺瘤影像和皮质醇升高不能独立确诊。"
+  },
+  {
+    "id": "b1-professional-surg-a-54",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "皮牵引的重量一般不超过",
+    "options": {
+      "A": "2～3kg",
+      "B": "4～5kg",
+      "C": "6～7kg",
+      "D": "8～9kg",
+      "E": "10～11kg"
+    },
+    "answer": "",
+    "original_answer": "B",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "20",
+      "answerPage": "20",
+      "number": "54"
+    },
+    "analysis": {
+      "reason": "皮牵引经皮肤传力，通常负荷较小，需观察压迫、皮损及神经血管情况。",
+      "transfer": "区别皮牵引与骨牵引，固定过程中持续查皮肤、感觉、循环和牵引是否有效。"
+    },
+    "topic": "orthopedic-surgery",
+    "uncertainty": "皮牵引负荷按装置、损伤、患者及专科医嘱确定，不宜套用单一上限。"
+  },
+  {
+    "id": "b1-professional-surg-a-55",
+    "book": "专业知识",
+    "chapter": "外科护理学",
+    "type": "A1/A2 型题",
+    "stem": "Colles骨折患者行石膏固定时腕关节应处于",
+    "options": {
+      "A": "背伸位",
+      "B": "尺侧偏斜位",
+      "C": "屈腕尺偏位",
+      "D": "侧偏斜位",
+      "E": "背伸桡偏位"
+    },
+    "answer": "",
+    "original_answer": "C",
+    "source": {
+      "file": "题库1/中级_专业知识.pdf",
+      "pages": "20",
+      "answerPage": "20",
+      "number": "55"
+    },
+    "analysis": {
+      "reason": "题设为传统 Colles 骨折固定体位。现代处理重在维持合适复位并避免强制腕屈造成神经压迫等风险。",
+      "transfer": "比较移位方向、复位要求、固定后的末梢检查和复查影像，不自行调整石膏位置。"
+    },
+    "topic": "orthopedic-surgery",
+    "uncertainty": "固定位置取决于复位与稳定性，不宜把屈腕尺偏作为通用标准。"
+  }
+]
