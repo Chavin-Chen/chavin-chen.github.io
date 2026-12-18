@@ -16,6 +16,7 @@
 .handle{position:absolute;width:12px;height:12px;border-radius:2px;background:#fff;border:1.5px solid #4778e5;pointer-events:auto;transform:translate(-50%,-50%);touch-action:none}
 .handle[data-corner="nw"]{left:0;top:0;cursor:nwse-resize}.handle[data-corner="ne"]{left:100%;top:0;cursor:nesw-resize}.handle[data-corner="sw"]{left:0;top:100%;cursor:nesw-resize}.handle[data-corner="se"]{left:100%;top:100%;cursor:nwse-resize}
 #sizeHint{position:fixed;z-index:4;padding:5px 8px;border-radius:5px;background:#28313de8;color:white;font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap;pointer-events:none;box-shadow:0 2px 8px #25375022}
+.alignGuide{position:absolute;z-index:3;pointer-events:none;background:#df5295}.alignGuide[hidden]{display:none}
 #marquee{display:none;position:absolute;pointer-events:none;border:1px solid #4778e5;background:#4778e517;z-index:3}
 #empty{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;color:#8993a2}
 #empty .symbol{display:grid;place-items:center;margin:0 auto 18px;width:58px;height:48px;border:1.5px dashed #aeb8c7;border-radius:9px;font-size:26px;color:#a1adbd;pointer-events:auto;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
@@ -58,13 +59,15 @@
 </style>
 </head>
 <body>
-<main id="board" class="grid" aria-label="图片排版画布">
+<main id="board" aria-label="图片排版画布">
   <div id="world"></div>
   <div id="selection">
     <div class="handle" data-corner="nw"></div><div class="handle" data-corner="ne"></div>
     <div class="handle" data-corner="sw"></div><div class="handle" data-corner="se"></div>
   </div>
   <div id="marquee"></div>
+  <div id="guideX" class="alignGuide" hidden></div>
+  <div id="guideY" class="alignGuide" hidden></div>
   <div id="sizeHint" hidden></div>
   <div id="empty"><button id="emptyImport" class="symbol" type="button" aria-label="导入图片" title="导入图片 (⌘/Ctrl+O)">＋</button><strong>把图片拖到这里</strong>或从右下角导入多张图片</div>
 </main>
@@ -90,7 +93,7 @@
   <button id="redo" class="iconButton" title="重做 (⌘/Ctrl+Shift+Z)" aria-label="重做" disabled><svg class="uiIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 5 5-5 5m5-5H10a5 5 0 0 0 0 10h3"/></svg></button>
   <span class="sep"></span>
   <button id="toolToggle" class="iconButton" aria-label="标注工具" aria-expanded="false" title="标注工具"><svg class="uiIcon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="13" rx="2"/><path d="M9 7.5v-3h6v3M3.5 13h17M10 13v2.5h4V13"/></svg></button>
-  <button id="grid" class="active iconButton" aria-pressed="true" title="切换网格及吸附" aria-label="切换网格"><span class="iconGrid"></span></button>
+  <button id="grid" class="iconButton" aria-pressed="false" title="切换网格吸附／元素边缘吸附" aria-label="切换网格"><span class="iconGrid"></span></button>
   <span class="sep"></span>
   <div class="zoom">
     <button id="minus" aria-label="缩小画布" title="缩小画布">−</button>
@@ -117,10 +120,10 @@
 const $ = id => document.getElementById(id);
 const board = $('board'), world = $('world'), selection = $('selection'), marquee = $('marquee');
 const items = [], selected = new Set();
-const GRID = 16, MIN_ZOOM = .1, MAX_ZOOM = 10;
+const GRID = 16, ALIGN_PIXELS = 7, MIN_ZOOM = .1, MAX_ZOOM = 10;
 const ZOOM_STEPS = [10,15,20,25,33,40,50,60,70,80,90,100,110,120,125,150,175,200,250,300,400,500,600,800,1000];
 let zoom = 1, originX = innerWidth / 2, originY = innerHeight / 2;
-let grid = true, space = false, gesture = null, toastTimer, dragDepth = 0;
+let grid = false, space = false, gesture = null, toastTimer, dragDepth = 0;
 let tool='select', textEdit=null, exporting=false, nextGroupId=1;
 let pendingMove=null,moveFrame=0;
 const HISTORY_LIMIT=50;
@@ -596,6 +599,42 @@ function showSizeHint(e,w,h){
   hint.style.left=clamp(e.clientX+15,4,Math.max(4,innerWidth-hint.offsetWidth-4))+'px';
   hint.style.top=clamp(e.clientY+18,4,Math.max(4,innerHeight-hint.offsetHeight-4))+'px';
 }
+function alignmentTargets(){
+  return grid?[]:items.filter(item=>!selected.has(item));
+}
+function nearestAlignment(axis,edges,targets,tolerance){
+  const size=axis==='x'?'w':'h';
+  let best=null,distance=tolerance;
+  for(const target of targets){
+    for(const edge of [target[axis],target[axis]+target[size]]){
+      for(const moving of edges){
+        const delta=edge-moving,absolute=Math.abs(delta);
+        if(absolute<=distance&&(!best||absolute<distance)){
+          best={edge,delta,target};distance=absolute;
+        }
+      }
+    }
+  }
+  return best;
+}
+function showGuide(axis,match,moving){
+  const guide=$(axis==='x'?'guideX':'guideY');
+  guide.hidden=!match;
+  if(!match)return;
+  const vertical=axis==='x';
+  const other=vertical?'y':'x',size=vertical?'h':'w';
+  const crossOrigin=vertical?originY:originX,crossLimit=vertical?innerHeight:innerWidth;
+  const start=clamp(crossOrigin+Math.min(moving[other],match.target[other])*zoom-10,0,crossLimit);
+  const end=clamp(crossOrigin+Math.max(moving[other]+moving[size],match.target[other]+match.target[size])*zoom+10,0,crossLimit);
+  const position=(vertical?originX:originY)+match.edge*zoom;
+  Object.assign(guide.style,{
+    left:(vertical?position:start)+'px',top:(vertical?start:position)+'px',
+    width:(vertical?1:Math.max(0,end-start))+'px',height:(vertical?Math.max(0,end-start):1)+'px'
+  });
+}
+function hideGuides(){
+  $('guideX').hidden=$('guideY').hidden=true;
+}
 function snapshot(){return Array.from(selected,item=>({item,x:item.x,y:item.y,w:item.w,h:item.h}));}
 board.addEventListener('pointerdown',e=>{
   if(gesture||e.button===2||e.target.closest('button,textarea')) return;
@@ -616,7 +655,7 @@ board.addEventListener('pointerdown',e=>{
   }else if(e.target.dataset.corner&&selected.size){
     const b=bounds(selected), corner=e.target.dataset.corner;
     const anchor={x:corner.includes('w')?b.x+b.w:b.x,y:corner.includes('n')?b.y+b.h:b.y};
-    gesture={...base,type:'resize',b,anchor,corner,original:snapshot()};
+    gesture={...base,type:'resize',b,anchor,corner,original:snapshot(),targets:alignmentTargets()};
   }else{
     const item=hitItem(start);
     if(item){
@@ -625,7 +664,7 @@ board.addEventListener('pointerdown',e=>{
         if(selected.has(item)){choose([...selected].filter(member=>!members.includes(member)));return;}
         choose([...selected,...members]);
       }else if(!selected.has(item)) choose([item]);
-      gesture={...base,type:'move',b:bounds(selected),original:snapshot()};
+      gesture={...base,type:'move',b:bounds(selected),original:snapshot(),targets:alignmentTargets()};
     }else if(e.shiftKey){
       const prior=Array.from(selected);
       gesture={...base,type:'marquee',prior};
@@ -669,7 +708,16 @@ function moveGesture(e){
   }else if(g.type==='move'){
     if(Math.hypot(e.clientX-g.sx,e.clientY-g.sy)<3&&!g.moved)return;
     g.moved=true;
-    const tx=snap(g.b.x+dx)-g.b.x,ty=snap(g.b.y+dy)-g.b.y;
+    let tx=snap(g.b.x+dx)-g.b.x,ty=snap(g.b.y+dy)-g.b.y;
+    if(!grid&&g.targets.length){
+      const x=g.b.x+tx,y=g.b.y+ty;
+      const matchX=nearestAlignment('x',[x,x+g.b.w],g.targets,ALIGN_PIXELS/zoom);
+      const matchY=nearestAlignment('y',[y,y+g.b.h],g.targets,ALIGN_PIXELS/zoom);
+      if(matchX)tx+=matchX.delta;
+      if(matchY)ty+=matchY.delta;
+      const moving={x:g.b.x+tx,y:g.b.y+ty,w:g.b.w,h:g.b.h};
+      showGuide('x',matchX,moving);showGuide('y',matchY,moving);
+    }
     if(g.lastX===tx&&g.lastY===ty)return;
     g.lastX=tx;g.lastY=ty;
     for(const o of g.original){o.item.x=o.x+tx;o.item.y=o.y+ty;drawItem(o.item);}
@@ -697,6 +745,24 @@ function moveGesture(e){
         edge=(direction>0?Math.ceil(minimum/GRID):Math.floor(minimum/GRID))*GRID;
       }
       ratio=(edge-anchor)/(direction*length);
+    }else if(g.targets.length){
+      // 以等比缩放的活动角为基准，限制吸附引起的整体位移。
+      const diagonal=Math.hypot(w,h),tolerance=ALIGN_PIXELS/zoom;
+      const edgeX=g.anchor.x+sx*w*ratio,edgeY=g.anchor.y+sy*h*ratio;
+      const matchX=nearestAlignment('x',[edgeX],g.targets,tolerance*w/diagonal);
+      const matchY=nearestAlignment('y',[edgeY],g.targets,tolerance*h/diagonal);
+      const ratioX=matchX?ratio+matchX.delta/(sx*w):Infinity;
+      const ratioY=matchY?ratio+matchY.delta/(sy*h):Infinity;
+      const distanceX=ratioX>=minRatio?Math.abs(ratioX-ratio):Infinity;
+      const distanceY=ratioY>=minRatio?Math.abs(ratioY-ratio):Infinity;
+      if(Number.isFinite(Math.min(distanceX,distanceY))){
+        ratio=distanceX<=distanceY?ratioX:ratioY;
+      }
+      const movingX=g.anchor.x+sx*w*ratio,movingY=g.anchor.y+sy*h*ratio;
+      const moving={x:Math.min(g.anchor.x,movingX),y:Math.min(g.anchor.y,movingY),w:w*ratio,h:h*ratio};
+      const exact=1e-6;
+      showGuide('x',nearestAlignment('x',[movingX],g.targets,exact),moving);
+      showGuide('y',nearestAlignment('y',[movingY],g.targets,exact),moving);
     }
     if(g.lastRatio===ratio)return;
     g.lastRatio=ratio;
@@ -734,7 +800,7 @@ function endGesture(e){
   flushMove();
   const g=gesture;
   if(e.type==='pointerup'&&(e.clientX!==(g.lastClientX??g.sx)||e.clientY!==(g.lastClientY??g.sy)))moveGesture(e);
-  gesture=null;marquee.style.display='none';$('sizeHint').hidden=true;board.classList.remove('panning');
+  gesture=null;hideGuides();marquee.style.display='none';$('sizeHint').hidden=true;board.classList.remove('panning');
   if(g.type==='pan'&&g.blank&&!g.moved&&e.type==='pointerup')choose([]);
   if(g.type==='textArea'&&e.type==='pointerup'){
     const r=g.region;
@@ -883,7 +949,7 @@ window.addEventListener('paste',e=>{
 $('import').onclick=$('emptyImport').onclick=()=>$('files').click();
 $('files').onchange=e=>{importFiles(e.target.files);e.target.value='';};
 function setGrid(enabled){
-  grid=enabled;board.classList.toggle('grid',grid);$('grid').classList.toggle('active',grid);
+  hideGuides();grid=enabled;board.classList.toggle('grid',grid);$('grid').classList.toggle('active',grid);
   $('grid').setAttribute('aria-pressed',String(grid));
 }
 $('grid').onclick=()=>{
