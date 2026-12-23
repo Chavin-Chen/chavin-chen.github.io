@@ -349,7 +349,7 @@
     </div>
     <div class="baseline-bar">
       <strong>基线与验证声明：</strong>
-      对照基线为 <strong>Android 14–16</strong>（Kotlin / Gradle）、<strong>iOS（UIKit + Objective-C 主路径，Xcode）</strong>、<strong>HarmonyOS 5/6 商业版</strong>（Stage 模型、ArkTS 1.1；ArkUI V2 示例按目标 SDK 核对）。
+      对照基线为 <strong>Android 14–16</strong>（Kotlin / Gradle）、<strong>iOS（UIKit + Objective-C 主路径，列表示例 iOS 15+，Xcode）</strong>、<strong>HarmonyOS 5/6 商业版</strong>（Stage 模型、ArkTS 1.1；ArkUI V2 示例按目标 SDK 核对）。
       所有代码均为<strong>静态对读示意</strong>（未在三端 IDE 实编，未另起服务端）；定位命令与查包步骤为标准工具路径，实际构建行为以对应版本真机与 IDE 日志为准。
     </div>
   </div>
@@ -382,13 +382,13 @@
           <td><code>windowStage.loadContent(...)</code> 指向的 <code>FeedPage.ets</code>（或 <code>Navigation</code> 的 <code>NavDestination</code>）</td>
         </tr>
         <tr>
-          <td class="k"><code>RecyclerView.Adapter</code></td>
-          <td><code>UITableView</code> + <code>UITableViewDataSource</code> / <code>Delegate</code>；搜 <code>cellForRowAtIndexPath</code> 与 <code>reloadData</code></td>
+          <td class="k"><code>RecyclerView</code> / <code>Adapter</code> / <code>ListAdapter</code></td>
+          <td><b><code>UICollectionView</code></b> + <code>UICollectionViewCompositionalLayout</code> + <code>UICollectionViewDiffableDataSource</code>。搜 <code>cellProvider:</code>、<code>configurationHandler:</code>、<code>applySnapshot:</code>；旧工程也会用 <code>UITableView</code></td>
           <td><code>List</code> + <code>ForEach</code> / <code>LazyForEach</code>（声明式，无 Adapter 类，直接搜 <code>ListItem</code>）</td>
         </tr>
         <tr>
           <td class="k"><code>ViewModel</code> + 状态</td>
-          <td>常见由 <code>UIViewController</code> 或独立 Controller/Manager 持数据属性，<b>改完手动调 UI 刷新</b></td>
+          <td>常见由 <code>UIViewController</code> 或独立 Controller/Manager 持数据属性，<b>构造并应用 snapshot 驱动列表更新</b></td>
           <td>页面 <code>@ComponentV2</code> 的 <code>@Local</code> / <code>@ObservedV2</code>+<code>@Trace</code>（或旧 V1 <code>@State</code>）</td>
         </tr>
         <tr>
@@ -575,30 +575,86 @@
 
 <article class="slide wrap" id="s2-state">
   <div class="slide-head"><span class="eyebrow">02.2 · 状态与列表渲染反差</span></div>
-  <h3>UIKit 列表先改数据，再通知刷新</h3>
-  <p class="sub">Android Compose 和鸿蒙 ArkUI 改完状态变量就会自动驱动局部更新；<b>UIKit + ObjC 不会自动监听数组变化</b>——改完 <code>self.items</code> 后用 <code>reloadData</code> 等 API 通知刷新，列表通过 <code>dataSource</code> 回调取数据。</p>
+  <h3>UICollectionView 与 RecyclerView 的现代列表架构</h3>
+  <p class="sub">现代 UIKit 用 <b>Collection View + Compositional Layout + Diffable Data Source</b> 统一普通列表、网格和混合布局。数据变化后更新模型，构造包含稳定 ID 的 snapshot 并主动提交。Compose 和 ArkUI 则由可观察状态驱动列表更新。</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Android RecyclerView</th><th>现代 UIKit</th><th>职责</th></tr></thead>
+      <tbody>
+        <tr><td class="k"><code>RecyclerView</code></td><td><code>UICollectionView</code></td><td>滚动容器、Cell 复用与预取</td></tr>
+        <tr><td><code>LayoutManager</code></td><td><code>UICollectionViewCompositionalLayout</code> + <code>UICollectionLayoutListConfiguration</code></td><td>列表、分组、网格和横向滚动区段的布局</td></tr>
+        <tr><td><code>Adapter</code> / <code>ViewHolder</code></td><td><code>UICollectionViewDiffableDataSource</code> 的 cell provider + <code>UICollectionViewCellRegistration</code> + <code>UICollectionViewCell</code></td><td>数据供给、复用和内容绑定</td></tr>
+        <tr><td><code>ListAdapter.submitList()</code> / <code>DiffUtil</code></td><td><code>NSDiffableDataSourceSnapshot</code> + <code>applySnapshot:</code></td><td>根据稳定 ID 计算插入、删除、移动。同 ID 的内容变化需显式调用 <code>reconfigureItemsWithIdentifiers:</code></td></tr>
+        <tr><td><code>setOnClickListener</code></td><td><code>UICollectionViewDelegate</code> 的 <code>collectionView:didSelectItemAtIndexPath:</code></td><td>响应选中，用 <code>itemIdentifierForIndexPath:</code> 获取当前条目的数据 ID</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="sub" style="margin-top:12px;">Diffable Data Source 与 Compositional Layout 从 iOS 13 开始提供，列表布局与 Cell Registration 从 iOS 14 开始提供，<code>reconfigureItemsWithIdentifiers:</code> 从 iOS 15 开始提供。<code>UITableView</code> 仍受支持，阅读现有单列列表工程时也会遇到它和 <code>UITableViewDiffableDataSource</code>。</p>
 
   <div class="grid g2">
     <div>
-      <div class="code-label"><span>iOS (UIKit + ObjC) · 命令式列表骨架</span><span class="lang">FeedViewController.m</span></div>
-      <pre><code><span class="k">@interface</span> <span class="t">FeedViewController</span> () &lt;<span class="t">UITableViewDataSource</span>, <span class="t">UITableViewDelegate</span>&gt;
-<span class="k">@property</span> (<span class="k">nonatomic, strong</span>) <span class="k">id</span>&lt;<span class="t">FeedRepository</span>&gt; repo;
-<span class="k">@property</span> (<span class="k">nonatomic, copy</span>) <span class="t">NSArray</span>&lt;<span class="t">FeedItem</span> *&gt; *items;
-<span class="k">@property</span> (<span class="k">nonatomic, strong</span>) <span class="t">UITableView</span> *tableView;
+      <div class="code-label"><span>iOS (UIKit + ObjC) · 组合布局与增量更新（iOS 15+）</span><span class="lang">FeedViewController.m</span></div>
+      <pre><code><span class="k">@interface</span> <span class="t">FeedViewController</span> ()
+<span class="k">@property</span> (<span class="k">nonatomic</span>, <span class="k">strong</span>) <span class="k">id</span>&lt;<span class="t">FeedRepository</span>&gt; repo;
+<span class="k">@property</span> (<span class="k">nonatomic</span>, <span class="k">copy</span>) <span class="t">NSDictionary</span>&lt;<span class="t">NSString</span> *, <span class="t">FeedItem</span> *&gt; *itemsByID;
+<span class="k">@property</span> (<span class="k">nonatomic</span>, <span class="k">strong</span>) <span class="t">UICollectionViewDiffableDataSource</span>&lt;<span class="t">NSNumber</span> *, <span class="t">NSString</span> *&gt; *dataSource;
 <span class="k">@end</span>
 
 <span class="k">@implementation</span> <span class="t">FeedViewController</span>
-- (<span class="k">instancetype</span>)<span class="f">initWithRepo:</span>(<span class="k">id</span>&lt;<span class="t">FeedRepository</span>&gt;)repo {
-  <span class="k">if</span> (<span class="k">self</span> = [<span class="k">super</span> init]) { _repo = repo; _items = @[]; }
-  <span class="k">return self</span>;
+- (<span class="k">instancetype</span>)initWithRepo:(<span class="k">id</span>&lt;<span class="t">FeedRepository</span>&gt;)repo {
+  <span class="k">if</span> (<span class="k">self</span> = [<span class="k">super</span> initWithNibName:<span class="k">nil</span> bundle:<span class="k">nil</span>]) { _repo = repo; }
+  <span class="k">return</span> <span class="k">self</span>;
 }
-- (<span class="t">NSInteger</span>)<span class="f">tableView:</span>(<span class="t">UITableView</span> *)tv <span class="f">numberOfRowsInSection:</span>(<span class="t">NSInteger</span>)s {
-  <span class="k">return self</span>.items.count;
+- (<span class="k">void</span>)loadView {
+  <span class="t">UICollectionLayoutListConfiguration</span> *config =
+    [[<span class="t">UICollectionLayoutListConfiguration</span> alloc]
+      initWithAppearance:<span class="t">UICollectionLayoutListAppearancePlain</span>];
+  <span class="t">UICollectionViewCompositionalLayout</span> *layout =
+    [<span class="t">UICollectionViewCompositionalLayout</span> layoutWithListConfiguration:config];
+  <span class="t">UICollectionView</span> *cv = [[<span class="t">UICollectionView</span> alloc]
+    initWithFrame:<span class="t">CGRectZero</span> collectionViewLayout:layout];
+  <span class="k">self</span>.view = cv;
+
+  <span class="c">// 每种 Cell 的 registration 只创建一次</span>
+  <span class="t">UICollectionViewCellRegistration</span> *registration =
+    [<span class="t">UICollectionViewCellRegistration</span>
+      registrationWithCellClass:<span class="t">UICollectionViewListCell</span>.class
+      configurationHandler:^(<span class="t">UICollectionViewListCell</span> *cell, <span class="t">NSIndexPath</span> *ip, <span class="k">id</span> model) {
+        <span class="t">FeedItem</span> *item = model;
+        <span class="t">UIListContentConfiguration</span> *content = [cell defaultContentConfiguration];
+        content.text = item.title ?: <span class="s">@"无标题"</span>;
+        cell.contentConfiguration = content;
+      }];
+  <span class="k">__weak</span> <span class="k">typeof</span>(<span class="k">self</span>) weakSelf = <span class="k">self</span>;
+  <span class="k">self</span>.dataSource = [[<span class="t">UICollectionViewDiffableDataSource</span> alloc]
+    initWithCollectionView:cv
+    cellProvider:^<span class="t">UICollectionViewCell</span> *(<span class="t">UICollectionView</span> *view, <span class="t">NSIndexPath</span> *ip, <span class="k">id</span> itemID) {
+      <span class="t">FeedItem</span> *item = weakSelf.itemsByID[itemID];
+      <span class="k">return</span> [view dequeueConfiguredReusableCellWithRegistration:registration
+        forIndexPath:ip item:item];
+    }];
 }
-- (<span class="t">UITableViewCell</span> *)<span class="f">tableView:</span>(<span class="t">UITableView</span> *)tv <span class="f">cellForRowAtIndexPath:</span>(<span class="t">NSIndexPath</span> *)ip {
-  <span class="t">UITableViewCell</span> *c = [tv <span class="f">dequeueReusableCellWithIdentifier:</span><span class="s">@"Cell"</span> <span class="f">forIndexPath:</span>ip];
-  c.textLabel.text = <span class="k">self</span>.items[ip.row].title ?: <span class="s">@"无标题"</span>;
-  <span class="k">return</span> c; <span class="c">// 改完 self.items 后必须主动调 [self.tableView reloadData]</span>
+
+<span class="c">// 在主线程接收 Repo 的新数组，itemId 唯一且稳定</span>
+- (<span class="k">void</span>)applyItems:(<span class="t">NSArray</span>&lt;<span class="t">FeedItem</span> *&gt; *)items {
+  <span class="t">NSSet</span> *oldIDs = [<span class="t">NSSet</span> setWithArray:<span class="k">self</span>.dataSource.snapshot.itemIdentifiers];
+  <span class="t">NSMutableDictionary</span> *models = [<span class="t">NSMutableDictionary</span> dictionary];
+  <span class="t">NSMutableArray</span> *ids = [<span class="t">NSMutableArray</span> array];
+  <span class="t">NSMutableArray</span> *retainedIDs = [<span class="t">NSMutableArray</span> array];
+  <span class="k">for</span> (<span class="t">FeedItem</span> *item <span class="k">in</span> items) {
+    models[item.itemId] = item;
+    [ids addObject:item.itemId];
+    <span class="k">if</span> ([oldIDs containsObject:item.itemId]) {
+      [retainedIDs addObject:item.itemId];
+    }
+  }
+  <span class="k">self</span>.itemsByID = models;
+  <span class="t">NSDiffableDataSourceSnapshot</span>&lt;<span class="t">NSNumber</span> *, <span class="t">NSString</span> *&gt; *snapshot =
+    [<span class="t">NSDiffableDataSourceSnapshot</span> new];
+  [snapshot appendSectionsWithIdentifiers:@[@<span class="n">0</span>]];
+  [snapshot appendItemsWithIdentifiers:ids];
+  [snapshot reconfigureItemsWithIdentifiers:retainedIDs];
+  [<span class="k">self</span>.dataSource applySnapshot:snapshot animatingDifferences:<span class="t">YES</span>];
 }
 <span class="k">@end</span></code></pre>
     </div>
@@ -620,8 +676,16 @@
 <span class="c">// Android Compose 同为声明式：LazyColumn + items(list, key = { it.id })。</span></code></pre>
       <div class="note plain">
         <span class="lbl">UIKit 列表接线</span>
-        <span>在 <code>viewDidLoad</code> 里确认 <code>tableView.dataSource = self</code>，并用 <code>registerClass:forCellReuseIdentifier:</code> 注册 <code>Cell</code>（Storyboard 原型 Cell 也可提供这个标识）。每次绑定都覆写会变的文本和状态。</span>
+        <span>强引用保存 diffable data source，它会接管 <code>dataSource</code>。复用时在 registration 的 <code>configurationHandler:</code> 中完整绑定可变内容。示例为简化逻辑重新配置所有保留的 ID，实际可仅标记内容有变化的 ID。列表初始化后，在 <code>viewDidLoad</code> 中调用下节的 <code>loadAndRefresh</code>。</span>
       </div>
+      <div class="note plain">
+        <span class="lbl">SwiftUI 对照</span>
+        <span>SwiftUI 的 <code>List</code> 可对应 Compose <code>LazyColumn</code> 的常规列表场景。需要定制滚动布局时用 <code>ScrollView</code> + <code>LazyVStack</code>。两者都支持基于稳定 ID 的声明式渲染。</span>
+      </div>
+      <div class="code-label"><span>iOS (SwiftUI) · 声明式列表</span><span class="lang">FeedList.swift</span></div>
+      <pre><code><span class="f">List</span>(items, id: \.itemId) { item <span class="k">in</span>
+  <span class="f">Text</span>(item.title ?? <span class="s">"无标题"</span>)
+}</code></pre>
     </div>
   </div>
 </article>
@@ -703,14 +767,12 @@
     <span class="f">dispatch_async</span>(<span class="f">dispatch_get_main_queue</span>(), ^{
       <span class="k">__strong typeof</span>(weakSelf) s = weakSelf;
       <span class="k">if</span> (!s || ticket != s.generation) <span class="k">return</span>;
-      s.items = cached ?: s.items;
-      [s.tableView reloadData];
+      <span class="k">if</span> (cached) [s <span class="f">applyItems:</span>cached];
       s.task = [s.repo <span class="f">fetchLatest:</span>^(<span class="t">NSArray</span> *latest, <span class="t">NSError</span> *err) {
         <span class="f">dispatch_async</span>(<span class="f">dispatch_get_main_queue</span>(), ^{
           <span class="k">__strong typeof</span>(weakSelf) s2 = weakSelf;
           <span class="k">if</span> (!s2 || ticket != s2.generation || err) <span class="k">return</span>;
-          s2.items = latest ?: s2.items;
-          [s2.tableView reloadData];
+          <span class="k">if</span> (latest) [s2 <span class="f">applyItems:</span>latest];
         });
       }];
     });
@@ -979,7 +1041,7 @@
     <div class="lab-item">
       <div class="ln">练习 01 · 改标题</div>
       <h4>验证入口与 UI 刷新</h4>
-      <p>运行列表后改一条数据。iOS 在事件回调中替换 <code>items</code> 后调用 <code>reloadData</code>，在 <code>cellForRowAtIndexPath:</code> 断点看绑定结果；鸿蒙替换 <code>this.items</code>，看组件是否更新。</p>
+      <p>运行列表后改一条数据，保持 <code>itemId</code> 不变。iOS 调用 <code>applyItems:</code>，在 <code>configurationHandler:</code> 断点看绑定结果，再测试增删及重排。鸿蒙替换 <code>this.items</code>，观察组件更新。</p>
     </div>
     <div class="lab-item">
       <div class="ln">练习 02 · 切假仓库</div>
@@ -1002,7 +1064,7 @@
     <span class="lbl">官方文档速链</span>
     <span>
       Android：<a href="https://developer.android.com/topic/performance/issues/launch-time">启动</a> · <a href="https://developer.android.com/build/build-variants">构建变体</a>　｜　
-      iOS：<a href="https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html">ObjC 指南</a> · <a href="https://developer.apple.com/documentation/uikit/uitableview">UITableView</a> · <a href="https://developer.apple.com/documentation/xcode/understanding-hitches-in-your-app">掉帧排查</a>　｜　
+      iOS：<a href="https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html">ObjC 指南</a> · <a href="https://developer.apple.com/documentation/uikit/implementing-modern-collection-views">现代 UICollectionView</a> · <a href="https://developer.apple.com/documentation/uikit/uicollectionviewdiffabledatasourcereference?language=objc">Diffable Data Source</a> · <a href="https://developer.apple.com/documentation/uikit/uicollectionviewcellregistration">Cell Registration</a> · <a href="https://developer.apple.com/videos/play/wwdc2021/10252/">列表性能</a> · <a href="https://developer.apple.com/documentation/swiftui/list">SwiftUI List</a> · <a href="https://developer.apple.com/documentation/xcode/understanding-hitches-in-your-app">掉帧排查</a>　｜　
       鸿蒙：<a href="https://developer.huawei.com/consumer/cn/doc/HarmonyOS-Guides/application-startup-process/">Stage 启动</a> · <a href="https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-categories-and-access/">资源访问</a> · <a href="https://developer.huawei.com/consumer/cn/doc/doccenter-engineering-tools/bpta-multi-target/">多目标产物</a>
     </span>
   </div>

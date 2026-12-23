@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视频播放 App · 服务端架构速查</title>
+<style>
+:root{
+  --blue:#145be4;--ink:#112c52;--dim:#516582;--gray:#6a7c93;--line:#dde6f1;
+  --mist:#f4f8fd;--nav:258px;--mono:ui-monospace,Consolas,monospace;
+  font:16px/1.76 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);scroll-padding-top:22px;
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,h4,p,ol,ul{margin:0}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+button,input,select{font:inherit;color:inherit}
+button,select,summary,input[type=range]{cursor:pointer}
+button{border:0;background:none;padding:0}
+:focus-visible{outline:3px solid #68a4ff;outline-offset:3px}
+::selection{background:#cae1ff;color:#092451}
+[hidden]{display:none!important}
+#progress{position:fixed;z-index:9;top:0;left:0;height:3px;background:#357aff;width:0}
+aside{position:fixed;inset:0 auto 0 0;width:var(--nav);background:#f8fafd;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}
+.brand{height:74px;display:flex;align-items:center;gap:12px;padding:0 24px;font-size:17px;font-weight:750;color:#10294d;flex:none}
+.brand:hover{text-decoration:none}
+.logo{width:32px;height:32px;background:#145be4;display:grid;place-items:center;border-radius:9px;box-shadow:0 3px 6px #1358cb22}
+.logo i,.logo i:after,.logo i:before{display:block;width:15px;height:11px;transform:rotate(30deg) skewX(-30deg) scaleY(.86);background:white;border-radius:2px;position:relative;top:-4px}
+.logo i:after,.logo i:before{content:"";position:absolute;transform:none;top:4px;left:4px;background:transparent;border:solid #fff;border-width:0 2px 2px 0}
+.logo i:after{top:8px;left:8px}
+.search{display:flex;align-items:center;background:white;border:1px solid #d5dfed;border-radius:8px;margin:0 18px 10px;padding:7px 10px;gap:10px;color:var(--gray)}
+.search:focus-within{border-color:var(--blue)}
+.search i{display:block;width:13px;height:13px;border:1.75px solid currentColor;border-radius:50%;position:relative;flex:none}
+.search i:after{content:"";position:absolute;width:6px;border-bottom:1.7px solid;transform:rotate(45deg);left:9px;top:11px}
+.search input{border:none;outline:none;width:100%;min-width:0;font-size:13px;color:var(--ink)}
+kbd{font:12px var(--mono);padding:2px 5px;background:#f8fafd;border:1px solid var(--line);border-radius:4px}
+nav{flex:1;overflow:auto;padding:4px 14px 26px;scrollbar-width:thin}
+nav h2{color:#647797;font-size:12px;letter-spacing:.6px;padding:18px 10px 6px;font-weight:600}
+nav a{display:flex;gap:9px;align-items:center;color:#344d70;padding:7px 11px;font-size:13.5px;border-radius:7px;line-height:1.5}
+nav a small{font:11.5px var(--mono);color:#8294af;width:26px;flex:none}
+nav a:hover{background:#eff4fc;text-decoration:none}
+nav a.active{background:#e5efff;color:#0b55d7;font-weight:650}
+nav a.active small{color:inherit}
+#empty{font-size:13px;padding:10px;color:var(--dim)}
+aside footer{padding:14px 24px;border-top:1px solid var(--line);font-size:13px}
+aside footer a{color:var(--dim)}
+#menu,#close,#shade{display:none}
+main{margin-left:var(--nav)}
+.page{max-width:1120px;padding:0 clamp(28px,4vw,70px) 65px;margin:auto}
+.topline{display:flex;align-items:center;height:72px;gap:12px;font-size:13px;color:var(--dim)}
+.topline span{color:#99a9c1}
+.topline button:last-child{margin-left:auto;display:flex;align-items:center;gap:8px}
+.topline button:hover{color:var(--blue)}
+.printer{width:15px;height:10px;position:relative;border:1.5px solid;border-radius:2px}
+.printer:before,.printer:after{content:"";position:absolute;width:8px;height:5px;border:1.5px solid;background:#fff;left:1.5px;top:-5px}
+.printer:after{top:5px}
+.hero{background:radial-gradient(ellipse at 86% 60%,#144894 0,transparent 58%),linear-gradient(115deg,#102954,#092660);border-radius:18px;position:relative;isolation:isolate;overflow:hidden;padding:38px 4.5% 40px;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(#9aceff55 1px,transparent 1px) 0 0/16px 16px;mask-image:linear-gradient(90deg,transparent 30%,black);z-index:-1}
+.eyebrow{display:flex;align-items:center;gap:10px;font:600 11px var(--mono);letter-spacing:1.7px;color:#a6cfff}
+.eyebrow:before{content:"";display:inline-block;width:25px;height:2px;background:#68b4ff}
+h1{font-size:clamp(34px,3.55vw,52px);letter-spacing:1px;line-height:1.3;margin:16px 0 12px}
+.hero p{color:#d8e8ff;font-size:15px;max-width:60%;line-height:1.85;text-wrap:pretty}
+.art{width:310px;height:220px;position:absolute;right:5%;top:50%;transform:translateY(-50%) scale(.94);z-index:-1}
+.plane{position:absolute;inset:0;transform:rotateX(58deg) rotateZ(-45deg);transform-style:preserve-3d}
+.plane i,.plane b{position:absolute;display:block;transform-style:preserve-3d}
+.plane i{width:130px;height:130px;left:90px;top:65px;border:2px solid #8cc9ff;border-radius:13px;background:linear-gradient(125deg,#328aff,#194cdf);box-shadow:-1px 1px #558fff,-2px 2px #195ccd,-3px 3px #195ccd,-4px 4px #195ccd,-5px 5px #195ccd,-6px 6px #195ccd,-7px 7px #195ccd,-8px 8px #195ccd,-9px 9px #195ccd,-10px 10px #195ccd,-11px 11px #195ccd,-12px 12px #195ccd,-13px 13px #195ccd,-14px 14px #83bcff,-20px 20px 20px #021d63a8}
+.plane i:nth-of-type(2){transform:translateZ(36px)}
+.plane i:nth-of-type(3){transform:translateZ(72px);background:linear-gradient(120deg,#ade0ff,#5d9dff);border-color:#e3faff}
+.plane i:after{content:"";position:absolute;bottom:-13px;left:10px;width:7px;height:7px;background:#8bf9f0;border-radius:50%;box-shadow:13px 0 #fff,26px 0 #a2edff,0 0 8px #00faff}
+.plane i:last-of-type:before{content:"";position:absolute;inset:32px;border:2px solid white;box-shadow:0 0 0 7px #bdeaff50,inset 0 0 0 9px #c5eeff90;background:#368aff;border-radius:9px}
+.plane b{width:156px;height:94px;border:2px solid #75bbff;border-width:2px 2px 0 0;left:-51px;top:84px;border-radius:0 15px}
+.plane b:after,.plane b:before{content:"";width:16px;height:16px;position:absolute;background:#bbe6ff;border-radius:50%;box-shadow:0 0 0 8px #52ceff44,0 0 18px #65edff;top:-9px;left:-8px}
+.plane b:before{left:auto;top:auto;bottom:0;right:-9px}
+.plane b:nth-child(2){transform:rotate(90deg);left:74px;top:-42px}
+.plane b:nth-child(3){transform:rotate(180deg);left:202px;top:82px}
+.plane b:nth-child(4){transform:rotate(-90deg);left:80px;top:209px}
+article{padding:34px 0 38px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+article h2{display:flex;gap:12px;align-items:baseline;font-size:24px;line-height:1.45;letter-spacing:-.3px}
+article h2 small{font:600 15px var(--mono);color:var(--blue);flex:none}
+article p,article li{font-size:15px;color:#364f70}
+article p{margin-top:11px}
+article h3{margin-top:22px;font-size:17px}
+article ul,article ol{padding-left:22px;margin-top:12px}
+article li+li{margin-top:8px}
+article li::marker{color:var(--blue);font-weight:bold}
+strong{color:var(--ink)}
+code{font: .92em var(--mono);background:#edf3fb;padding:1px 4px;border-radius:4px;color:#174eae}
+.chapter{padding:42px 0 5px;color:var(--blue);font-size:13px;font-weight:650;letter-spacing:1.2px;display:flex;align-items:center;gap:12px}
+.chapter:after{content:"";background:#dce7f8;height:1px;flex:1}
+.chapter+article{padding-top:16px}
+.intro{color:var(--dim);font-size:14px;margin:6px 0 18px}
+.diagram{border:1px solid #cfddf0;border-radius:14px;overflow:hidden;box-shadow:0 4px 12px #19396b06}
+.tabs{display:flex;align-items:center;gap:26px;box-shadow:inset 0 -1px var(--line);padding:0 24px;background:white}
+.tabs button{font-weight:550;font-size:14px;padding:13px 2px 11px;border-bottom:3px solid transparent;color:var(--dim)}
+.tabs button[aria-pressed=true]{color:var(--blue);border-color:var(--blue)}
+.flow{display:flex;align-items:flex-start;justify-content:space-between;padding:27px 4% 23px;background:radial-gradient(#e2ebf7 .8px,transparent .8px) 0 0/13px 13px,#f9fbff}
+.flow button{display:flex;flex-direction:column;align-items:center;font-size:14px;font-weight:650;line-height:1.55;flex:0 1 106px}
+.flow small{font-size:12px;color:var(--dim);font-weight:400;margin-top:2px}
+.flow button:hover,.flow button[aria-pressed=true]{color:var(--blue)}
+.flow i{height:48px;width:48px;border-radius:13px;display:grid;place-items:center;border:1px solid #c0d7fa;background:white;color:#1c5fdd;margin-bottom:10px;box-shadow:0 2px 4px #144d9420}
+.flow i:before{content:"";width:26px;height:26px;background:currentColor;mask:var(--icon) center/contain no-repeat}
+.flow button[aria-pressed=true] i{background:var(--blue);color:white;border-color:var(--blue);box-shadow:0 3px 8px #1557ef33}
+.flow span{height:1.5px;flex:1 1 36px;background:#7da9ed;margin:24px 2px 0;position:relative}
+.flow span:after{content:"";position:absolute;right:0;top:-3px;border:solid #6395e3;border-width:0 1.5px 1.5px 0;width:6px;height:6px;transform:rotate(-45deg)}
+#explain{display:flex;align-items:center;gap:15px;border-top:1px solid var(--line);min-height:84px;padding:16px 24px}
+#explain p{margin:0;font-size:14px;flex:1}
+#explain a{font-size:13px;white-space:nowrap}
+.table{margin-top:16px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-spacing:0;font-size:14px;line-height:1.65;text-align:left}
+th,td{padding:11px 15px;vertical-align:top}
+th{background:#f2f6fd;color:#234a86;font-size:13px}
+td{color:#354e6d;border-top:1px solid #e8eef5}
+td:first-child{width:21%;color:var(--ink);font-weight:600}
+td:nth-child(2){width:39%}
+.note,details,.lab{background:var(--mist);padding:15px 19px;border-radius:9px;font-size:14px;margin-top:17px;color:#324d72}
+.note{border-left:3px solid #3475ef;border-radius:3px 9px 9px 3px}
+.note strong{color:#1454bf;margin-right:8px}
+details{border:1px solid var(--line);background:white;padding:0}
+summary{padding:13px 17px;font-weight:600;color:#1d4480}
+details p{padding:0 17px 15px;margin-top:0;font-size:14px}
+.refs{display:flex;align-items:baseline;gap:6px 18px;flex-wrap:wrap;font-size:12.5px;margin-top:17px}
+.refs a:after{content:" ↗";color:#6493d9}
+.lab{border:1px solid #d4e4fa;padding:20px;margin-top:20px}
+.lab h3{margin-top:0}
+.action{margin-top:14px;padding:8px 16px;color:#fff;background:var(--blue);border-radius:7px}
+.action:disabled{opacity:.6;cursor:wait}
+#probeResult:empty{display:none}
+.controls,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:16px 0}
+.controls label{display:grid;grid-template-columns:1fr auto;font-size:13px;align-items:baseline}
+.controls input{grid-column:span 2;width:100%;accent-color:var(--blue);margin:12px 0 0}
+output{color:var(--blue);font:bold 16px var(--mono)}
+.metrics{background:white;border-radius:8px;padding:14px 16px;color:var(--dim);font-size:13px}
+.metrics b{display:block;font:600 24px/1.5 var(--mono);color:var(--ink)}
+.lab p{font-size:14px}
+.feedback{color:#0a665c}
+.feedback.warn{color:#a34810}
+.quiz{margin-top:22px}
+.quiz h3{margin:0 0 10px;font-size:16px}
+.quiz button{padding:8px 13px;font-size:14px;border:1px solid #cedbed;border-radius:7px;margin:0 6px 6px 0;text-align:left}
+.quiz button:hover{border-color:var(--blue)}
+.quiz button[aria-pressed=true]{border-color:#3775d2;background:#e8f1ff;color:#174fac}
+.quiz p{margin:4px 0;font-size:14px}
+.page>footer{display:flex;justify-content:space-between;padding-top:24px;font-size:14px}
+#top{position:fixed;bottom:22px;right:16px;border:1px solid var(--line);border-radius:50%;background:white;color:var(--blue);width:38px;height:38px;box-shadow:0 4px 14px #0f2c6415}
+@media(max-width:1150px){
+  .art{right:2%;transform:translateY(-50%) scale(.76)}
+}
+@media(max-width:1000px){
+  aside{display:none}
+  aside.open{display:flex;width:min(320px,86vw)}
+  #shade.open{display:block;position:fixed;inset:0;z-index:4;background:#091f476b}
+  #menu,#close{display:block;color:var(--blue)}
+  #close{position:absolute;right:15px;top:15px;width:40px;height:40px;font-size:22px}
+  main{margin:0}
+  .topline{height:60px}
+  body.lock{overflow:hidden}
+}
+@media(max-width:700px){
+  .page{padding:0 16px 50px}
+  .hero{padding:26px 20px;border-radius:12px}
+  .hero p{max-width:100%;font-size:14px}
+  .art{display:none}
+  h1{font-size:31px;margin:14px 0 8px}
+  .eyebrow{font-size:10px}
+  .topline{gap:7px;font-size:12px}
+  article{padding:26px 0}
+  article h2{font-size:21px;gap:8px}
+  article h2 small{font-size:13px}
+  .tabs{gap:0;justify-content:space-around;padding:0 5px}
+  .tabs button{font-size:13px}
+  .flow{padding:22px 8px 18px}
+  .flow button{font-size:12px;flex:0 0 18%}
+  .flow i{width:39px;height:39px;border-radius:10px;margin-bottom:7px}
+  .flow i:before{width:22px;height:22px}
+  .flow span{margin:19px -5px 0}
+  .flow small{display:none}
+  #explain{display:block;padding:13px 16px}
+  #explain a{display:inline-block;margin-top:6px}
+  .controls{grid-template-columns:1fr;gap:16px}
+  .metrics{padding:12px 8px;font-size:12px;gap:8px}
+  .metrics b{font-size:18px}
+  .lab{padding:15px}
+  table,tbody,tr,td{display:block}
+  thead{position:absolute;clip-path:inset(100%);height:1px;overflow:hidden}
+  td,td:first-child,td:nth-child(2){width:auto;border:none;padding:5px 14px}
+  td:first-child{padding:9px 14px;background:#eff5ff}
+  td:nth-child(2){padding-top:10px}
+  td:last-child{padding-bottom:12px}
+  td[data-title]:before{content:attr(data-title) " · ";font-weight:600;color:#456590;font-size:12px}
+}
+@media print{
+  aside,#menu,#top,.topline,#progress,#shade,.art,.action,input[type=range]{display:none!important}
+  main{margin:0}.page{padding:0}.hero{background:white;color:var(--ink);padding:0}.hero p,.eyebrow{color:var(--dim);max-width:100%}
+  article h2,h3{break-after:avoid}
+  tr,details,.lab,.diagram,.quiz{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="shade"></div>
+<aside id="sidebar" aria-label="手册导航">
+  <a class="brand" href="#start"><span class="logo"><i></i></span>全栈开发手册</a>
+  <button id="close" aria-label="关闭目录">×</button>
+  <label class="search"><i></i><input id="search" type="search" placeholder="搜索知识点或故障" aria-label="搜索章节全文"><kbd>/</kbd></label>
+  <nav aria-label="章节目录"></nav>
+  <footer><a href="clients.html">← 回到客户端速查</a></footer>
+</aside>
+<main id="start">
+<div class="page">
+  <div class="topline">
+    <button id="menu" aria-controls="sidebar" aria-expanded="false">☰ 目录</button>
+    客户端到全栈 <span>/</span> 服务端架构
+    <button id="print"><i class="printer"></i>打印手册</button>
+  </div>
+  <header class="hero">
+    <div class="eyebrow">BACKEND ENGINEERING</div>
+    <h1>服务端架构速查</h1>
+    <p>从 VideoDemos 的「打开视频」出发，跟着 AVPlayer 追到 CDN 和源站，看看视频平台如何支撑万人同时起播。</p>
+    <div class="art" aria-hidden="true"><div class="plane"><b></b><b></b><b></b><b></b><i></i><i></i><i></i></div></div>
+  </header>
+  <article id="map" data-title="从点击到首帧">
+    <h2>从点击到首帧</h2>
+    <p class="intro">切换业务场景，点选链路中的节点，看看它负责什么、出错时先查哪里。</p>
+    <div class="diagram">
+      <div class="tabs" role="group" aria-label="业务场景">
+        <button aria-pressed="true">播放直链</button><button aria-pressed="false">申请播放</button><button aria-pressed="false">上传转码</button><button aria-pressed="false">同步进度</button>
+      </div>
+      <div class="flow" role="group" aria-label="请求经过的节点"></div>
+      <div id="explain" aria-live="polite"><p></p><a href="#edge">深入阅读 →</a></div>
+    </div>
+    <h3>在 VideoDemos 里找到起点</h3>
+    <div class="table"><table>
+      <thead><tr><th>播放页</th><th>点「打开视频」后</th><th>从这里追下去</th></tr></thead>
+      <tbody>
+        <tr><td>Objective-C</td><td>OCVideoViewController.m 的 openVideo 校验 HTTPS 地址，停掉旧视频。</td><td>AVPlayerItem 持有媒体资源，AVPlayer 接手播放。先找失败的资源请求。</td></tr>
+        <tr><td>Swift</td><td>SwiftVideoViewController.swift 的 openVideo() 更新播放器，再显示“已提交播放”。</td><td>这条提示只代表本地发起了操作。要验证首帧，还要看播放器状态、错误及画面就绪信号。</td></tr>
+        <tr><td>KMP</td><td>PlayerScreen.kt 在校验通过后递增 session，key(session) 触发重建。</td><td>VideoScreenHost.kt 的 NativeVideo 创建 AVPlayer。这个本地计数只在当前页面生效。</td></tr>
+    </tbody></table></div>
+    <p>三页都从用户输入的媒体直链开始。换源时清理旧播放器，失去活跃状态时暂停，回到页面后手动继续。服务端收到的分片请求可能来自预缓冲，单凭下载量推不出实际观看时长。</p>
+    <p class="note"><strong>阅读边界</strong>「播放直链」展示了配置 CDN 时的典型网络路径，普通直链也可以直接连源站。其余三条链路是把 Demo 扩展成点播平台的设计推演。鉴权、上传转码、跨设备续播都需要新增服务。</p>
+    <h3>先认识三类流量</h3>
+    <div class="table"><table>
+      <thead><tr><th>路径</th><th>传什么</th><th>最值得先问</th></tr></thead>
+      <tbody>
+        <tr><td>控制面</td><td>播放许可、片名、视频版本、续播进度等小数据。</td><td>每秒多少次请求？用户是否有权看？刚写完能否立即读到？</td></tr>
+        <tr><td>媒体数据面</td><td>MP4 的字节范围，或 HLS 播放列表、音视频分片。</td><td>用户离节点有多远？每秒要传多少比特？缓存没命中时源站扛得住吗？</td></tr>
+        <tr><td>后台处理</td><td>上传完成事件、转码任务、审核结果、播放统计。</td><td>排队最久的任务等了多久？失败后重跑会不会重复发布？</td></tr>
+    </tbody></table></div>
+    <p>读第一遍可以先走 <a href="#media">播放协议</a> → <a href="#edge">CDN</a> → <a href="#cluster">集群</a> → <a href="#queue">消息队列</a> → <a href="#region">多机房</a>。遇到线上问题，直接查 <a href="#triage">故障定位表</a>。</p>
+  </article>
+  <div class="chapter">01　视频如何到达手机</div>
+  <article id="media" data-title="MP4、HLS 与起播">
+    <h2>拖到第 3 分钟，为什么能从中间播？</h2>
+    <p>同一段视频可以作为一个大文件交付，也可以拆成一组可独立请求的资源。先在抓包里看播放器拿到了什么，再解释为什么等待。</p>
+    <div class="table"><table>
+      <thead><tr><th>观察点</th><th>MP4 渐进式播放</th><th>HLS 自适应播放</th></tr></thead>
+      <tbody>
+        <tr><td>入口</td><td>通常是一个 .mp4。播放器读取容器索引，定位时间对应的样本与字节范围。</td><td>入口可能是多码率主清单，也可能直接是媒体清单。沿 .m3u8 中的 URI 找到媒体分片。</td></tr>
+        <tr><td>拖动进度</td><td>可用 HTTP Range 请求指定字节。播放器常从目标附近的关键帧开始解码。</td><td>按时间定位目标分片，必要时取初始化段、密钥和音轨。分片也可以引用同一文件的不同字节范围。</td></tr>
+        <tr><td>弱网</td><td>单个固定码率文件通常只能等缓冲或另外换源。</td><td>提供多个可切换的版本后，播放器可根据带宽和缓冲选择码率。对齐关键帧和时间轴有助于平滑切换。</td></tr>
+        <tr><td>排查</td><td>看实际响应码、Content-Range、媒体类型和索引位置。整文件返回 200 也可能可以播放。</td><td>按主清单、媒体清单、初始化段、音视频分片逐层看。一个清单返回 200 只能说明这一跳。</td></tr>
+    </tbody></table></div>
+    <h3>用站内样片做一次范围请求</h3>
+    <p>本仓库的 <a href="./video.json">video.json</a> 在 <code>data.url</code> 里给出 <a href="./test.mp4">test.mp4</a> 的地址。把媒体地址粘进任一播放页即可练习。JSON 是静态响应样例，Demo 接受的是里面那条直链。</p>
+    <p>本地样片约 248 秒，H.264 视频、AAC 音频，平均总码率约 1.93 Mbps。存放索引等元数据的 moov 位于媒体数据 mdat 前面，播放器可以先读开头获取索引。码率会随画面变化，不能用时长比例准确换算字节偏移。</p>
+    <div class="lab"><h3>实验 · 只请求开头 1,024 字节</h3>
+      <p>向本站样片发送 <code>Range: bytes=0-1023</code>。预期分段响应为 206，范围为 <code>bytes 0-1023/59717042</code>。本地预览服务器可能只支持整文件。</p>
+      <button class="action" id="probe">发送范围请求</button><p id="probeResult" role="status"></p>
+    </div>
+    <details><summary>为什么接口很快，首帧还是慢？</summary><p>从点击开始记录授权、DNS 与建连、拿清单、首段下载、解码和画面就绪。先找关键路径上最长的等待。连接可能复用，音视频请求也可能并行，不能把各请求的耗时直接相加。再按网络、地区、设备和编码分组。</p></details>
+    <div class="refs"><a href="https://developer.apple.com/streaming/">Apple·HLS</a><a href="https://developer.apple.com/documentation/http-live-streaming/hls-authoring-specification-for-apple-devices">Apple·制作规范</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Range_requests">MDN·范围请求</a></div>
+  </article>
+  <article id="edge" data-title="DNS、CDN 与回源">
+    <h2>同一部片，为什么有人秒开、有人一直转圈？</h2>
+    <p><strong>DNS</strong> 把域名解析成地址。CDN 可以结合 DNS 调度或网络路由把用户引到合适的边缘节点。节点离用户近且已有内容时，媒体数据就近返回。节点没有可用副本时，才向上层缓存或源站取数据，这叫<strong>回源</strong>。</p>
+    <ol>
+      <li><strong>先决定哪些请求能共享。</strong> 公开且内容不变的分片可用包含版本号的路径长缓存。直播清单随时间滚动，需要短刷新周期。个性化鉴权响应通常设为私有或禁止存储。</li>
+      <li><strong>再定义缓存键。</strong> 缓存键决定哪些请求会复用同一份响应。文件版本、码率和影响响应的参数要区分。把每次都变的追踪参数算进去会让相同分片反复回源。</li>
+      <li><strong>最后处理更新。</strong> 新转码产物写入新版本目录，先确认所有引用资源可读，再切换入口清单。为仍持有旧清单的播放会话留出过渡期。紧急下架还要在访问层拒绝旧授权。</li>
+    </ol>
+    <p class="note"><strong>抓包要点</strong>看 Cache-Control、Age、ETag 和 CDN 的命中标记。no-cache 允许保存但复用前要验证，no-store 要求别保存。304 表示验证后可复用本地副本，和边缘命中是两个维度。</p>
+    <h3>一次热播会产生多少带宽？</h3>
+    <div class="lab" id="traffic">
+      <h3>实验 · 调节观看人数、平均码率和字节命中率</h3>
+      <div class="controls">
+        <label>同时观看人数<output for="viewers"></output><input type="range" min="1000" max="100000" step="1000" value="10000" id="viewers"></label>
+        <label>平均码率 Mbps<output for="rate"></output><input type="range" min="0.5" max="10" step="0.5" value="2" id="rate"></label>
+        <label>字节命中率 %<output for="hit"></output><input type="range" min="0" max="100" value="95" id="hit"></label>
+      </div>
+      <div class="metrics" aria-live="polite"><div>边缘下行 Gbps<b></b></div><div>回源 Gbps<b></b></div><div>分片请求 / 秒<b></b></div></div>
+      <p class="feedback"></p>
+      <p>下行 ≈ 人数 × 平均码率。回源 ≈ 下行 × 未命中字节比例。假设每人持续下载一条音视频合并流，每段 4 秒，无预取突发、重试、额外音轨或上层缓存。请求量由分片时长决定，按十进制换算。</p>
+    </div>
+    <details><summary>命中率看起来很高，为什么源站带宽还会爆？</summary><p>假设命中 99 个各 1 KB 的小文件，唯一未命中的是 10 MB 文件。按请求算命中 99%，按字节算却不到 1%。对照分地区的回源字节、热门路径及新版本上线时间，再考虑预热、分层缓存和同一资源的请求合并。</p></details>
+    <div class="refs"><a href="https://www.cloudflare.com/learning/cdn/what-is-a-cdn/">Cloudflare·CDN</a><a href="https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Guides/Caching">MDN·缓存</a><a href="https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/understanding-the-cache-key.html">CloudFront·缓存键</a></div>
+  </article>
+  <article id="auth" data-title="网关、身份与播放权限">
+    <h2>会员能打开清单，为什么分片却返回 403？</h2>
+    <p>在生产版里，用户点开影片后先向业务 API 提交视频 ID。业务服务确认权益，返回短期播放凭证及媒体地址。AVPlayer 再请求 CDN。分开这两条路径，应用服务器就可以把资源花在权限判断上，让大文件直接走媒体网络。</p>
+    <div class="table"><table>
+      <thead><tr><th>边界</th><th>要做的决定</th><th>典型问题</th></tr></thead>
+      <tbody>
+        <tr><td>API 网关</td><td>终止 TLS、路由、校验登录凭证、限制请求频率，生成请求标识。</td><td>凭证过期或无效通常返回 401。排查时看凭证状态与服务器时间，日志脱敏。</td></tr>
+        <tr><td>业务服务</td><td>按身份检查影片、租户、会员等级、地区和可播放时间。</td><td>合法登录也可能无权观看。修改 videoId 后必须重新检查目标资源权限。</td></tr>
+        <tr><td>CDN 与源站</td><td>边缘每次访问都校验授权，再复用允许共享的内容。私有源站仅接受批准的访问路径。</td><td>只签了入口，子清单或分片未获授权。也可能播放中途凭证到期、时钟偏差或路径范围过窄。</td></tr>
+    </tbody></table></div>
+    <p><strong>签名 URL</strong> 适合单个受限资源。HLS 包含多份文件，可以逐项授权，或为一组路径签发受限 Cookie。先验证播放器会对相应域名和路径携带凭证。主清单 URL 的查询参数通常不会自动附到相对分片 URI 上。</p>
+    <p class="note"><strong>安全边界</strong>只有在边缘独立验证权限、且授权用户得到相同字节时，才考虑从缓存键排除签名参数。限制链接的可用时段与 DRM 的内容解密授权是两层控制。</p>
+    <details><summary>暂停半小时再继续就失败，先看什么？</summary><p>将失败资源的请求时间与凭证到期时间对照。确认是授权拒绝后，重新检查权益，再更新播放凭证，必要时按原进度重建播放项。给刷新次数设上限，避免反复请求无权限的影片。</p></details>
+    <div class="refs"><a href="https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/">OWASP·对象授权</a><a href="https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-choosing-signed-urls-cookies.html">CloudFront·签名范围</a></div>
+  </article>
+  <div class="chapter">02　把一个接口扩展到一组机器</div>
+  <article id="cluster" data-title="集群、容器与服务发现">
+    <h2>十台播放服务，怎样让它们像同一个入口？</h2>
+    <p>把应用进程想成一个会被系统回收的页面实例。客户端有生命周期，服务端也有启动、接流量、退出和替换。<strong>集群</strong>让多个节点协同提供能力。多开 API 副本能分担请求，数据库副本还要解决写入顺序和数据复制。</p>
+    <div class="table"><table>
+      <thead><tr><th>机制</th><th>解决什么</th><th>放进播放 App</th></tr></thead>
+      <tbody>
+        <tr><td>纵向扩容</td><td>换更强的机器，改动少，单机有上限。</td><td>转码单任务需要更大显存时，先确认硬件规格和编码器支持。</td></tr>
+        <tr><td>横向扩容</td><td>增加实例并分摊请求，适合可并行的负载。</td><td>把授权服务扩到多个副本。权益和进度放共享存储，任一实例都能接下一次请求。</td></tr>
+        <tr><td>容器与调度</td><td>镜像固定运行环境，调度器安排放到哪台机器，控制器补齐缺失的副本。</td><td>Kubernetes 中一台 Node 可跑多个 Pod。Deployment 管理应用副本，把副本分散到不同主机和可用区。</td></tr>
+        <tr><td>服务发现</td><td>把稳定服务名解析或路由到变化的实例集合。</td><td>网关访问播放服务名，Service 配合 EndpointSlice 跟踪可用端点，扩缩容时客户端地址照旧。</td></tr>
+    </tbody></table></div>
+    <h3>上线一台机器和下线一台机器</h3>
+    <ol>
+      <li><strong>启动检查。</strong> 给慢启动和必要的配置加载留足时间，避免刚启动就被反复重启。</li>
+      <li><strong>就绪检查。</strong> 确认实例能够接流量后再加入路由。下线先停止分配新请求，考虑状态传播和连接复用，给在途请求留出完成时间。</li>
+      <li><strong>存活检查。</strong> 判断进程是否陷入不可恢复状态。把共享数据库短暂超时当成本机死锁，会让整个集群一起重启。</li>
+    </ol>
+    <p class="note"><strong>验证无状态</strong>在测试环境让实例 A 创建播放会话，实例 B 续签，替换 A 后再查进度。若用户丢失会话，先找本地内存、磁盘和实例专属密钥等隐性依赖。</p>
+    <div class="refs"><a href="https://kubernetes.io/docs/concepts/services-networking/service/">Kubernetes·服务发现</a><a href="https://kubernetes.io/docs/concepts/workloads/pods/probes/">探针</a><a href="https://kubernetes.io/docs/concepts/workloads/controllers/deployment/">副本与部署</a></div>
+  </article>
+  <article id="balance" data-title="负载均衡与容量">
+    <h2>平均 CPU 很低，为什么还有一台机器超时？</h2>
+    <p>负载均衡器（LB）把流量分给可用后端。<strong>四层</strong>通常按连接或流选择目标，开销小。<strong>七层</strong>理解 HTTP，能按域名、路径、请求头路由，还能把一小部分请求交给新版本。网关也可以承担七层分流，两种职责可在同一进程完成。</p>
+    <div class="table"><table>
+      <thead><tr><th>策略</th><th>适用场景</th><th>可能的偏斜</th></tr></thead>
+      <tbody>
+        <tr><td>轮询与加权轮询</td><td>机器性能接近、请求成本相近。异构机器按实测吞吐分配权重。</td><td>请求数相同，签发普通播放许可和查复杂权益的计算量可能相差很大。</td></tr>
+        <tr><td>最少在途请求</td><td>响应时长变化大时，让繁忙实例少接新工作。</td><td>按连接数估算时，一条 HTTP/2 连接可以承载很多请求。要看每实例在途量。</td></tr>
+        <tr><td>一致性哈希</td><td>按资源 ID 尽量路由到相同节点，提升本地缓存命中。</td><td>爆款视频可能集中压垮某一台。可复制热点、拆分热点键或改用共享缓存。</td></tr>
+    </tbody></table></div>
+    <h3>用压测结果决定实例数</h3>
+    <p>假设高峰每秒 1,200 次授权请求（RPS），同一数据分布下单实例满足延迟目标的上限是 300 RPS。计划只用上限的 70%，每台按 210 RPS 计算。向上取整需要 6 台。若还要容忍任意 1 台离线，至少准备 7 台。容忍整区离线要按区重新计算。</p>
+    <p class="note"><strong>并发和吞吐</strong>稳定状态下，平均在途请求数 ≈ 每秒完成数 × 平均耗时（秒）。1,200 RPS、平均 100 ms 约有 120 个在途请求。下游变慢到 500 ms，若维持吞吐则需约 600 个。用平均时长做此估算，另看 P99 判断尾部体验。</p>
+    <details><summary>服务扩到 20 台反而拖慢数据库？</summary><p>每个实例的连接池最多 30 条，合计上限就是 600。数据库若只给这类业务 300 条连接，扩容前就应按最大副本数分摊预算并给发布重叠留空间。观察连接池等待、慢查询和锁等待，控制并发后再复测。</p></details>
+    <div class="refs"><a href="https://sre.google/sre-book/load-balancing-datacenter/">Google·机房内负载均衡</a><a href="https://sre.google/sre-book/handling-overload/">Google·过载处理</a></div>
+  </article>
+  <article id="reliability" data-title="超时、重试与限流">
+    <h2>网络抖了一下，怎样防止全站一起重试？</h2>
+    <p>客户端离开页面时可以取消等待，下游可能已经做完工作。把<strong>时间预算</strong>沿调用链传下去，过期后停止无意义的排队与计算。给写操作分配稳定的业务标识，方便超时后查询结果。</p>
+    <h3>一份 1,500 ms 的授权预算</h3>
+    <p>示例把网络往返与客户端处理预留 400 ms，网关排队与转发留 100 ms，业务层最多使用余下 1,000 ms。业务层先查权益花掉 650 ms，剩余调用与任何重试合计只剩 350 ms。各层按剩余截止时间设置超时，另给清理和返回留余量。</p>
+    <div class="table"><table>
+      <thead><tr><th>手段</th><th>触发信号</th><th>视频平台上的动作</th></tr></thead>
+      <tbody>
+        <tr><td>限流与背压</td><td>请求速率或排队长度超过承受能力。</td><td>用令牌桶允许有限突发，按用户和全局分别限额。遇 429 参考 Retry-After。队列满时暂停接新转码。</td></tr>
+        <tr><td>熔断</td><td>某依赖连续超时或错误率持续超标。</td><td>暂时跳过故障推荐服务，稍后仅放行少量探测请求，恢复后逐步增加流量。</td></tr>
+        <tr><td>隔离与降级</td><td>非核心流量挤占核心资源。</td><td>评论和授权使用独立并发配额。可暂时隐藏推荐，付费权益无法确认时拒绝新授权。</td></tr>
+        <tr><td>有界重试</td><td>瞬时错误，操作可安全重复且还有时间。</td><td>指定一层负责重试，指数退避加随机抖动。用户主动取消、永久参数错误或明确拒绝时结束本轮。</td></tr>
+    </tbody></table></div>
+    <p class="note"><strong>算一次放大倍数</strong>App、网关、业务服务各自最多尝试 3 次，最坏一次点击可触发 27 次底层请求。排查时同时看用户操作数和下游尝试数。</p>
+    <div class="refs"><a href="https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/">AWS·退避与抖动</a><a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker">Azure·熔断</a></div>
+  </article>
+  <div class="chapter">03　把播放状态可靠地存下来</div>
+  <article id="database" data-title="数据库、事务与幂等">
+    <h2>一次点击发出两次请求，会生成两笔记录吗？</h2>
+    <p>先把数据按用途拆开。大文件放对象存储，关系数据库保存视频 ID、对象路径、发布版本、用户权益和观看进度。统计事件可以异步汇总。每份关键事实应能明确指出最终以哪份记录为准。</p>
+    <h3>同一用户重复收藏同一视频</h3>
+    <ol>
+      <li><strong>确定业务约束。</strong> 用户与视频的组合只能有一条有效收藏。让接口表达“设为已收藏”，双击两次结果稳定。用“切换状态”则可能第二次又取消。</li>
+      <li><strong>把竞争交给数据库。</strong> 两个请求都可能先查到空。用用户与视频的联合唯一约束兜底，在一个事务中处理首次插入和对应计数变动，重复插入返回已有结果。</li>
+      <li><strong>区分重复与冲突。</strong> 创建转码任务这类操作可按用户、操作和幂等键保存请求摘要与结果。相同键遇不同参数应报冲突。同一次操作的重试复用键，新的意图换键。</li>
+      <li><strong>处理响应丢失。</strong> 数据库提交后网络可能断开。客户端用原键查状态或重试，服务端返回已经创建的任务。去重记录的保留期要覆盖重试窗口。</li>
+    </ol>
+    <h3>查询从几十毫秒涨到几秒</h3>
+    <p>“我的观看历史”常按用户过滤、更新时间倒序排列。可尝试按用户 ID、更新时间、唯一记录 ID 组织联合索引。下一页携带上一页最后一条的时间和 ID，解决同一毫秒多条记录的排序问题。若列表在翻页期间被改写，仍需去重或固定快照。</p>
+    <p class="note"><strong>先看执行计划</strong>用 EXPLAIN 检查扫描范围、估算行数和额外排序，再与真实数据分布比对。小表全表扫描可能更划算。索引越多，进度频繁写入的维护成本也越大。</p>
+    <details><summary>两个请求同时占用会员最后一个播放席位怎么办？</summary><p>在同一事务中做有条件的配额更新，只有剩余额度大于零才扣减，并写入唯一会话记录。检查受影响行数。会话退出和超时回收也要按会话 ID 幂等执行，重复释放不能增加额度。</p></details>
+    <div class="refs"><a href="https://www.postgresql.org/docs/current/transaction-iso.html">PostgreSQL·隔离级别</a><a href="https://www.postgresql.org/docs/current/using-explain.html">查询计划</a><a href="https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/">AWS·幂等请求</a></div>
+  </article>
+  <article id="progress-sync" data-title="续播进度与并发冲突">
+    <h2>手机已经看到了 18 分钟，电视却把进度覆盖回 5 分钟</h2>
+    <p>VideoDemos 中一次换源会建立新的本地播放上下文。生产版要跨设备识别用户和影片，还要判断一条上报属于哪次会话。<strong>播放位置、消息顺序和写入权是三个独立概念。</strong></p>
+    <div class="table"><table>
+      <thead><tr><th>发生了什么</th><th>简单做法的漏洞</th><th>一种可执行的约定</th></tr></thead>
+      <tbody>
+        <tr><td>同一会话连续上报</td><td>较早的数据包可能最后抵达。</td><td>每次上报带递增序号，在数据库原子检查序号更大才更新。重试同一事件沿用序号。</td></tr>
+        <tr><td>主动快退重看</td><td>总是保留最大进度会让快退失效。</td><td>新序号允许更小的位置。把“最后停留”和“最远看过”分字段保存。</td></tr>
+        <tr><td>手机接管电视播放</td><td>两端各从序号 1 开始，设备时间也可能漂移。</td><td>若产品约定最近接管者写入，服务端分配递增会话代号。更新时核对当前代号，旧会话晚到的包忽略。</td></tr>
+        <tr><td>离线后重新连网</td><td>缓存中有昨日未送达的上报。</td><td>先取当前版本，按接管规则处理冲突。若允许多端独立观看，可分设备保存并让用户选择续播点。</td></tr>
+    </tbody></table></div>
+    <p class="note"><strong>推演一下</strong>手机会话 8 的序号 21 上报 18:00，序号 22 上报 12:00，随后电视会话 7 的序号 95 上报 05:00。采用上面的单写者约定，最终续播点为 12:00。</p>
+    <details><summary>每秒都写数据库，能否减少写入？</summary><p>按允许损失的进度决定周期，暂停、换源、退页时尝试补报。本地持久化待发送事件以应对进程被杀。服务端可按用户和视频合并中间上报。十万人平均每 10 秒一次约为一万次每秒，应错开上报时间并评估峰值。</p></details>
+  </article>
+  <article id="cache" data-title="Redis、缓存与热点">
+    <h2>一部热门新剧上线，怎么保护数据库？</h2>
+    <p>CDN 缓存媒体字节，服务端常用 Redis 共享片名、封面地址和清晰度列表。先确定能容忍多久的旧数据，以及缓存失效时数据库能承受多少请求。</p>
+    <p><strong>旁路缓存（Cache Aside）</strong>的读路径是先读缓存，未命中再读数据库并带过期时间回填。写路径可先提交数据库再删除缓存。旧读请求仍可能在删除后回填旧值，需要版本控制、失效事件或短过期时间来限制影响。</p>
+    <div class="table"><table>
+      <thead><tr><th>现象</th><th>识别信号</th><th>处理与代价</th></tr></thead>
+      <tbody>
+        <tr><td>穿透</td><td>大量不存在的视频 ID 每次都查数据库。</td><td>校验参数，对不存在的结果短暂缓存。新视频发布后主动清除相应的空结果。</td></tr>
+        <tr><td>击穿</td><td>某个极热门键刚好失效，许多请求同时重建。</td><td>同键合并回源，允许的场景先返回可接受的旧值。单进程合并仍可能每实例各发一次请求。</td></tr>
+        <tr><td>雪崩</td><td>大量键同时到期，或整组缓存不可用。</td><td>分散过期时间，分批预热。给回源设置并发上限，必要时暂停非核心接口。</td></tr>
+        <tr><td>热键</td><td>命中率很高，一个 Redis 节点持续过载。</td><td>按键看流量，短时本地缓存或复制热点数据。新增节点通常无法拆散单个键。</td></tr>
+    </tbody></table></div>
+    <p class="note"><strong>一致性选择</strong>片名晚更新几秒通常可接受。刚下架的付费视频继续签发许可则可能违反业务要求。后者需要按撤销时限设计权威校验及凭证有效期。</p>
+    <div class="refs"><a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside">Azure·旁路缓存</a></div>
+  </article>
+  <article id="shard" data-title="主从复制与分片">
+    <h2>刚点收藏又变灰，读到了哪台数据库？</h2>
+    <p><strong>复制</strong>把相同数据放到不同节点，提供冗余和更多读取能力。<strong>分片</strong>把不同数据分摊给不同节点，扩大整体容量和写吞吐。实际系统可以每个分片都有自己的主库和副本。</p>
+    <div class="table"><table>
+      <thead><tr><th>瓶颈</th><th>先尝试</th><th>要一起解决的事</th></tr></thead>
+      <tbody>
+        <tr><td>读流量太大</td><td>优化查询、批量读取和缓存，再将允许旧值的读取分给副本。</td><td>异步复制有延迟。写完立即读可走主库，或确认副本已追上对应提交位置。</td></tr>
+        <tr><td>写入或存储触顶</td><td>先测持续写入、磁盘与维护窗口。观看历史可按用户 ID 分片。</td><td>用户查历史只访问一个分片，按视频查全站用户则可能要跨片汇总。考虑独立统计视图。</td></tr>
+        <tr><td>单部爆款统计过热</td><td>同一视频的计数按多个桶分摊，周期聚合。</td><td>展示值会有延迟。结算类结果需保留可核对的原始事件与去重记录。</td></tr>
+    </tbody></table></div>
+    <details><summary>怎样平滑迁移一个分片？</summary><p>按稳定路由表确定迁移范围，复制存量，再持续追增量。比较数量、抽样内容和差异，切换前控制写入归属并等待追平。灰度切读，保留回滚窗口。新库接收写入后回切也要同步这些变化。</p></details>
+    <div class="refs"><a href="https://www.postgresql.org/docs/current/warm-standby.html">PostgreSQL·复制</a><a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding">Azure·分片</a></div>
+  </article>
+  <div class="chapter">04　从上传原片到发布成片</div>
+  <article id="upload" data-title="对象存储与转码">
+    <h2>用户上传完成后，多久才能播放？</h2>
+    <p>同一个视频有三种身份。<strong>videoId</strong> 指业务上的影片，<strong>version</strong> 指某一版素材与处理结果，<strong>jobId</strong> 指一次处理任务。替换原片后，旧任务即便稍后成功也不能把旧版重新发布。</p>
+    <ol>
+      <li><strong>领取上传凭证。</strong> 服务端确认创建权限，生成受限对象路径、短期限和上传操作。App 直传对象存储，业务服务负责元数据。大文件可分块上传，断线只补失败块。</li>
+      <li><strong>确认文件完整。</strong> 服务端核对归属、大小、校验值与实际媒体格式。重复完成通知按对象版本去重，未完成上传要定期回收。</li>
+      <li><strong>异步转码。</strong> 创建任务，返回任务 ID 和查询入口。HTTP 202 表示接受处理。后台工作进程读取原片，编码不同码率，打包 HLS 分片、清单与封面。</li>
+      <li><strong>验收与发布。</strong> 检查时长、音画同步、关键帧对齐和引用资源可用性，按业务要求审核。先写版本目录，最后原子切换数据库里的可播放版本。</li>
+    </ol>
+    <p class="note"><strong>区分四个状态</strong>原片已存储 → 处理中 → 已发布，或转入失败待处理。App 展示当前状态及可恢复动作。队列等待、编码耗时和审核等待分别计时，才能解释“进度卡在 99%”。</p>
+    <details><summary>最小版本要不要先做转码集群？</summary><p>若已有兼容的 MP4，只需对象存储加合适的分发方式即可验证播放。从实际设备兼容、弱网体验和带宽成本判断是否需要多码率。先用少量代表样片比较起播、卡顿、编码耗时与存储增量。</p></details>
+    <div class="refs"><a href="https://docs.aws.amazon.com/solutions/latest/video-on-demand-on-aws/architecture-overview.html">AWS·点播架构</a><a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html">受限上传</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/202">MDN·202</a></div>
+  </article>
+  <article id="queue" data-title="消息队列与积压">
+    <h2>用户不必等转码完成，任务却不能悄悄消失</h2>
+    <p>生产者提交任务，消息代理保存待处理消息，消费者按自身能力领取。消息里传对象位置和任务 ID，视频文件放在对象存储。队列可以吸收短时峰值，长期处理能力不足时，等待时间仍会持续增长。</p>
+    <div class="table"><table>
+      <thead><tr><th>需要解决的问题</th><th>常用模型</th><th>视频场景</th></tr></thead>
+      <tbody>
+        <tr><td>把一份工作交给一名执行者</td><td>工作队列，多个消费者竞争任务。未确认的消息在故障后可能重投。</td><td>多个转码进程从同一队列领取任务，限制每个进程同时占用的任务数。</td></tr>
+        <tr><td>多个业务独立读相同事件</td><td>发布订阅，给不同订阅者独立队列，或让 Kafka 的不同消费组各自维护进度。</td><td>视频发布后搜索建索引、推荐更新特征、通知粉丝，各自独立重试。</td></tr>
+        <tr><td>按顺序处理同一资源</td><td>在 Kafka 中将同一视频的事件稳定路由到同一分区，并保持分区内处理顺序。</td><td>跨分区没有统一顺序。并行处理、重试和重新分区都需要额外检查业务版本。</td></tr>
+    </tbody></table></div>
+    <div class="lab" id="backlog">
+      <h3>实验 · 积压的转码任务什么时候处理完？</h3>
+      <div class="controls">
+        <label>积压任务<output for="jobs"></output><input id="jobs" type="range" min="0" max="3000" step="50" value="600"></label>
+        <label>新任务 / 分钟<output for="incoming"></output><input id="incoming" type="range" min="0" max="100" step="5" value="40"></label>
+        <label>并行槽位<output for="slots"></output><input id="slots" type="range" min="10" max="300" step="10" value="120"></label>
+      </div>
+      <div class="metrics" aria-live="polite"><div>每分钟处理<b></b></div><div>每分钟净消化<b></b></div><div>清空时间<b></b></div></div>
+      <p class="feedback"></p>
+      <p>假设一个槽位每 2 分钟完成一个任务，输入速率稳定。清空时间 ≈ 积压量 ÷（处理速率 − 到达速率）。实际还要看视频时长分布、显存、读取带宽和最老任务年龄。</p>
+    </div>
+    <details><summary>增加消费者，为什么没有变快？</summary><p>先看有没有空闲分区。典型 Kafka 消费组里，一个分区同时分配给组内一个消费者。再看是不是任务集中在少数分区，或下游存储已经饱和。如果只有长片排队，按任务成本隔离队列可能更有效。</p></details>
+    <div class="refs"><a href="https://www.rabbitmq.com/docs/confirms">RabbitMQ·确认机制</a><a href="https://kafka.apache.org/41/getting-started/introduction/">Kafka·分区与消费组</a></div>
+  </article>
+  <article id="delivery" data-title="可靠投递与补偿">
+    <h2>数据库显示处理中，队列里却找不到任务</h2>
+    <p>业务数据库和消息代理各自都能成功或失败。数据库提交后进程崩溃，消息可能根本没发。先发消息再写数据库，消费者又可能找不到任务。把每个中断点都当成可以发生的正常分支。</p>
+    <div class="table"><table>
+      <thead><tr><th>故障时刻</th><th>恢复办法</th><th>要验证的结果</th></tr></thead>
+      <tbody>
+        <tr><td>写库成功、发消息前崩溃</td><td>同一数据库事务写入任务行和待发送事件表（Outbox），独立进程扫描或订阅变更后发布。</td><td>重启后待发送事件仍能找到。监控最老未发送事件。</td></tr>
+        <tr><td>代理收到消息、发布者没收到确认</td><td>发布者用原事件 ID 重发。配置持久化、路由检查和发布确认。</td><td>生产者确认代表代理侧的处理结果，业务处理完成要另查任务状态。</td></tr>
+        <tr><td>成片已存、消费确认丢失</td><td>以任务和版本确定输出位置，用条件更新提交唯一生效的结果，之后再确认消息。</td><td>再次投递发现任务已完成就复用结果。并发重跑要防止覆盖已发布成片。</td></tr>
+        <tr><td>原片损坏、每次都失败</td><td>区分临时故障和永久错误。有限次退避重试后转入死信队列，记录原因。</td><td>修复输入或配置后受控重放，观察重复处理和下游压力。</td></tr>
+    </tbody></table></div>
+    <p class="note"><strong>跨服务补偿</strong>若先冻结用户转码额度，最终失败时需要释放额度。可用 Saga 把多个本地事务串起来，明确每一步的补偿、重试和对账。已发出的通知无法撤回，尽量排到结果确定之后。</p>
+    <div class="refs"><a href="https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html">AWS·事务发件箱</a><a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/saga">Azure·Saga</a><a href="https://www.rabbitmq.com/docs/confirms">RabbitMQ·消息确认</a></div>
+  </article>
+  <div class="chapter">05　机房故障与系统演进</div>
+  <article id="region" data-title="多机房、跨区与容灾">
+    <h2>一个机房断电，已经在播的用户还能看吗？</h2>
+    <p>先标出故障会同时影响哪些资源，这个范围叫<strong>故障域</strong>。一台主机可以有多个容器，一个可用区可能包含多个物理机房，一个地域常含多个可用区。跨区前先查清电力、出口、存储和控制系统是否共享。</p>
+    <div class="table"><table>
+      <thead><tr><th>部署形态</th><th>正常时怎样工作</th><th>故障时要验证</th></tr></thead>
+      <tbody>
+        <tr><td>同地域多可用区</td><td>播放 API 分散接流量，数据库按复制方案保持冗余。</td><td>少掉最大一个区后，入口、连接池、数据库和剩余机器能否顶住全部流量。</td></tr>
+        <tr><td>异地热备或温备</td><td>主地域处理业务，备用地域接收复制。温备通常运行较小规模。</td><td>测出补齐容量、追平数据、提升写节点和切换入口所需时间。核对配置、授权密钥和媒体对象。</td></tr>
+        <tr><td>多地域同时服务</td><td>就近处理请求。可按用户归属地域写入，跨区读副本。</td><td>明确断网时谁能写。多地能接流量与同一条进度可多地并发修改是两个设计决定。</td></tr>
+    </tbody></table></div>
+    <h3>从播放链路推演断电</h3>
+    <p>已有会话若凭证仍有效、边缘可独立校验且后续分片已缓存，可能继续播放。新用户仍要访问授权 API。拖到未缓存位置会触发回源。只测一段已预热的视频会高估故障恢复能力。</p>
+    <ol>
+      <li><strong>发现并隔离。</strong> 分别从失败区和外部发起探测，确认故障范围。提升新主前隔离旧主的写权限，避免两边各自接受冲突更新。</li>
+      <li><strong>恢复依赖。</strong> 核查复制位置、可容忍的数据缺口与备用容量，确认新主可写、备用媒体完整、入口凭证有效。</li>
+      <li><strong>逐步切流。</strong> 先放少量新会话，按地域看新起播、续签、冷分片和进度回读。DNS 缓存和旧长连接会让流量迁移存在拖尾。</li>
+      <li><strong>回切前对账。</strong> 补齐故障窗口的数据，确认写入归属和任务去重。原地域恢复后先作为副本追平，再按计划回切。</li>
+    </ol>
+    <p class="note"><strong>用两个目标验收</strong>RTO 是目标恢复时长，RPO 是可容忍的数据回退时间。假设 10:00 故障，10:08 恢复，最新可恢复的提交为 09:59:40，实际中断 8 分钟，数据窗口 20 秒。若目标分别为 5 分钟、30 秒，则恢复超时。副本会复制误删，仍要独立备份并演练还原。</p>
+    <div class="refs"><a href="https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/plan-for-disaster-recovery-dr.html">AWS·灾难恢复</a><a href="https://www.postgresql.org/docs/current/warm-standby.html">PostgreSQL·备用库</a></div>
+  </article>
+  <article id="consistency" data-title="一致性、选主与分区">
+    <h2>两边都说自己是主库，谁能接续播写入？</h2>
+    <p>跨机房网络中断时，有时很难区分对端宕机和消息迟到。此时要按操作决定，哪些请求可以返回旧值、哪些必须等待或拒绝。CAP 中的分区指网络隔断，和数据库分片含义不同。</p>
+    <div class="table"><table>
+      <thead><tr><th>业务事实</th><th>断网时的选择</th><th>恢复后的处理</th></tr></thead>
+      <tbody>
+        <tr><td>会员最后一个可用席位</td><td>若要求全局严格限额，只有能联系权威写入端的一侧可分配。</td><td>核对租约和有效会话，过期后再释放，避免双重占用。</td></tr>
+        <tr><td>跨设备进度</td><td>设备本地先保存，提示暂未同步。若允许多地写入，就预先定义冲突合并规则。</td><td>按会话归属和版本对账，支持用户选择冲突记录。</td></tr>
+        <tr><td>播放统计</td><td>各地保存带事件 ID 的本地记录，展示值允许稍后更新。</td><td>补传、去重、按事件时间重算受影响的统计窗口。</td></tr>
+    </tbody></table></div>
+    <h3>为什么三个投票节点通常只能容忍一个失联？</h3>
+    <p>以采用多数派共识的三节点组为例，提交需要至少两票。网络切成 2 + 1 时，多数侧能在满足选举条件后推进，单节点侧无法独立提交。若两票都在同一机房，失去那个机房仍会失去多数。跨地域增加投票节点还会影响写入时延。</p>
+    <details><summary>拿到分布式锁后进程暂停了很久，会发生什么？</summary><p>租约可能已过期，新持有者已经接管任务。旧进程恢复后仍可能写出结果。可为每次接管分配单调递增的令牌，让最终写入端拒绝旧令牌，类似续播会话代号。只依靠持锁进程自行判断到期时间仍有竞争窗口。</p></details>
+    <div class="refs"><a href="https://etcd.io/docs/v3.5/op-guide/failures/">etcd·网络分区与多数派</a></div>
+  </article>
+  <article id="evolution" data-title="单体、微服务与发布">
+    <h2>什么时候值得拆出一个独立服务？</h2>
+    <p>单体也能运行多个副本。集群主要处理可用性与容量，微服务主要改变部署、扩缩容和团队负责的边界。原本一个进程内的函数调用变成远程调用后，就要处理网络失败、版本兼容和部分成功。</p>
+    <div class="table"><table>
+      <thead><tr><th>项目阶段</th><th>最小可用方案</th><th>推动下一步的证据</th></tr></thead>
+      <tbody>
+        <tr><td>验证能播</td><td>VideoDemos + 一条受支持的 MP4 直链。</td><td>需要控制用户可看的内容、记录续播或支持上传。</td></tr>
+        <tr><td>上线小规模点播</td><td>模块化单体管理账号、片库、授权和进度。关系库保存事实，对象存储交付媒体。</td><td>跨地区首帧变慢、源站出口饱和，或转码争用在线服务 CPU。</td></tr>
+        <tr><td>热播与批处理并存</td><td>CDN 分摊媒体流量，在线实例经 LB 接入，转码独立进程配队列。</td><td>授权与统计有显著不同的可靠性、发布频率或扩容需求。</td></tr>
+        <tr><td>多个团队独立交付</td><td>沿数据归属和业务职责拆分，明确同步调用契约与异步事件版本。</td><td>跨服务调用增多后，要度量额外耗时和运维成本，必要时合并过细的边界。</td></tr>
+    </tbody></table></div>
+    <h3>上线新的播放清单字段</h3>
+    <p>先让服务端同时接受旧客户端的请求，新增可选字段，保留旧地址。数据库先扩展结构，补齐历史数据并核对，再切换读写。按稳定用户分组给少量用户开放新清单，对比首帧、错误和卡顿，达到事先设定的门槛再扩大。确认旧版本退出且回滚窗口结束后再删除旧字段。</p>
+    <p class="note"><strong>发布方式</strong>滚动发布分批替换实例，蓝绿部署准备两套环境切入口，金丝雀发布让少量真实流量先验证。回滚程序前要确认旧版本读得懂新数据和队列里的事件。</p>
+    <div class="refs"><a href="https://sre.google/workbook/canarying-releases/">Google·金丝雀发布</a><a href="https://kubernetes.io/docs/concepts/workloads/controllers/deployment/">Kubernetes·滚动更新</a></div>
+  </article>
+  <div class="chapter">06　从用户反馈反推故障</div>
+  <article id="observe" data-title="指标、日志与链路追踪">
+    <h2>接口成功率 99.99%，用户却说播不了</h2>
+    <p><strong>把成功定义到用户能感知的那一步。</strong>点击后发起播放、媒体可解码、首帧可显示、持续播放是不同阶段。暂停和切换资源应单独标记，避免把用户主动操作算成网络故障。</p>
+    <div class="table"><table>
+      <thead><tr><th>工具</th><th>适合回答</th><th>从播放页到服务端</th></tr></thead>
+      <tbody>
+        <tr><td>指标 Metrics</td><td>多少人受影响，什么时候开始？</td><td>看流量、延迟、错误和饱和度。按版本、地域、网络和码率分组。单个用户 ID 等高基数字段留给受控日志。</td></tr>
+        <tr><td>日志 Logs</td><td>某次失败发生了什么？</td><td>记录脱敏会话标识、视频版本、请求 ID、状态码、节点和耗时。避免记录完整签名链接及凭证。</td></tr>
+        <tr><td>追踪 Traces</td><td>一个 API 在哪里等待？</td><td>网关到权益服务、缓存、数据库各记录一个 span。异步任务通过事件 ID 关联。媒体请求未必携带业务追踪头，可按受控标识和时间窗关联 CDN 日志。</td></tr>
+        <tr><td>播放器事件</td><td>最后一公里发生了什么？</td><td>在 Demo 上扩展采集 AVPlayerItem 状态、访问日志、错误日志和画面就绪信号。记录前后台、换源和网络变化，区分等待和主动暂停。</td></tr>
+    </tbody></table></div>
+    <h3>把体验写成可以验收的指标</h3>
+    <p>例如约定“符合统计条件的起播中，99% 在 3 秒内首帧就绪”。把超时和明确失败计入分母，单独统计主动退出和缺失上报。测量值是 SLI，目标是 SLO，对外合同约定是 SLA。若统计窗口有 10 万次有效尝试，可容忍 1,000 次不达标。已发生 800 次就只余 200 次预算。</p>
+    <p class="note"><strong>读懂 P99</strong>约 99% 的样本耗时不超过这个值。平均值会掩盖少数很慢的请求。合并各机房的原始分布或直方图后再取分位数。各机房 P99 的平均值无法代表全站 P99。</p>
+    <div class="refs"><a href="https://developer.apple.com/documentation/avfoundation/avplayeritemaccesslogevent">Apple·播放访问日志</a><a href="https://opentelemetry.io/docs/concepts/signals/">OpenTelemetry·信号</a><a href="https://sre.google/sre-book/monitoring-distributed-systems/">Google·监控</a><a href="https://sre.google/workbook/implementing-slos/">制定目标</a></div>
+  </article>
+  <article id="triage" data-title="故障定位速查">
+    <h2>接到一条“视频播不了”的反馈</h2>
+    <p>先问清时间、影片、设备、网络、地区、是否刚换源或从后台恢复。对比正常样本，找出两者第一次出现差异的环节。每次只改变一个变量，在有权访问的环境中复测。</p>
+    <div class="table"><table>
+      <thead><tr><th>用户看到的现象</th><th>先查哪一层</th><th>下一步怎么证实</th></tr></thead>
+      <tbody>
+        <tr><td>点击后立即失败</td><td>本地校验、域名解析、证书与入口响应。</td><td>用同一台设备分别打开已知可用的媒体和故障地址，确认没有把 HTML 详情页或 JSON 当视频。</td></tr>
+        <tr><td>清单成功但黑屏</td><td>子清单、初始化段、密钥、分片请求与解码。</td><td>看第一个失败资源。403 对照凭证覆盖范围，404 对照版本发布顺序，资源都可读再核编码与设备支持。</td></tr>
+        <tr><td>只有晚高峰卡顿</td><td>比较每段下载耗时、片段时长、缓冲和实际码率。</td><td>一段 4 秒的视频连续要 6 秒才能下完，缓冲会消耗。对照更低码率、同地区其他运营商和 CDN 节点。</td></tr>
+        <tr><td>拖动后从头加载</td><td>MP4 的 Range、索引或关键帧，HLS 的目标分片。</td><td>发小范围请求核对 206 和 Content-Range。HLS 对比目标时间段与相邻分片的返回码。</td></tr>
+        <tr><td>换机房后续播点回退</td><td>副本延迟、缓存版本和会话写入权。</td><td>对照权威记录与读副本的版本，查旧设备是否在切流后补报。</td></tr>
+        <tr><td>新片长时间处理中</td><td>Outbox、队列、工作进程和发布状态。</td><td>按任务 ID 查最后成功阶段。核对最老任务年龄、重试次数、死信及输出对象是否齐全。</td></tr>
+        <tr><td>授权接口大量 502 / 503 / 504</td><td>先确认是哪一层返回。常见为上游响应异常、服务不可用或网关等候上游超时。</td><td>对齐发布时刻、健康实例数、排队和数据库连接池等待。先按故障范围止损，再验证恢复。</td></tr>
+    </tbody></table></div>
+    <h3>一次完整定位示例</h3>
+    <p>新版本上线后首帧变慢，授权 P95 没变。只有新版的回源字节突然增加，同一分片路径每次都带新的会话参数。检查发现 CDN 把追踪参数纳入了缓存键。</p>
+    <p>处理时先验证授权独立执行、内容确实相同。小流量排除纯追踪参数，再对比字节命中率、回源带宽和首帧。额外用无权限会话访问已预热的分片，确认仍然拒绝访问。</p>
+  </article>
+  <article id="practice" data-title="情境练习与实战路线">
+    <h2>换你来做架构决定</h2>
+    <div id="questions"></div>
+    <h3>回到 VideoDemos，按这个顺序练习</h3>
+    <ol>
+      <li><strong>跑通静态资源。</strong> 取 video.json 的 data.url，在三页播放同一段视频，试试暂停、拖动、换源和退后台。记录一次点击出现多少次媒体请求。</li>
+      <li><strong>加入播放 API。</strong> 把手输直链改为按 videoId 领取许可，再交给原播放器。验收无权限访问、过期后续签和重复点击时旧请求晚到。</li>
+      <li><strong>让状态跨设备。</strong> 新增续播读写，准备两个设备或模拟会话，故意让同一事件重发、旧进度晚到、用户快退。逐次核对最终位置。</li>
+      <li><strong>把规模做上去。</strong> 测试环境开两个 API 副本，替换其中一个，再让转码进程在产物写完、确认之前退出。验证旧会话可续、任务可重投且只发布一个版本。</li>
+      <li><strong>演练区域故障。</strong> 先写下可接受的中断与数据回退目标，分别测试热缓存、冷回源、授权续签、上传中断和进度回读。用实测耗时与恢复位置验收。</li>
+    </ol>
+  </article>
+  <footer><a href="clients.html">← 客户端速查</a><a href="#start">回到开头 ↑</a></footer>
+</div>
+</main>
+<button id="top" aria-label="回到顶部" hidden>↑</button>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const icons = {
+  play: 'M6 3h12v18H6z M10 9l5 3-5 3z',
+  globe: 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M2 12h20 M12 2q-9 10 0 20 9-10 0-20',
+  edge: 'M4 4h16v6H4z M4 14h16v6H4z M7 7h1 M7 17h1 M12 10v4',
+  store: 'M3 6a9 4 0 1 0 18 0 9 4 0 1 0-18 0v12c0 5 18 5 18 0V6 M3 12c0 5 18 5 18 0',
+  file: 'M5 2h10l4 4v16H5z M14 2v5h5 M9 10l6 4-6 4z',
+  key: 'M12 2l9 4v6q-1 6-9 10-8-4-9-10V6z M8 12l3 3 5-6',
+  api: 'M2 9h6v6H2z M16 2h6v6h-6z M16 16h6v6h-6z M8 12h4V5h4 M12 12v7h4',
+  queue: 'M2 5h20 M2 19h20 M2 9h4v6H2z M10 9h4v6h-4z M18 9h4v6h-4z',
+  speed: 'M12 2a10 10 0 1 0 .1 0 M12 6v6l5 3',
+  film: 'M2 4h20v16H2z M7 4v16 M17 4v16 M2 9h5 M2 15h5 M17 9h5 M17 15h5'
+};
+const routes = [
+  [
+    ['播放器','AVPlayer','play','media','输入 HTTPS 媒体直链，播放器开始请求。先区分 MP4 和 HLS，记录最早失败的资源。'],
+    ['域名解析','DNS','globe','edge','首次连接先解析媒体域名。若连 HTTP 响应都没有，分开检查解析、建连和 TLS 握手。'],
+    ['边缘节点','CDN','edge','edge','CDN 命中时直接返回内容。未命中才走右侧的回源路径。按节点看字节命中率与首字节耗时。'],
+    ['回源请求','缓存未命中','api','edge','边缘向上层缓存或源站请求缺失内容。检查相同分片是否因为缓存键不同而重复回源。'],
+    ['对象存储','MP4 / HLS','store','media','源站按路径交付文件或字节范围，数据沿原路返回。核对对象版本、权限和 Range 响应。']
+  ],
+  [
+    ['客户端','视频 ID','play','auth','用户点播时申请许可，App 携带登录凭证和影片 ID。记录业务错误和 HTTP 状态码。'],
+    ['负载均衡','LB','api','balance','从健康实例中选择目标。对比不同后端的错误率和在途请求，识别流量偏斜。'],
+    ['网关','API','edge','auth','校验登录、频率限制并路由。通过请求 ID 判断请求是否到达业务服务。'],
+    ['权益服务','集群','key','cluster','业务服务核对用户对影片的访问权，必要时读取数据库。先看依赖延迟和连接池等待。'],
+    ['播放凭证','短期授权','file','auth','服务把短期权限和媒体资源信息返回给客户端，之后播放器访问媒体链路。确认分片也有授权。']
+  ],
+  [
+    ['上传端','原片','film','upload','申请受限上传地址，分块传输大文件。断线后核对已传分块，避免重复创建任务。'],
+    ['对象存储','源文件','store','upload','确认原片完整且归属正确。记录文件版本，避免重传时旧事件触发错误发布。'],
+    ['消息队列','转码任务','queue','queue','业务服务提交任务并可靠投递。看最老任务等待时间和消费者吞吐，发现积压。'],
+    ['转码集群','Worker','edge','delivery','独立工作进程读取原片，生成各档码率与 HLS 清单。按任务 ID 和素材版本防重复发布。'],
+    ['发布版本','HLS','file','upload','先检查分片、清单、音轨和封面可读，再切换播放入口，避免新清单指向未就绪的资源。']
+  ],
+  [
+    ['播放事件','暂停 / 换源','speed','progress-sync','用户主动快退时进度会变小。保存会话代号、事件序号和播放位置。'],
+    ['上报接口','API','api','reliability','按播放会话合并进度。在超时后复用事件标识重试，授权检查以服务端用户身份为准。'],
+    ['版本检查','顺序与去重','key','progress-sync','在写入时原子判断当前会话和序号。即使上一台设备晚到，也不能覆盖接管者。'],
+    ['持久存储','主库','store','database','数据库提交后再确认更新。读副本可能滞后，刚写完就读要满足约定的可见性。'],
+    ['跨端续播','新设备','play','shard','新设备读取已确认进度。若位置回退，先对比缓存和主库版本，再查异步复制延迟。']
+  ]
+];
+const tabs = document.querySelectorAll('.tabs button');
+const flow = document.querySelector('.flow');
+function showRoute(index) {
+  tabs.forEach((tab,i) => tab.setAttribute('aria-pressed',i === index));
+  flow.replaceChildren();
+  routes[index].forEach(([name,caption,icon,target,description],i) => {
+    if (i) flow.append(document.createElement('span'));
+    const button = document.createElement('button');
+    const drawing = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" stroke="black" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="'+icons[icon]+'"/></svg>';
+    button.style.setProperty('--icon','url("data:image/svg+xml,'+encodeURIComponent(drawing)+'")');
+    button.innerHTML = '<i></i>'+name+'<small>'+caption+'</small>';
+    button.onclick = () => {
+      flow.querySelectorAll('button').forEach(node => node.setAttribute('aria-pressed', node === button));
+      get('explain').firstElementChild.textContent = description;
+      get('explain').lastElementChild.href = '#'+target;
+    };
+    flow.append(button);
+  });
+  flow.firstElementChild.click();
+}
+tabs.forEach((tab,index) => tab.onclick = () => showRoute(index));
+showRoute(0);
+
+function setupLab(id, compute) {
+  const box = get(id);
+  const fields = [...box.querySelectorAll('input')];
+  function update() {
+    const values = fields.map(input => {
+      input.previousElementSibling.value = input.value;
+      return Number(input.value);
+    });
+    const [results,message,warn] = compute(...values);
+    box.querySelectorAll('.metrics b').forEach((el,i) => el.textContent = results[i]);
+    const status = box.querySelector('.feedback');
+    status.textContent = message;
+    status.classList.toggle('warn', warn);
+  }
+  box.addEventListener('input',update);
+  update();
+}
+setupLab('traffic',(people,rate,hit) => {
+  const traffic = people*rate/1000;
+  const origin = traffic*(100-hit)/100;
+  const format = value => String(Number(value.toFixed(5)));
+  return [[format(traffic),format(origin),people/4],
+    '若命中率下降 5 个百分点（最低为 0%），源站每秒还要多发 '+format(traffic*Math.min(hit,5)/100)+' Gb 数据。',false];
+});
+setupLab('backlog',(jobs,incoming,slots) => {
+  const capacity = slots/2;
+  const net = capacity-incoming;
+  const time = jobs === 0 ? '0 分' : net > 0 ? Math.ceil(jobs/net)+' 分' : '无法清空';
+  const advice = net < 0 ? '积压每分钟增加 '+(-net)+' 个。先限制新任务或增加处理能力。' :
+    net === 0 ? '新任务用满了全部产能，没有余量消化已有积压。' : '按当前速率，每分钟可消化 '+net+' 个积压任务。';
+  return [[capacity,net,time],advice,net<=0];
+});
+get('probe').onclick = async function() {
+  const result = get('probeResult');
+  this.disabled = true;
+  result.textContent = '正在读取响应头…';
+  const request = new AbortController();
+  const timer = setTimeout(()=>request.abort(),10000);
+  try {
+    const url = new URL('test.mp4',location.href);
+    if (url.protocol === 'file:') url.href = 'https://chavin-chen.github.io/test.mp4';
+    const response = await fetch(url,{headers:{Range:'bytes=0-1023'},signal:request.signal,cache:'no-store'});
+    const range = response.headers.get('Content-Range');
+    if (response.status === 206) {
+      result.textContent = '206 · 已返回部分内容。'+(range ? 'Content-Range 为 '+range : '跨域响应未向脚本开放范围头。');
+    } else if (response.status === 200) {
+      result.textContent = '200 · 当前服务器返回完整资源，已停止读取。可在线上站点重试。';
+    } else {
+      result.textContent = response.status+' · 检查样片是否存在、访问权限和范围设置。';
+    }
+  } catch (error) {
+    result.textContent = error.name === 'AbortError' ? '请求超时，请稍后重试。' : '请求失败，请检查网络和跨域访问设置。';
+  } finally {
+    clearTimeout(timer);
+    request.abort();
+    this.disabled = false;
+  }
+};
+
+const exercises = [
+  ['同一用户看同一个版本，清单 200，所有分片 403。先做什么？',
+   ['扩容转码集群','核对分片凭证与有效期','提高首选码率'],1,
+   '清单和分片分别请求。先核对失败请求的路径、域名与授权，再看限制策略。','auth'],
+  ['任务已产生成片，工作进程在确认消费前崩溃。重投后怎么做？',
+   ['按任务与版本核对已有结果','每次重投生成新版本','取到消息就确认'],0,
+   '先验证产物及任务状态，必要时补齐发布步骤，完成后再确认。这样才能处理已成功但回执丢失的情况。','delivery'],
+  ['视频播放服务三副本，各自承受上限的 80%。失去一台，流量均分后会怎样？',
+   ['仍是 80%','正好 100%','每台需要承受 120%'],2,
+   '总需求等于 2.4 台的满载吞吐，剩余两台无法持续承受。故障前就要留出容量，配合限流和降级。','balance'],
+  ['电视刚上报 25 分钟，手机接管后用户主动跳回第 8 分钟。旧电视继续补报怎么办？',
+   ['总取最大播放位置','按当前会话和序号更新','按到达顺序覆盖'],1,
+   '单写者约定下应保留手机的 8 分钟。播放位置允许回退，过期会话应失去写入权。','progress-sync']
+];
+for (const [question,answers,correct,reason,target] of exercises) {
+  const box = document.createElement('section');
+  box.className = 'quiz';
+  const title = document.createElement('h3');
+  title.textContent = question;
+  const response = document.createElement('p');
+  response.setAttribute('role','status');
+  box.append(title);
+  answers.forEach((answer,i) => {
+    const button = document.createElement('button');
+    button.textContent = answer;
+    button.setAttribute('aria-pressed','false');
+    button.onclick = () => {
+      box.querySelectorAll('button').forEach(node=>node.setAttribute('aria-pressed',node===button));
+      response.className = i===correct ? 'feedback' : 'feedback warn';
+      response.textContent = (i===correct ? '答对了。' : '再想想。')+reason+' ';
+      const link = document.createElement('a');
+      link.href='#'+target;
+      link.textContent='回看知识点';
+      response.append(link);
+    };
+    box.append(button);
+  });
+  box.append(response);
+  get('questions').append(box);
+}
+
+document.querySelectorAll('table').forEach(table=>{
+  const labels = table.querySelectorAll('th');
+  table.querySelectorAll('td:not(:first-child)').forEach(td=>td.dataset.title=labels[td.cellIndex].textContent);
+});
+const nav = document.querySelector('nav');
+const search = get('search');
+const sidebar = get('sidebar');
+const mobile = matchMedia('(max-width:1000px)');
+const chapters = [];
+let group = 0;
+let part = 0;
+let heading;
+for (const section of document.querySelectorAll('.chapter,article')) {
+  if (section.classList.contains('chapter')) {
+    heading = document.createElement('h2');
+    heading.textContent = section.textContent;
+    nav.append(heading);
+    group++;
+    part = 0;
+    continue;
+  }
+  const link = document.createElement('a');
+  const label = group ? group+'.'+(++part) : '00';
+  link.href = '#'+section.id;
+  link.innerHTML = '<small>'+label+'</small>'+section.dataset.title;
+  if (group) section.querySelector('h2').insertAdjacentHTML('afterbegin','<small>'+label+'</small>');
+  nav.append(link);
+  chapters.push({link,section,heading,terms:(link.textContent+' '+section.textContent).toLowerCase()});
+}
+const empty=document.createElement('p');
+empty.id='empty';
+empty.textContent='没有匹配章节，试试「回源」或「超时」。';
+empty.hidden=true;
+nav.append(empty);
+function filterTopics() {
+  const query = search.value.trim().toLowerCase();
+  nav.querySelectorAll('h2').forEach(el=>el.hidden=true);
+  empty.hidden=false;
+  for (const chapter of chapters) {
+    chapter.link.hidden=!chapter.terms.includes(query);
+    if (!chapter.link.hidden) {
+      if (chapter.heading) chapter.heading.hidden=false;
+      empty.hidden=true;
+    }
+  }
+  nav.scrollTop=0;
+}
+search.addEventListener('input',filterTopics);
+search.onkeydown=event=>{
+  if (event.key==='Enter' && !event.isComposing) nav.querySelector('a:not([hidden])')?.click();
+};
+function setMenu(open) {
+  const visible = mobile.matches && open;
+  sidebar.classList.toggle('open',visible);
+  get('shade').classList.toggle('open',visible);
+  document.body.classList.toggle('lock',visible);
+  document.querySelector('main').inert=visible;
+  get('menu').setAttribute('aria-expanded',visible);
+  if (visible) get('close').focus();
+}
+get('menu').onclick=()=>setMenu(true);
+get('close').onclick=get('shade').onclick=()=>{setMenu(false);get('menu').focus()};
+sidebar.addEventListener('click',event=>{
+  if (event.target.closest('a')) {
+    setMenu(false);
+    search.blur();
+    if (search.value) {search.value='';filterTopics()}
+  }
+});
+mobile.addEventListener('change',()=>setMenu(false));
+document.addEventListener('keydown',event=>{
+  if (event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
+  if (event.key==='Escape') {
+    if (search.value) {search.value='';filterTopics()}
+    else {search.blur();setMenu(false)}
+  } else if(event.key==='/' && event.target!==search) {
+    event.preventDefault();
+    setMenu(true);
+    search.focus();
+  }
+});
+let active;
+function checkPosition() {
+  const height = document.documentElement.scrollHeight-innerHeight;
+  const ratio = height > 0 ? Math.min(1,Math.max(0,scrollY/height)) : 0;
+  get('progress').style.width=100*ratio+'%';
+  get('top').hidden=scrollY<550;
+  const match = ratio>=.999 ? chapters.at(-1) : chapters.findLast(item=>item.section.getBoundingClientRect().top<=100) || chapters[0];
+  if (active===match.link) return;
+  active?.classList.remove('active');
+  active?.removeAttribute('aria-current');
+  active=match.link;
+  active.classList.add('active');
+  active.setAttribute('aria-current','location');
+  if (!search.value && !mobile.matches) {
+    const top=active.getBoundingClientRect().top-nav.getBoundingClientRect().top;
+    if (top<0 || top>nav.clientHeight-45) nav.scrollTop+=top-nav.clientHeight/2;
+  }
+}
+window.addEventListener('scroll',checkPosition,{passive:true});
+new ResizeObserver(checkPosition).observe(document.body);
+get('top').onclick=()=>window.scrollTo(0,0);
+get('print').onclick=()=>window.print();
+let toClose=[];
+window.onbeforeprint=()=>{
+  toClose=[...document.querySelectorAll('details:not([open])')];
+  toClose.forEach(el=>el.open=true);
+};
+window.onafterprint=()=>toClose.forEach(el=>el.open=false);
+checkPosition();
+</script>
+</body>
+</html>
