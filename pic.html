@@ -87,8 +87,10 @@
   display:inline-flex;pointer-events:auto;background:#fffffffa;padding:4px;
   border:1px solid #e2e6ed;border-radius:13px;box-shadow:0 4px 16px #25375014;
 }
-#touchBar button{font-size:13px;font-weight:500;min-width:54px;height:44px;border-radius:9px;color:#37455b}
+#touchBar button{border-radius:9px;color:#37455b;-webkit-tap-highlight-color:transparent}
+#touchBar button:active{background:#edf1f7}
 #touchBar button[aria-pressed=true]{color:#2357c8;background:#e6eeff}
+#lockView[aria-pressed=false] .closedShackle,#lockView[aria-pressed=true] .openShackle{display:none}
 .touchUI :is(#toolbar,#tools){right:var(--edge);gap:2px;max-width:calc(100% - 2 * var(--edge));flex-wrap:wrap;justify-content:flex-end;padding:5px}
 .touchUI :is(#toolbar,#tools,#touchBar,#contextMenu) button{min-width:44px;min-height:44px;touch-action:manipulation}
 .touchUI #contextMenu{max-height:calc(100dvh - 16px);overflow:auto}
@@ -157,9 +159,25 @@
 </div>
 <div id="help">
   <div id="touchBar" role="group" aria-label="触控操作">
-    <button id="lockView" aria-pressed="false" aria-label="锁定画布视角">锁定</button>
-    <button id="fitView" aria-label="适应全部内容">适应</button>
-    <button id="multiSelect" aria-pressed="false">多选</button>
+    <button id="lockView" class="iconButton" aria-pressed="false" aria-label="锁定画布视角" title="锁定画布视角">
+      <svg class="uiIcon" viewBox="0 0 24 24" aria-hidden="true">
+        <path class="openShackle" d="M7.5 10V7a4.5 4.5 0 0 1 9 0"/>
+        <path class="closedShackle" d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3"/>
+        <rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M12 14.5v2"/>
+      </svg>
+    </button>
+    <button id="fitView" class="iconButton" aria-label="适应全部内容" title="适应全部内容">
+      <svg class="uiIcon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 8V4h4m10 0h4v4m0 8v4h-4M7 20H3v-4"/>
+        <rect x="7" y="8.5" width="10" height="7" rx="1"/>
+      </svg>
+    </button>
+    <button id="multiSelect" class="iconButton" aria-pressed="false" aria-label="多选" title="多选（Shift）">
+      <svg class="uiIcon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 16H3.5A1.5 1.5 0 0 1 2 14.5v-10A1.5 1.5 0 0 1 3.5 3h10A1.5 1.5 0 0 1 15 4.5V5"/>
+        <rect x="7" y="8" width="14" height="13" rx="2"/><path d="m10.5 14.5 2.5 2.5 4.5-5"/>
+      </svg>
+    </button>
   </div>
   <div id="touchHints">先选后拖 · 双指平移缩放 · 长按对象出菜单或空白框选<br>Shift 多选 · T 文字 · A 箭头 · R 方框 · Esc 适应 · ⌘/Ctrl+Z 撤销</div>
   <div id="desktopHints">拖动对象 · 拖角缩放 · 空白处拖动平移<br>Shift + 拖动框选 · Shift 多选 · 右键调整层级<br>T 文字 · A 箭头 · R 方框 · Esc 选择/适应画布 · ⌘/Ctrl+Z 撤销</div>
@@ -1089,7 +1107,7 @@ $('toolToggle').onclick=()=>toggleTools($('tools').hidden);
 $('lockView').onclick=()=>{
   viewLocked=!viewLocked;
   $('lockView').setAttribute('aria-pressed',String(viewLocked));
-  $('lockView').textContent=viewLocked?'已锁定':'锁定';
+  $('lockView').title=viewLocked?'解锁画布视角':'锁定画布视角';
   for(const id of ['plus','minus','percent'])$(id).disabled=viewLocked;
   notify(viewLocked?'画布视角已锁定，仍可编辑对象':'画布视角已解锁');
 };
