@@ -68,8 +68,8 @@
 #inlineText::placeholder{color:#8793a4;font-weight:400}
 #toast{position:fixed;z-index:6;bottom:calc(var(--toolbar-bottom) + var(--toolbar-height) + var(--tools-height) + 16px);right:20px;background:#28313d;color:white;border-radius:9px;padding:10px 14px;opacity:0;transform:translateY(5px);transition:.18s;pointer-events:none;max-width:min(360px,90vw)}#toast.show{opacity:1;transform:none}
 @media(max-width:690px){:root{--toolbar-bottom:10px}#toolbar,#tools{right:10px;max-width:calc(100% - 20px);gap:2px;flex-wrap:wrap;justify-content:flex-end}:is(#toolbar,#tools) button{padding:0 7px}#help{bottom:calc(var(--toolbar-bottom) + var(--toolbar-height) + var(--tools-height) + 16px);left:12px;max-width:90%;font-size:10px}#boardInfo{left:12px;top:12px}#toast{right:10px}}
-#touchBar,#touchHints{display:none}
-#board.tracking ~ :is(#toolbar,#tools,#contextMenu),#board.tracking ~ #boardInfo #moreTools,#board.tracking ~ #help #touchBar,#board.tracking #emptyImport{pointer-events:none}
+#touchBar,#touchHints,#hintToggle{display:none}
+#board.tracking ~ :is(#toolbar,#tools,#contextMenu),#board.tracking ~ #boardInfo #moreTools,#board.tracking ~ * #touchBar,#board.tracking #emptyImport{pointer-events:none}
 #styles{display:contents}
 .touchUI{
   --edge:max(12px,env(safe-area-inset-left),env(safe-area-inset-right));
@@ -106,25 +106,64 @@
 .touchUI .handle[data-corner$=e]::before{left:calc(6px - var(--hit-x))}
 .touchUI #inlineText{-webkit-touch-callout:default;-webkit-user-select:text}
 .touchUI #toast{bottom:calc(var(--toolbar-bottom) + var(--toolbar-height) + var(--tools-height) + 22px)}
-@media(max-width:750px){
-  .touchUI{--toolbar-bottom:calc(var(--bottom) + 43px)}
-  .touchUI #help{max-width:none;bottom:var(--bottom);right:var(--edge);font-size:10px;z-index:6}
-  .touchUI #touchBar{position:absolute;bottom:44px}
-  .touchUI #touchHints{margin:0;line-height:1.7}
-  .touchUI #toast{bottom:auto;top:48px}
-  .touchUI #toolbar .sep{display:none}
+/* 窄屏共用一套网格。面板向上展开，不参与按钮排版。 */
+.compact{
+  --edge:max(8px,env(safe-area-inset-left),env(safe-area-inset-right));
+  --bar-width:min(440px,100% - 2 * var(--edge));
+  --tab-height:22px;
+  --panel-bottom:calc(var(--bottom) + var(--toolbar-height) + var(--tab-height) + 10px);
 }
-@media(min-width:501px) and (max-width:660px){
-  .touchUI #touchBar{bottom:calc(51px + var(--toolbar-height) + var(--tools-height))}
+.compact :is(#toolbar,#help,#tools){left:0;right:0;margin-inline:auto;width:var(--bar-width);max-width:none}
+.compact #toolbar{
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));justify-items:center;
+  padding:6px;gap:12px 0;border-radius:16px;
 }
-@media(max-width:500px){
-  .touchUI #toolbar{left:var(--edge);display:grid;grid-template-columns:repeat(6,1fr);justify-items:center}
-  .touchUI .zoom{grid-column:4/-1;justify-self:end}
-  .touchUI .zoom input[type=text]{width:clamp(48px,15vw,62px)}
-  .touchUI #touchBar{bottom:49px;left:6px;padding:0;border:0;box-shadow:none;background:none;gap:2px}
-  .touchUI #tools{justify-content:center;column-gap:8px}
-  .touchUI #tools .sep{display:none}
-  .touchUI #styles{order:1;display:flex;width:100%;justify-content:center;gap:12px}
+.compact #toolbar::before{content:"";position:absolute;inset:50% 12px auto;height:1px;background:#e6e9ef}
+.compact :is(#toolbar,#tools) .sep{display:none}
+.compact #touchBar,.compact .zoom{
+  grid-column:span 3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));justify-items:center;
+  align-items:center;width:100%;gap:0;padding:0;border:0;background:none;box-shadow:none;
+}
+.compact .zoom input[type=text]{width:min(100%,62px);padding:4px 0}
+.compact :is(#toolbar,#tools){-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.compact #toolbar button{min-width:min(44px,100%)}
+.compact #toolbar #hintToggle{
+  display:grid;position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  width:64px;height:var(--tab-height);min-height:0;border:1px solid #e2e6ed;border-bottom:0;
+  -webkit-tap-highlight-color:transparent;
+  background:#fff;color:#65758a;border-radius:13px 13px 0 0;
+}
+#hintToggle::before{content:"";position:absolute;inset:-22px 0 0}
+#hintToggle[aria-expanded=true] svg{transform:rotate(180deg);color:#315dc8}
+.compact :is(#help,#tools){
+  bottom:var(--panel-bottom);z-index:6;
+  max-height:calc(100dvh - var(--panel-bottom) - 12px - env(safe-area-inset-top));
+  overflow:auto;overscroll-behavior:contain;
+}
+.compact #help{
+  display:none;padding:10px 14px;pointer-events:auto;border:1px solid #e2e6ed;background:#fff;
+  border-radius:13px;box-shadow:0 6px 24px #25375016;
+}
+.compact #help.expanded{display:block}
+.compact #touchHints{margin:0;font-size:12px;line-height:1.9}
+.compact #tools{justify-content:space-evenly;gap:8px 0}
+.compact #styles{order:1;display:flex;width:100%;justify-content:space-evenly;flex-wrap:wrap;gap:6px}
+.compact #toast{bottom:auto;top:calc(44px + env(safe-area-inset-top))}
+@media(max-width:350px){
+  .compact #percent:not(:focus){font-size:clamp(13px,4.4vw,15px)}
+}
+@media(max-width:319px){
+  .compact{--edge:max(4px,env(safe-area-inset-left),env(safe-area-inset-right))}
+  .compact #toolbar{padding-inline:3px}
+}
+@media(max-height:500px){
+  .compact #empty{top:calc((100% - var(--panel-bottom) + 32px)/2);width:90%}
+}
+@media(min-width:700px){
+  .compact{--bar-width:min(736px,100% - 2 * var(--edge))}
+  .compact #toolbar{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .compact #toolbar::before{display:none}
+  .compact #styles{order:0;width:auto;gap:12px}
 }
 </style>
 </head>
@@ -141,7 +180,7 @@
   <div id="guideY" class="alignGuide" hidden></div>
   <div id="guideBottom" class="alignGuide" hidden></div>
   <div id="sizeHint" hidden></div>
-  <div id="empty"><button id="emptyImport" class="symbol" type="button" aria-label="导入图片" title="导入图片 (⌘/Ctrl+O)">＋</button><strong>把图片拖到这里</strong>或从右下角导入多张图片</div>
+  <div id="empty"><button id="emptyImport" class="symbol" type="button" aria-label="导入图片" title="导入图片 (⌘/Ctrl+O)">＋</button><strong>把图片拖到这里</strong>或从下方工具栏导入多张图片</div>
 </main>
 <div id="boardInfo">
   <span id="status">0 张图片</span>
@@ -197,6 +236,9 @@
   <button id="up" class="layer" title="上移一层 (])，Shift 点击置顶" aria-label="上移一层">↑</button>
 </div>
 <div id="toolbar" aria-label="画布工具">
+  <button id="hintToggle" class="iconButton" aria-label="手势与快捷键" title="手势与快捷键" aria-controls="touchHints" aria-expanded="false">
+    <svg class="uiIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+  </button>
   <button id="import" class="primary iconButton" title="从本地导入图片 (⌘/Ctrl+O)" aria-label="导入图片"><span class="iconTransfer"></span></button>
   <button id="export" class="iconButton" title="导出 PNG (⌘/Ctrl+S)，未选中时导出全部" aria-label="导出 PNG" disabled><span class="iconTransfer download"></span></button>
   <span class="sep"></span>
@@ -410,12 +452,16 @@ function choose(list){
   for(const item of items)if(next.has(item)||groups.has(item.groupId))selected.add(item);
   refreshSelection();
 }
+function toolbarTop(){
+  const tab=$('hintToggle');
+  return tab.offsetHeight?tab.getBoundingClientRect().top:Math.min($('touchBar').getBoundingClientRect().top,$('toolbar').getBoundingClientRect().top);
+}
 function fit(list,maximum=1){
   if(!list.length){
     zoom=Math.min(zoom,maximum);originX=innerWidth/2;originY=innerHeight/2;drawView();return;
   }
   const b=bounds(list);
-  const bottom=touchUI?Math.min($('touchBar').getBoundingClientRect().top,$('toolbar').getBoundingClientRect().top):innerHeight-58;
+  const bottom=touchUI?toolbarTop():innerHeight-58;
   // 大批图片允许自动适应到手动缩放下限以下，避免裁掉末行。
   const next=Math.min(Math.max(80,innerWidth-100)/b.w,Math.max(80,bottom-82)/b.h,maximum);
   placeView({x:b.x+b.w/2,y:b.y+b.h/2},innerWidth/2,bottom/2,next);
@@ -618,7 +664,7 @@ function keepEditorVisible(){
   const left=(viewport?.offsetLeft??0)+12,top=(viewport?.offsetTop??0)+12;
   const bottom=viewport?viewport.offsetTop+viewport.height:innerHeight;
   const width=Math.max(1,(viewport?.width??innerWidth)-24);
-  const height=Math.max(1,Math.min(bottom,$('toolbar').getBoundingClientRect().top)-top-12);
+  const height=Math.max(1,Math.min(bottom,toolbarTop())-top-12);
   const x=originX+draft.x*zoom,y=originY+draft.y*zoom;
   const editorScale=Math.min(scale*zoom,width/draft.baseW);
   const dx=clamp(x,left,Math.max(left,left+width-draft.baseW*editorScale))-x;
@@ -1098,7 +1144,28 @@ document.addEventListener('focusin',dismissToolsOutside);
 moreTools.addEventListener('click',e=>{
   if(e.target.closest('a'))moreTools.open=false;
 });
+const hintToggle=$('hintToggle');
+function toggleHints(open){
+  $('help').classList.toggle('expanded',open);
+  hintToggle.setAttribute('aria-expanded',String(open));
+  if(open)toggleTools(false);
+}
+hintToggle.onclick=()=>toggleHints(!$('help').classList.contains('expanded'));
+if(touchUI){
+  const compactScreen=matchMedia('(max-width:750px), (max-height:500px) and (orientation:landscape)');
+  const layoutToolbar=()=>{
+    const compact=compactScreen.matches;
+    document.documentElement.classList.toggle('compact',compact);
+    // 复用同一组触控按钮，横竖屏切换保留锁定和多选状态。
+    if(compact)$('toolbar').insertBefore($('touchBar'),document.querySelector('.zoom'));
+    else $('help').prepend($('touchBar'));
+    toggleHints(false);
+  };
+  compactScreen.addEventListener('change',layoutToolbar);
+  layoutToolbar();
+}
 function toggleTools(open){
+  if(open)toggleHints(false);
   $('tools').hidden=!open;
   $('toolToggle').setAttribute('aria-expanded',String(open));
   $('toolToggle').classList.toggle('active',open||tool!=='select');
@@ -1119,6 +1186,7 @@ $('multiSelect').onclick=()=>{
 };
 document.addEventListener('pointerdown',e=>{
   dismissToolsOutside(e);
+  if($('help').classList.contains('expanded')&&!e.target.closest('#help,#hintToggle'))toggleHints(false);
   if(textEdit&&e.target!==textEdit.editor){
     finishText(true);
     if(e.pointerType==='touch'&&board.contains(e.target)){
@@ -1201,7 +1269,10 @@ window.addEventListener('keydown',e=>{
     }
     return;
   }
-  if(e.code==='Space'&&moreTools.contains(e.target))return;
+  if(e.key==='Escape'&&$('help').classList.contains('expanded')){
+    e.preventDefault();toggleHints(false);hintToggle.focus({preventScroll:true});return;
+  }
+  if(e.code==='Space'&&(moreTools.contains(e.target)||e.target===hintToggle))return;
   const key=e.key.toLowerCase();
   if((e.metaKey||e.ctrlKey)&&!e.altKey&&!e.shiftKey&&['o','s'].includes(key)){
     e.preventDefault();
