@@ -58,9 +58,21 @@
 #contextMenu kbd{font-family:inherit;font-size:11px;color:#8b95a3}
 #contextMenu .divider{height:1px;background:#edf0f4;margin:3px}
 #contextMenu button[hidden],#contextMenu .divider[hidden]{display:none}
-#tools label{display:flex;align-items:center;gap:5px;color:#687484;font-size:12px;white-space:nowrap}
 #tools input[type=color]{width:28px;height:28px;padding:2px;border:1px solid #e0e5ed;border-radius:6px;background:white;cursor:pointer}
-#tools input[type=number]{width:46px;height:28px;border:1px solid #e0e5ed;border-radius:5px;padding:2px 3px;background:#f7f8fa;color:#475569}
+#color::-webkit-color-swatch-wrapper{padding:0}
+#color::-webkit-color-swatch{border:0;border-radius:4px}
+#color::-moz-color-swatch{border:0;border-radius:4px}
+#weight{display:flex;align-items:center}
+#weight input{
+  appearance:none;-webkit-appearance:none;display:grid;place-items:center;
+  width:34px;height:34px;margin:0;padding:0;border:0;border-radius:50%;
+  background:transparent;color:#37455b;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+}
+#weight input::before,#weight input:checked::after{content:"";grid-area:1/1;border-radius:50%}
+#weight input::before{width:var(--dot);height:var(--dot);background:currentColor}
+#weight input:checked::after{width:28px;height:28px;box-sizing:border-box;border:2px solid #3869db}
+#weight input:active{background:#edf1f7}
+@media(hover:hover){#weight input:hover{background:#edf1f7}}
 #tools .layer{font-size:17px;padding:0 7px}
 #board.drawing,#board.drawing .picture{cursor:crosshair}
 .annotation{image-rendering:auto}.annotation.empty-hit{cursor:grab}
@@ -105,6 +117,8 @@
 .touchUI #contextMenu{max-height:calc(100dvh - 16px);overflow:auto}
 .touchUI :is(#tools,.zoom) input{min-height:40px;font-size:16px}
 .touchUI #tools input[type=color]{width:40px}
+.touchUI #weight input{width:44px;height:44px}
+.touchUI #weight input:checked::after{width:34px;height:34px}
 .touchUI .zoom input[type=text]{width:62px}
 .touchUI .handle{width:16px;height:16px;border-radius:5px}
 /* 将触摸热区向角外扩展，避免抢占小图内部的拖动区域。 */
@@ -232,9 +246,12 @@
   <button data-tool="text" class="toolIcon" title="拖出文字区域 (T)" aria-label="文字"><span class="iconText">T</span></button>
   <span class="sep"></span>
   <div id="styles">
-    <label title="标注颜色">颜色 <input id="color" type="color" value="#e53935" aria-label="标注颜色"></label>
-    <label title="线宽或文字粗细">粗细 <input id="weight" type="number" inputmode="numeric" min="1" max="30" step="1" value="3" aria-label="标注粗细"></label>
-    <label id="fontControl" hidden title="文字大小">字号 <input id="fontSize" type="number" inputmode="numeric" min="8" max="200" step="1" value="24" aria-label="文字字号"></label>
+    <input id="color" type="color" value="#e53935" aria-label="标注颜色" title="标注颜色">
+    <div id="weight" role="radiogroup" aria-label="线宽、文字粗细与字号">
+      <input type="radio" name="weight" value="1" style="--dot:6px" aria-label="细" title="细，再点缩小文字">
+      <input type="radio" name="weight" value="3" style="--dot:10px" aria-label="中" title="中，恢复默认字号" checked>
+      <input type="radio" name="weight" value="6" style="--dot:16px" aria-label="粗" title="粗，再点放大文字">
+    </div>
   </div>
   <span class="sep"></span>
   <button id="down" class="layer" title="下移一层 ([)，Shift 点击置底" aria-label="下移一层">↓</button>
@@ -295,7 +312,8 @@ const HISTORY_LIMIT=50;
 const undoStack=[],redoStack=[],imageURLs=new Set();
 let historyBatch=null,historyTimer;
 const historyKeys=['kind','groupId','x','y','w','h','text','color','weight','fontSize','baseW','baseH','minH','pad','reverseX','reverseY'];
-const defaults={color:'#e53935',weight:3,fontSize:24};
+const fontSizes={1:16,3:24,6:32};
+const defaults={color:'#e53935',weight:3,fontSize:fontSizes[3]};
 const clamp = (value,min,max) => Math.max(min,Math.min(max,value));
 const snap = value => grid ? Math.round(value / GRID) * GRID : value;
 const point = (x,y) => ({x:(x-originX)/zoom,y:(y-originY)/zoom});
@@ -623,11 +641,14 @@ function setTool(next){
   if(tool!=='select')choose([]);
   else syncControls();
 }
+const weightOptions=$('weight').querySelectorAll('input');
+const selectedAnnotations=()=>[...selected].filter(i=>i.kind!=='image');
 function syncControls(){
-  const annotations=[...selected].filter(i=>i.kind!=='image');
+  const annotations=selectedAnnotations();
   const i=annotations[0]||defaults;
-  $('color').value=i.color;$('weight').value=i.weight;$('fontSize').value=i.fontSize;
-  $('fontControl').style.display=tool==='text'||annotations.some(i=>i.kind==='text')?'flex':'none';
+  $('color').value=i.color;
+  const mixed=annotations.some(item=>item.weight!==i.weight);
+  for(const option of weightOptions)option.checked=!mixed&&Number(option.value)===i.weight;
 }
 function editText(i,position){
   if(textEdit)finishText(true);
@@ -764,15 +785,28 @@ function changeLayer(direction,extreme){
   }
   recordHistory(before);
 }
-function applyStyle(key,value){
-  const before=key==='color'?null:startHistory();
-  if(key==='color')batchHistory('color');
-  defaults[key]=value;
-  for(const i of selected){
-    if(i.kind==='image'||(key==='fontSize'&&i.kind!=='text'))continue;
-    const scale=i.w/i.baseW;i[key]=value;
-    if(i.kind==='text'){measureText(i);i.w=i.baseW*scale;i.h=i.baseH*scale;}
-    if(i.kind==='arrow'&&key==='weight'){
+function applyWeight(weight){
+  const before=startHistory();
+  const annotations=selectedAnnotations();
+  // 以当前选区判定是否连点。混合档位先统一，已同档的文字分别按原字号增减。
+  const repeat=annotations.length?annotations.every(i=>i.weight===weight):defaults.weight===weight;
+  const step=weight===1?-4:weight===6?4:0;
+  const sizeFor=i=>repeat&&step?clamp(i.fontSize+step,8,200):fontSizes[weight];
+  if(annotations.length===0&&(tool==='text'||tool==='select')){
+    defaults.fontSize=sizeFor(defaults);
+  }else if(defaults.weight!==weight){
+    defaults.fontSize=fontSizes[weight];
+  }
+  defaults.weight=weight;
+  for(const i of annotations){
+    if(i.kind!=='text'&&i.weight===weight)continue;
+    const scale=i.w/i.baseW;
+    i.weight=weight;
+    if(i.kind==='text'){
+      i.fontSize=sizeFor(i);
+      measureText(i);
+      i.h=i.baseH*scale;
+    }else if(i.kind==='arrow'){
       const length=Math.hypot(i.baseW-2*i.pad,i.baseH-2*i.pad);
       const pad=Math.max(12,i.weight*3,length*.13+i.weight),difference=pad-i.pad;
       i.pad=pad;i.baseW+=2*difference;i.baseH+=2*difference;
@@ -780,8 +814,10 @@ function applyStyle(key,value){
     }
     renderAnnotation(i);
   }
+  const text=annotations.find(i=>i.kind==='text');
+  if(text)defaults.fontSize=text.fontSize;
   drawSelection();
-  if(before)recordHistory(before);
+  recordHistory(before);
 }
 function showSizeHint(e,w,h){
   const hint=$('sizeHint');
@@ -1248,10 +1284,17 @@ board.addEventListener('dblclick',e=>{
 document.querySelectorAll('[data-tool]').forEach(button=>button.onclick=()=>{
   setTool(touchUI&&tool===button.dataset.tool?'select':button.dataset.tool);
 });
-$('color').oninput=e=>applyStyle('color',e.target.value);
+$('color').oninput=e=>{
+  batchHistory('color');
+  defaults.color=e.target.value;
+  for(const i of selectedAnnotations()){
+    i.color=defaults.color;
+    renderAnnotation(i);
+  }
+};
 $('color').onchange=flushHistoryBatch;
-$('weight').onchange=e=>{const v=clamp(Number(e.target.value)||1,1,30);e.target.value=v;applyStyle('weight',v);};
-$('fontSize').onchange=e=>{const v=clamp(Number(e.target.value)||24,8,200);e.target.value=v;applyStyle('fontSize',v);};
+// 已选中的单选项再次点击不会触发 change。
+for(const option of weightOptions)option.onclick=()=>applyWeight(Number(option.value));
 $('up').onclick=e=>changeLayer(1,e.shiftKey);
 $('down').onclick=e=>changeLayer(-1,e.shiftKey);
 function removeItem(item){
@@ -1291,7 +1334,8 @@ window.addEventListener('keydown',e=>{
     else $('export').click();
     return;
   }
-  if(e.target.matches('input,textarea')||gesture||textEdit)return;
+  if(e.target.matches('input:not([type=radio]),textarea')||gesture||textEdit)return;
+  if(e.target.type==='radio'&&(e.code==='Space'||e.key.startsWith('Arrow')))return;
   if((e.metaKey||e.ctrlKey)&&!e.altKey&&['z','y'].includes(key)){
     e.preventDefault();
     changeHistory(e.shiftKey||key==='y'?1:-1);
@@ -1340,7 +1384,7 @@ window.addEventListener('drop',e=>{
   if(e.dataTransfer.files.length)importFiles(e.dataTransfer.files,point(e.clientX,e.clientY));
 });
 window.addEventListener('paste',e=>{
-  if(e.target.matches('input,textarea'))return;
+  if(e.target.matches('input:not([type=radio]),textarea'))return;
   const files=Array.from(e.clipboardData.files);
   if(files.length){e.preventDefault();importFiles(files);}
 });
@@ -1430,7 +1474,7 @@ window.addEventListener('resize',()=>{
 });
 function updateKeyboardLayout(){
   const viewport=window.visualViewport;
-  const editing=document.activeElement?.matches('#tools input,#percent');
+  const editing=document.activeElement===$('percent');
   const inset=editing&&viewport?Math.max(0,innerHeight-viewport.height-viewport.offsetTop):0;
   document.documentElement.style.setProperty('--keyboard-inset',inset+'px');
   keepEditorVisible();
