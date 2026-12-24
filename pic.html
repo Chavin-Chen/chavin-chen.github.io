@@ -81,15 +81,24 @@
 .touchUI #moreTools summary::before{inset:-13px -9px}
 .touchUI #moreTools a{min-height:44px}
 .touchUI #desktopHints{display:none}
-.touchUI #help{left:var(--edge);bottom:var(--bottom);max-width:calc(100% - 500px);line-height:1.55}
-.touchUI #touchHints{display:block;color:#637285;margin-top:6px}
+.touchUI:not(.compact) #help{display:flex;left:var(--edge);bottom:var(--bottom)}
+.touchUI #touchHints{color:#637285;font-size:12px;line-height:1.9}
+.compact #help,.touchUI:not(.compact) #touchHints{
+  padding:10px 14px;pointer-events:auto;
+  border:1px solid #e2e6ed;background:#fff;border-radius:13px;box-shadow:0 6px 24px #25375016;
+}
+.touchUI #help.expanded #touchHints{display:block}
+.touchUI:not(.compact) #touchHints{
+  position:absolute;bottom:calc(100% + 10px);left:0;width:max-content;max-width:min(420px,90vw);
+}
 .touchUI #touchBar{
-  display:inline-flex;pointer-events:auto;background:#fffffffa;padding:4px;
+  display:inline-flex;pointer-events:auto;background:#fffffffa;padding:5px;
   border:1px solid #e2e6ed;border-radius:13px;box-shadow:0 4px 16px #25375014;
 }
 #touchBar button{border-radius:9px;color:#37455b;-webkit-tap-highlight-color:transparent}
 #touchBar button:active{background:#edf1f7}
-#touchBar button[aria-pressed=true]{color:#2357c8;background:#e6eeff}
+#touchBar button:is([aria-pressed=true],[aria-expanded=true]){color:#2357c8;background:#e6eeff}
+#touchBar #hintToggle{display:grid}
 #lockView[aria-pressed=false] .closedShackle,#lockView[aria-pressed=true] .openShackle{display:none}
 .touchUI :is(#toolbar,#tools){right:var(--edge);gap:2px;max-width:calc(100% - 2 * var(--edge));flex-wrap:wrap;justify-content:flex-end;padding:5px}
 .touchUI :is(#toolbar,#tools,#touchBar,#contextMenu) button{min-width:44px;min-height:44px;touch-action:manipulation}
@@ -133,19 +142,15 @@
   -webkit-tap-highlight-color:transparent;
   background:#fff;color:#65758a;border-radius:13px 13px 0 0;
 }
-#hintToggle::before{content:"";position:absolute;inset:-22px 0 0}
+.compact #hintToggle::before{content:"";position:absolute;inset:-22px 0 0}
 #hintToggle[aria-expanded=true] svg{transform:rotate(180deg);color:#315dc8}
 .compact :is(#help,#tools){
   bottom:var(--panel-bottom);z-index:6;
   max-height:calc(100dvh - var(--panel-bottom) - 12px - env(safe-area-inset-top));
   overflow:auto;overscroll-behavior:contain;
 }
-.compact #help{
-  display:none;padding:10px 14px;pointer-events:auto;border:1px solid #e2e6ed;background:#fff;
-  border-radius:13px;box-shadow:0 6px 24px #25375016;
-}
+.compact #help{display:none}
 .compact #help.expanded{display:block}
-.compact #touchHints{margin:0;font-size:12px;line-height:1.9}
 .compact #tools{justify-content:space-evenly;gap:8px 0}
 .compact #styles{order:1;display:flex;width:100%;justify-content:space-evenly;flex-wrap:wrap;gap:6px}
 .compact #toast{bottom:auto;top:calc(44px + env(safe-area-inset-top))}
@@ -453,8 +458,7 @@ function choose(list){
   refreshSelection();
 }
 function toolbarTop(){
-  const tab=$('hintToggle');
-  return tab.offsetHeight?tab.getBoundingClientRect().top:Math.min($('touchBar').getBoundingClientRect().top,$('toolbar').getBoundingClientRect().top);
+  return Math.min(hintToggle.getBoundingClientRect().top,$('toolbar').getBoundingClientRect().top);
 }
 function fit(list,maximum=1){
   if(!list.length){
@@ -1157,8 +1161,13 @@ if(touchUI){
     const compact=compactScreen.matches;
     document.documentElement.classList.toggle('compact',compact);
     // 复用同一组触控按钮，横竖屏切换保留锁定和多选状态。
-    if(compact)$('toolbar').insertBefore($('touchBar'),document.querySelector('.zoom'));
-    else $('help').prepend($('touchBar'));
+    if(compact){
+      $('toolbar').prepend(hintToggle);
+      $('toolbar').insertBefore($('touchBar'),document.querySelector('.zoom'));
+    }else{
+      $('help').prepend($('touchBar'));
+      $('touchBar').append(hintToggle);
+    }
     toggleHints(false);
   };
   compactScreen.addEventListener('change',layoutToolbar);
@@ -1186,7 +1195,7 @@ $('multiSelect').onclick=()=>{
 };
 document.addEventListener('pointerdown',e=>{
   dismissToolsOutside(e);
-  if($('help').classList.contains('expanded')&&!e.target.closest('#help,#hintToggle'))toggleHints(false);
+  if($('help').classList.contains('expanded')&&!e.target.closest('#touchHints,#hintToggle'))toggleHints(false);
   if(textEdit&&e.target!==textEdit.editor){
     finishText(true);
     if(e.pointerType==='touch'&&board.contains(e.target)){
